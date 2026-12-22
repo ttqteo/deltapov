@@ -1,0 +1,24 @@
+{
+  "cwe": "CWE-22",
+  "bypass_family": "generic",
+  "segment_domain": [
+    "../",
+    "..\\"
+  ],
+  "bias": {
+    "bypass": 3,
+    "random": 1
+  },
+  "max_depth": 8,
+  "path_prefix": "",
+  "target_file": "etc/passwd",
+  "marker": "root:",
+  "property_id": "path_traversal_escape",
+  "target": {
+    "package": "@vivaxy/here",
+    "version": "3.1.0",
+    "call_shape": "http_server"
+  },
+  "seed": 8821345,
+  "call_shape": "http_server"
+}

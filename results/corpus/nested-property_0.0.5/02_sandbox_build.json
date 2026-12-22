@@ -1,0 +1,6 @@
+{
+  "package": "nested-property",
+  "version": "0.0.5",
+  "status": "ready",
+  "image": "deltapov-sandbox:nested-property-0.0.5"
+}

@@ -1,0 +1,841 @@
+{
+  "n_attempted": 51,
+  "reproduced": 1,
+  "funnel": {
+    "no_callable": 27,
+    "no_leak": 11,
+    "import_error": 8,
+    "timeout": 2,
+    "reproduced": 1,
+    "leaks_both": 1,
+    "no_entry_in_patch": 1
+  },
+  "rows": [
+    {
+      "cve": "CVE-2011-0698",
+      "package": "django",
+      "vuln": "1.1.3",
+      "fixed": "1.1.4",
+      "modules": [
+        "django.contrib.sessions.backends.file"
+      ],
+      "candidates": [
+        "__init__",
+        "_key_to_file"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2013-4315",
+      "package": "django",
+      "vuln": "1.4.6",
+      "fixed": "1.4.7",
+      "modules": [
+        "django.template.defaulttags"
+      ],
+      "candidates": [
+        "render",
+        "include_is_allowed",
+        "setUp",
+        "render_ssi"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2017-0359",
+      "package": "diffoscope",
+      "vuln": "75",
+      "fixed": "76",
+      "modules": [
+        "diffoscope.comparators.utils.libarchive"
+      ],
+      "candidates": [
+        "close_archive",
+        "get_subclass",
+        "ensure_unpacked",
+        "get_member_names",
+        "extract",
+        "get_member"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2021-3281",
+      "package": "django",
+      "vuln": "2.2.17",
+      "fixed": "2.2.18",
+      "modules": [
+        "django.utils.archive"
+      ],
+      "candidates": [
+        "has_leading_dir",
+        "extract",
+        "target_filename"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2021-42771",
+      "package": "babel",
+      "vuln": "2.9.0",
+      "fixed": "2.9.1",
+      "modules": [
+        "babel.localedata"
+      ],
+      "candidates": [
+        "normalize_locale",
+        "exists",
+        "load",
+        "listdir_spy",
+        "resolve_locale_filename"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2021-43775",
+      "package": "aim",
+      "vuln": "3.0.7",
+      "fixed": "3.1.0",
+      "modules": [
+        "aim.web.api.views"
+      ],
+      "candidates": [
+        "serve_static_files"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2021-43831",
+      "package": "gradio",
+      "vuln": "2.4.6",
+      "fixed": "2.5.0",
+      "modules": [
+        "gradio.networking"
+      ],
+      "candidates": [
+        "interpret",
+        "file"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2021-45452",
+      "package": "django",
+      "vuln": "2.2.25",
+      "fixed": "2.2.26",
+      "modules": [
+        "django.core.files.storage"
+      ],
+      "candidates": [
+        "save",
+        "get_available_name",
+        "generate_filename",
+        "_save"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2021-46897",
+      "package": "coderedcms",
+      "vuln": "0.22.2",
+      "fixed": "0.22.3",
+      "modules": [
+        "coderedcms.views"
+      ],
+      "candidates": [
+        "serve_protected_file"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2022-23530",
+      "package": "guarddog",
+      "vuln": "0.1.7",
+      "fixed": "0.1.8",
+      "modules": [
+        "guarddog.scanners.package_scanner"
+      ],
+      "candidates": [
+        "download_compressed"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2022-23531",
+      "package": "guarddog",
+      "vuln": "0.1.4",
+      "fixed": "0.1.5",
+      "modules": [
+        "guarddog.scanners.package_scanner"
+      ],
+      "candidates": [
+        "scan_local"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2022-31507",
+      "package": "ganga",
+      "vuln": "8.5.9",
+      "fixed": "8.5.10",
+      "modules": [
+        "ganga.GangaGUI.gui.routes"
+      ],
+      "candidates": [
+        "job_browse"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2023-36827",
+      "package": "ethyca-fides",
+      "vuln": "2.15.0",
+      "fixed": "2.15.1",
+      "modules": [
+        "fides.api.common_exceptions",
+        "fides.api.main"
+      ],
+      "candidates": [
+        "read_index",
+        "read_other_paths",
+        "sanitise_url_path"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2023-37474",
+      "package": "copyparty",
+      "vuln": "1.8.1",
+      "fixed": "1.8.2",
+      "modules": [
+        "copyparty.httpcli"
+      ],
+      "candidates": [
+        "handle_get"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2023-49793",
+      "package": "codechecker",
+      "vuln": "6.22.2.post1",
+      "fixed": "6.23.0",
+      "modules": [
+        "codechecker_common.util",
+        "web.server.codechecker_server.api.mass_store_run"
+      ],
+      "candidates": [
+        "get_linef",
+        "__store_source_files",
+        "path_for_fake_root"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2023-51232",
+      "package": "dagster",
+      "vuln": "1.5.10",
+      "fixed": "1.5.11",
+      "modules": [
+        "python_modules.dagster.dagster._core.storage.local_compute_log_manager"
+      ],
+      "candidates": [
+        "get_captured_local_path",
+        "subscribe"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2023-51449",
+      "package": "gradio",
+      "vuln": "4.10.0",
+      "fixed": "4.11.0",
+      "modules": [
+        "gradio.utils"
+      ],
+      "candidates": [
+        "is_in_or_equal"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2024-10833",
+      "package": "dbgpt",
+      "vuln": "0.6.1",
+      "fixed": "0.6.2",
+      "modules": [
+        "dbgpt.app.knowledge.api"
+      ],
+      "candidates": [
+        "document_delete",
+        "document_upload"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2024-11042",
+      "package": "invokeai",
+      "vuln": "5.2.0",
+      "fixed": "5.3.0rc1",
+      "modules": [
+        "invokeai.app.services.image_files.image_files_disk"
+      ],
+      "candidates": [
+        "delete",
+        "get_path",
+        "validate_path",
+        "image_names"
+      ],
+      "vuln_state": "timeout",
+      "outcome": "timeout"
+    },
+    {
+      "cve": "CVE-2024-23334",
+      "package": "aiohttp",
+      "vuln": "3.9.1",
+      "fixed": "3.9.2",
+      "modules": [
+        "aiohttp.web_urldispatcher"
+      ],
+      "candidates": [
+        "url_for",
+        "_handle"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2024-27081",
+      "package": "esphome",
+      "vuln": "2024.2.0",
+      "fixed": "2024.2.1",
+      "modules": [
+        "esphome.dashboard.web_server"
+      ],
+      "candidates": [
+        "_write_file",
+        "get",
+        "post"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2024-39330",
+      "package": "django",
+      "vuln": "5.0.6",
+      "fixed": "5.0.7",
+      "modules": [
+        "django.core.files.storage.base",
+        "django.core.files.utils"
+      ],
+      "candidates": [
+        "save",
+        "validate_file_name",
+        "exists",
+        "_save"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2025-51481",
+      "package": "dagster",
+      "vuln": "1.10.15",
+      "fixed": "1.10.16",
+      "modules": [
+        "python_modules.dagster.dagster._grpc.impl"
+      ],
+      "candidates": [
+        "get_notebook_data"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2025-54433",
+      "package": "bugsink",
+      "vuln": "1.7.3",
+      "fixed": "1.7.4",
+      "modules": [
+        "ingest.filestore"
+      ],
+      "candidates": [
+        "get_filename_for_event_id"
+      ],
+      "vuln_state": "leak",
+      "fixed_state": "no_leak",
+      "outcome": "reproduced",
+      "via": "SUCCESS via get_filename_for_event_id"
+    },
+    {
+      "cve": "CVE-2025-55201",
+      "package": "copier",
+      "vuln": "9.9.0",
+      "fixed": "9.9.1",
+      "modules": [
+        "copier._main"
+      ],
+      "candidates": [
+        "_render_context",
+        "jinja_env",
+        "to_json_fallback",
+        "__init__",
+        "_assert"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2025-55214",
+      "package": "copier",
+      "vuln": "9.9.0",
+      "fixed": "9.9.1",
+      "modules": [
+        "copier._main",
+        "copier.errors"
+      ],
+      "candidates": [
+        "to_json_fallback",
+        "match_skip",
+        "_render_template",
+        "__init__",
+        "_pathjoin"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2025-64184",
+      "package": "dosage",
+      "vuln": "3.1",
+      "fixed": "3.2",
+      "modules": [
+        "dosagelib.comic"
+      ],
+      "candidates": [
+        "__init__",
+        "connect"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2025-69226",
+      "package": "aiohttp",
+      "vuln": "3.13.2",
+      "fixed": "3.13.3",
+      "modules": [
+        "aiohttp.web_urldispatcher"
+      ],
+      "candidates": [
+        "set_options_route",
+        "__iter__",
+        "resolve",
+        "_handle"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2025-8917",
+      "package": "clearml",
+      "vuln": "2.0.1",
+      "fixed": "2.0.2",
+      "modules": [
+        "clearml.storage.util"
+      ],
+      "candidates": [
+        "safe_extract"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2026-12568",
+      "package": "bbot",
+      "vuln": "2.8.5",
+      "fixed": "2.8.6",
+      "modules": [
+        "bbot.modules.postman_download"
+      ],
+      "candidates": [
+        "handle_event",
+        "save_workspace",
+        "add_json_to_zip"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-22871",
+      "package": "guarddog",
+      "vuln": "2.7.0",
+      "fixed": "2.7.1",
+      "modules": [
+        "guarddog.utils.archives"
+      ],
+      "candidates": [
+        "recurse_add_perms"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-23949",
+      "package": "jaraco.context",
+      "vuln": "6.0.2",
+      "fixed": "6.1.0",
+      "modules": [
+        "jaraco.context"
+      ],
+      "candidates": [
+        "tarball",
+        "strip_first_component",
+        "_compose_tarfile_filters",
+        "compose_two",
+        "_compose",
+        "make_tarball_with",
+        "tarfile_case"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2026-27641",
+      "package": "flask-reuploaded",
+      "vuln": "1.4.0",
+      "fixed": "1.5.0",
+      "modules": [
+        "flask_uploads.flask_uploads"
+      ],
+      "candidates": [
+        "save"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-27905",
+      "package": "bentoml",
+      "vuln": "1.4.35",
+      "fixed": "1.4.36",
+      "modules": [
+        "bentoml._internal.utils.filesystem"
+      ],
+      "candidates": [
+        "release",
+        "safe_extract_tarfile"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2026-28414",
+      "package": "gradio",
+      "vuln": "6.6.0",
+      "fixed": "6.7.0",
+      "modules": [
+        "gradio.utils"
+      ],
+      "candidates": [
+        "safe_join"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2026-29780",
+      "package": "eml-parser",
+      "vuln": "2.0.0",
+      "fixed": "2.0.1",
+      "modules": [
+        "examples.recursively_extract_attachments"
+      ],
+      "candidates": [
+        "main"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-29790",
+      "package": "dbt-common",
+      "vuln": "1.34.1",
+      "fixed": "1.34.2",
+      "modules": [
+        "dbt_common.clients.system"
+      ],
+      "candidates": [
+        "rename",
+        "safe_extract",
+        "_is_within_directory"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2026-32274",
+      "package": "black",
+      "vuln": "26.3.0",
+      "fixed": "26.3.1",
+      "modules": [
+        "black.handle_ipynb_magics",
+        "black.mode"
+      ],
+      "candidates": [
+        "mask_cell",
+        "create_token",
+        "get_token",
+        "replace_magics",
+        "unmask_cell",
+        "get_cache_key"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-34726",
+      "package": "copier",
+      "vuln": "9.14.0",
+      "fixed": "9.14.1",
+      "modules": [
+        "copier._main"
+      ],
+      "candidates": [
+        "template_copy_root"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-34730",
+      "package": "copier",
+      "vuln": "9.14.0",
+      "fixed": "9.14.1",
+      "modules": [
+        "copier._main",
+        "copier.errors"
+      ],
+      "candidates": [
+        "_render",
+        "__init__",
+        "_load_external_data"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-39981",
+      "package": "agixt",
+      "vuln": "1.9.1",
+      "fixed": "1.9.2",
+      "modules": [
+        "agixt.extensions.essential_abilities"
+      ],
+      "candidates": [
+        "download_file_from_url",
+        "safe_join"
+      ],
+      "vuln_state": "timeout",
+      "outcome": "timeout"
+    },
+    {
+      "cve": "CVE-2026-40258",
+      "package": "gramps-webapi",
+      "vuln": "3.11.0",
+      "fixed": "3.11.1",
+      "modules": [
+        "gramps_webapi.api.media_importer"
+      ],
+      "candidates": [
+        "_check_disk_space_and_extract"
+      ],
+      "vuln_state": "import_error",
+      "outcome": "import_error"
+    },
+    {
+      "cve": "CVE-2026-40491",
+      "package": "gdown",
+      "vuln": "5.2.1",
+      "fixed": "5.2.2",
+      "modules": [
+        "gdown.download",
+        "gdown.download_folder",
+        "gdown.extractall"
+      ],
+      "candidates": [
+        "get_url_from_gdrive_confirmation",
+        "download",
+        "_get_directory_structure",
+        "download_folder",
+        "extractall",
+        "_sanitize_filename",
+        "_get_filename_from_response",
+        "_is_within_directory"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "CVE-2026-41205",
+      "package": "mako",
+      "vuln": "1.3.10",
+      "fixed": "1.3.11",
+      "modules": [
+        "mako.template"
+      ],
+      "candidates": [
+        "__init__"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-44307",
+      "package": "mako",
+      "vuln": "1.3.11",
+      "fixed": "1.3.12",
+      "modules": [
+        "mako.lookup",
+        "mako.template"
+      ],
+      "candidates": [
+        "get_template",
+        "__init__"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-46345",
+      "package": "compliance-trestle",
+      "vuln": "4.0.2",
+      "fixed": "4.0.3",
+      "modules": [
+        "trestle.core.commands.author.jinja"
+      ],
+      "candidates": [
+        "jinja_ify",
+        "jinja_multiple_md",
+        "_init_arguments",
+        "_create_jinja_environment",
+        "render_template",
+        "_number_captions"
+      ],
+      "vuln_state": "leak",
+      "fixed_state": "leak",
+      "outcome": "leaks_both",
+      "via": "SUCCESS via _number_captions"
+    },
+    {
+      "cve": "CVE-2026-46383",
+      "package": "apm-cli",
+      "vuln": "0.12.4",
+      "fixed": "0.13.0",
+      "modules": [
+        "apm_cli.bundle.local_bundle",
+        "apm_cli.bundle.unpacker"
+      ],
+      "candidates": [
+        "_looks_like_legacy_apm_bundle",
+        "unpack_bundle",
+        "_make_tarball_with_members"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-48099",
+      "package": "wsgidav",
+      "vuln": "4.3.3",
+      "fixed": "4.3.4",
+      "modules": [
+        "wsgidav.fs_dav_provider"
+      ],
+      "candidates": [
+        "_loc_to_file_path"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    },
+    {
+      "cve": "CVE-2026-50180",
+      "package": "langroid",
+      "vuln": "0.63.0",
+      "fixed": "0.64.0",
+      "modules": [
+        "langroid.agent.special.sql.sql_chat_agent"
+      ],
+      "candidates": [],
+      "outcome": "no_entry_in_patch"
+    },
+    {
+      "cve": "CVE-2026-50181",
+      "package": "langroid",
+      "vuln": "0.63.0",
+      "fixed": "0.64.0",
+      "modules": [
+        "langroid.agent.tools.file_tools",
+        "langroid.utils.system"
+      ],
+      "candidates": [
+        "handle",
+        "hello",
+        "examples",
+        "generate_unique_id",
+        "safe_resolve_path",
+        "create_file",
+        "sandbox_with_secret"
+      ],
+      "vuln_state": "no_leak",
+      "outcome": "no_leak"
+    },
+    {
+      "cve": "",
+      "package": "django-sendfile2",
+      "vuln": "0.5.1",
+      "fixed": "0.6.0",
+      "modules": [
+        "django_sendfile.backends.mod_wsgi",
+        "django_sendfile.backends.nginx",
+        "django_sendfile.backends.simple",
+        "django_sendfile.utils",
+        "examples.protected_downloads.download.models",
+        "examples.protected_downloads.download.urls",
+        "examples.protected_downloads.download.views",
+        "examples.protected_downloads.settings"
+      ],
+      "candidates": [
+        "_get_sendfile",
+        "sendfile",
+        "__unicode__",
+        "_auth_download",
+        "setUp",
+        "tearDown",
+        "setSendfileBackend",
+        "setSendfileRoot"
+      ],
+      "vuln_state": "no_callable",
+      "outcome": "no_callable"
+    }
+  ]
+}

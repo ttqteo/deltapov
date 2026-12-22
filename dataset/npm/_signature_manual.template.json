@@ -1,0 +1,24 @@
+{
+  "entry_id": "CVE-XXXX-YYYYY",
+  "level_estimate": "L1",
+  "sigma": {
+    "export_path": null,
+    "param_path": null,
+    "param_index": null,
+    "param_type": null
+  },
+  "pi": null,
+  "delta": {
+    "hunk_file": "",
+    "hunk_line_range": "",
+    "change_kind": "add_guard",
+    "summary": ""
+  },
+  "neg_san": {
+    "check_desc": "",
+    "input_format": "unknown",
+    "bypass_class": "unknown"
+  },
+  "trigger_mode": "sync_call",
+  "notes": ""
+}

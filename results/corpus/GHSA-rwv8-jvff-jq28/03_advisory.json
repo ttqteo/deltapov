@@ -1,0 +1,5 @@
+{
+  "cve_id": "public_0.1.2",
+  "package": "public",
+  "vuln_type": "path_traversal"
+}

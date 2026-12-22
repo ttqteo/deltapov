@@ -1,0 +1,10 @@
+{
+  "exit_code": 1,
+  "duration_s": 0.0,
+  "timed_out": false,
+  "stdout_bytes": 0,
+  "stderr_bytes": 808,
+  "stdout_tail": "",
+  "stderr_tail": "ader:1231:19)\n    at require (node:internal/modules/helpers:177:18)\n    at Object.<anonymous> (/tmp/script.js:4:16)\n    at Module._compile (node:internal/modules/cjs/loader:1364:14)\n\nNode.js v18.20.8\n",
+  "attempt": 1
+}

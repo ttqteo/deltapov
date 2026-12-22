@@ -1,0 +1,55 @@
+CVE-2011-0698      django           vuln=no_callable    -> no_callable
+CVE-2013-4315      django           vuln=no_callable    -> no_callable
+CVE-2017-0359      diffoscope       vuln=no_callable    -> no_callable
+CVE-2021-3281      django           vuln=no_leak        -> no_leak
+CVE-2021-42771     babel            vuln=no_leak        -> no_leak
+CVE-2021-43775     aim              vuln=import_error   -> import_error
+CVE-2021-43831     gradio           vuln=no_leak        -> no_leak
+CVE-2021-45452     django           vuln=import_error   -> import_error
+CVE-2021-46897     coderedcms       vuln=import_error   -> import_error
+CVE-2022-23530     guarddog         vuln=import_error   -> import_error
+CVE-2022-23531     guarddog         vuln=import_error   -> import_error
+CVE-2022-31507     ganga            vuln=no_callable    -> no_callable
+CVE-2023-36827     ethyca-fides     vuln=import_error   -> import_error
+CVE-2023-37474     copyparty        vuln=no_callable    -> no_callable
+CVE-2023-49793     codechecker      vuln=import_error   -> import_error
+CVE-2023-51232     dagster          vuln=no_callable    -> no_callable
+CVE-2023-51449     gradio           vuln=no_callable    -> no_callable
+CVE-2024-10833     dbgpt            vuln=no_callable    -> no_callable
+CVE-2024-11042     invokeai         vuln=timeout        -> timeout
+CVE-2024-23334     aiohttp          vuln=no_callable    -> no_callable
+CVE-2024-27081     esphome          vuln=no_callable    -> no_callable
+CVE-2024-39330     django           vuln=no_leak        -> no_leak
+CVE-2025-51481     dagster          vuln=no_callable    -> no_callable
+CVE-2025-54433     bugsink          vuln=leak           -> reproduced
+CVE-2025-55201     copier           vuln=no_callable    -> no_callable
+CVE-2025-55214     copier           vuln=no_callable    -> no_callable
+CVE-2025-64184     dosage           vuln=no_callable    -> no_callable
+CVE-2025-69226     aiohttp          vuln=no_callable    -> no_callable
+CVE-2025-8917      clearml          vuln=no_leak        -> no_leak
+CVE-2026-12568     bbot             vuln=no_callable    -> no_callable
+CVE-2026-22871     guarddog         vuln=no_callable    -> no_callable
+CVE-2026-23949     jaraco.context   vuln=no_leak        -> no_leak
+CVE-2026-27641     flask-reuploaded vuln=no_callable    -> no_callable
+CVE-2026-27905     bentoml          vuln=no_leak        -> no_leak
+CVE-2026-28414     gradio           vuln=no_leak        -> no_leak
+CVE-2026-29780     eml-parser       vuln=no_callable    -> no_callable
+CVE-2026-29790     dbt-common       vuln=no_leak        -> no_leak
+CVE-2026-32274     black            vuln=no_callable    -> no_callable
+CVE-2026-34726     copier           vuln=no_callable    -> no_callable
+CVE-2026-34730     copier           vuln=no_callable    -> no_callable
+CVE-2026-39981     agixt            vuln=timeout        -> timeout
+CVE-2026-40258     gramps-webapi    vuln=import_error   -> import_error
+CVE-2026-40491     gdown            vuln=no_leak        -> no_leak
+CVE-2026-41205     mako             vuln=no_callable    -> no_callable
+CVE-2026-44307     mako             vuln=no_callable    -> no_callable
+CVE-2026-46345     compliance-trestle vuln=leak           -> leaks_both
+CVE-2026-46383     apm-cli          vuln=no_callable    -> no_callable
+CVE-2026-48099     wsgidav          vuln=no_callable    -> no_callable
+CVE-2026-50180     langroid         -> no_entry_in_patch
+CVE-2026-50181     langroid         vuln=no_leak        -> no_leak
+                   django-sendfile2 vuln=no_callable    -> no_callable
+
+Reproduced 1/51. Funnel: {'no_callable': 27, 'no_leak': 11, 'import_error': 8, 'timeout': 2, 'reproduced': 1, 'leaks_both': 1, 'no_entry_in_patch': 1}
+[written] <REPO>\deltapov\results\pypi\pathtrav_generic.md
+EXIT 0

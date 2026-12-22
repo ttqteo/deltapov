@@ -1,0 +1,110 @@
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remain — skipping sandbox
+
+CVE                    package            cwe       success  via           reason
+-----------------------------------------------------------------------------------------------
+CVE-2014-9682          dns-sync           CWE-78    True     z3            None
+CVE-2017-16029         hostr              CWE-22    True     pbt           confirmed
+CVE-2017-16034         pidusage           CWE-78    False    z3            synthesis_no_trigger
+CVE-2017-16042         growl              CWE-77    False    z3            synthesis_no_trigger
+CVE-2017-16083         node-simple-router CWE-22    True     pbt           confirmed
+CVE-2018-16485         m-server           CWE-22    True     pbt           confirmed
+CVE-2018-16492         extend             CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2018-3715          glance             CWE-22    False    pbt_then_z3   validation_runtime_error
+CVE-2018-3728          hoek               CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2018-3733          crud-file-server   CWE-22    False    pbt_then_z3   synthesis_no_trigger
+CVE-2018-3750          deep-extend        CWE-1321  True     pbt           confirmed
+CVE-2019-10744         lodash             CWE-1321  True     pbt           confirmed
+CVE-2019-10745         assign-deep        CWE-1321  True     pbt           confirmed
+CVE-2019-10788         im-metadata        CWE-77    False    z3            synthesis_llm_error
+CVE-2019-10807         blamer             CWE-77    False    z3            synthesis_llm_error
+CVE-2019-5444          serve-here         CWE-22    False    pbt_then_z3   synthesis_llm_error
+CVE-2020-15123         codecov            CWE-77    False    z3            synthesis_llm_error
+CVE-2020-28490         async-git          CWE-77    False    z3            synthesis_llm_error
+CVE-2020-6836          hot-formula-parser CWE-77    False    z3            synthesis_llm_error
+CVE-2020-7631          diskusage-ng       CWE-77    False    z3            synthesis_llm_error
+CVE-2020-7712          hangersteak        CWE-22    False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7730          bestzip            CWE-77    False    z3            synthesis_llm_error
+CVE-2020-8116          dot-prop           CWE-1321  True     pbt           confirmed
+CVE-2021-23433         algoliasearch-helper CWE-1321  True     pbt           confirmed
+CVE-2021-23436         immer              CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-25927         safe-flat          CWE-1321  True     pbt           confirmed
+GHSA-m4vv-p6fq-jhqp    @vivaxy/here       CWE-22    True     pbt           confirmed
+arpping_2.0.0          arpping            CWE-77    False    z3            synthesis_llm_error
+CVE-2018-3719          mixin-deep         CWE-1321  True     pbt           confirmed
+CVE-2018-3723          defaults-deep      CWE-1321  True     pbt           confirmed
+CVE-2021-26707         merge-deep         CWE-1321  True     pbt           confirmed
+CVE-2019-10793         dot-object         CWE-1321  True     pbt           confirmed
+CVE-2019-10795         undefsafe          CWE-1321  True     pbt           confirmed
+CVE-2020-7618          sds                CWE-1321  True     pbt           confirmed
+CVE-2018-3721          lodash             CWE-1321  True     pbt           confirmed
+CVE-2020-28268         controlled-merge   CWE-1321  True     pbt           confirmed
+CVE-2019-10750         deeply             CWE-1321  True     pbt           confirmed
+CVE-2018-3752          merge-options      CWE-1321  True     pbt           confirmed
+CVE-2021-25916         patchmerge         CWE-1321  True     pbt           confirmed
+CVE-2021-25953         putil-merge        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-24939         supermixer         CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28271         deephas            CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-23807         jsonpointer        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28272         keyget             CWE-1321  True     pbt           confirmed
+CVE-2021-23438         mpath              CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-23434         object-path        CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2020-28273         set-in             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2019-10746         mixin-deep         CWE-1321  True     pbt           confirmed
+CVE-2021-25941         deep-override      CWE-1321  True     pbt           confirmed
+CVE-2021-3645          @viking04/merge    CWE-1321  True     pbt           confirmed
+CVE-2018-16472         cached-path-relative CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-15256         object-path        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28267         @strikeentco/set   CWE-1321  True     pbt           confirmed
+CVE-2020-28281         set-object-value   CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28283         libnested          CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28472         @aws-sdk/shared-ini-file-loader ?         False    ERR           no taint_signature.json / *_dte.json for
+CVE-2020-7638          confinit           CWE-1321  True     pbt           confirmed
+CVE-2020-7704          linux-cmdline      CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7706          connie             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7707          property-expr      CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7722          nodee-utils        CWE-1321  True     pbt           confirmed
+CVE-2020-7751          pathval            CWE-1321  True     pbt           confirmed
+CVE-2020-7772          doc-path           CWE-1321  True     pbt           confirmed
+CVE-2021-23574         js-data            ?         False    ERR           no taint_signature.json / *_dte.json for
+CVE-2021-23624         dotty              CWE-1321  True     pbt           confirmed
+CVE-2021-25913         set-or-get         CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-25952         just-safe-set      CWE-1321  True     pbt           confirmed
+CVE-2021-3766          objection          CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-3815          @fabiocaccamo/utils.js CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+GHSA-45q2-34rf-mr94    mquery             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-6cj2-92m5-7mvp    think-config       CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-cmh5-qc8w-xvcq    i18next            CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-4rvg-955w-h68q    angular-http-server CWE-22    False    pbt_then_z3   synthesis_llm_error
+GHSA-rwv8-jvff-jq28    public             ?         False    ERR           no taint_signature.json / *_dte.json for
+
+confirmed 33/74 (dispatched: PBT-first + REFLECT + Z3-fallback)
+RULE RUN DONE Mon Jul  6 15:26:51 SEAST 2026

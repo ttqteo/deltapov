@@ -1,0 +1,72 @@
+=== PILOT start Sat, Nov 21, 2026 12:51:06 AM ===
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2017-16029         hostr              ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2018-3715          glance             ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2018-3733          crud-file-server   ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2019-10744         lodash             ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2019-5444          serve-here         ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2020-7712          hangersteak        ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-23433         algoliasearch-helper ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-23436         immer              ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-25927         safe-flat          ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+GHSA-m4vv-p6fq-jhqp    @vivaxy/here       ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2014-9682          dns-sync           command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2017-16034         pidusage           command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2017-16042         growl              command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2019-10788         im-metadata        command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2019-10807         blamer             command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2020-15123         codecov            command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2020-28490         async-git          command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2020-6836          hot-formula-parser command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2020-7631          diskusage-ng       command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2020-7730          bestzip            command-injection n/a                     transformational (C4 boundary, no PBT backend)
+arpping_2.0.0          arpping            command-injection n/a                     transformational (C4 boundary, no PBT backend)
+CVE-2017-16083         node-simple-router path-traversal   True           26.08    confirmed
+CVE-2018-16485         m-server           path-traversal   True           18.71    confirmed
+CVE-2018-16492         extend             proto-pollution  True           15.31    confirmed
+CVE-2018-3728          hoek               proto-pollution  True           17.66    confirmed
+CVE-2018-3750          deep-extend        proto-pollution  True           18.97    confirmed
+CVE-2019-10745         assign-deep        proto-pollution  True           28.79    confirmed
+CVE-2020-8116          dot-prop           proto-pollution  True           43.82    confirmed
+
+## Ablation L_cs_rule_keep — per-class (repeat=1)
+- ?: success 0/10
+- command-injection: 11 cases, none PBT-eligible (C4 boundary)
+- path-traversal: success 2/2
+- proto-pollution: success 5/5
+
+[written] results\extra_runs_nov\dev_pilot\L_cs_rule_keep.json
+=== HELDOUT start Sat, Nov 21, 2026 12:53:59 AM ===
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2019-11358         jquery             ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2020-28471         properties-reader  ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2020-7600          querymen           ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2020-7639          eivindfjeldstad-dot ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2020-7720          node-forge         ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2020-7743          mathjs             ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-23370         swiper             ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-23444         jointjs            ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-25915         changeset          ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-25949         set-getter         ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-3918          json-schema        ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2021-4278          tree-kit           ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+GHSA-c3px-v9c7-m734    mithril            ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+GHSA-m7rg-8wvq-846v    nestie             ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+extend-merge_1.0.5     extend-merge       ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+inireader_1.0.0        inireader          ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+nested-property_0.0.5  nested-property    ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+objnest_5.0.0          objnest            ?                False                   404 Client Error for http+docker://localnpipe/v1.56/containers/create:
+CVE-2018-16487         lodash             proto-pollution  False          17.23    no_witness_in_domain
+CVE-2019-10792         bodymen            proto-pollution  False          330.29   witness_oracle_mismatch
+CVE-2020-28495         total.js           proto-pollution  False          30.43    witness_oracle_mismatch
+
+## Ablation L_cs_rule_keep — per-class (repeat=1)
+- ?: success 0/18
+- proto-pollution: success 0/3
+
+[written] results\extra_runs_nov\holdout\L_cs_rule_keep.json
+=== BOTH DONE Sat, Nov 21, 2026  1:00:22 AM ===

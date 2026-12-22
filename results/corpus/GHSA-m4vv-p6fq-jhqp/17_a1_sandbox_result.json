@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "duration_s": 2.9777,
+  "timed_out": false,
+  "stdout_bytes": 51,
+  "stderr_bytes": 0,
+  "stdout_tail": "DELTATAINT_TRIGGERED\nroot:x:0:0:root:/root:/bin/sh\n",
+  "stderr_tail": "",
+  "attempt": 1
+}

@@ -1,0 +1,9 @@
+{
+  "name": "deltapov-pbt-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fixed fast-check harness for the s4 PBT generator (C2).",
+  "dependencies": {
+    "fast-check": "^3.23.2"
+  }
+}

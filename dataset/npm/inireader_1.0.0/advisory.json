@@ -1,0 +1,16 @@
+{
+  "entry_id": "inireader_1.0.0",
+  "cve_id": "inireader_1.0.0",
+  "package": "inireader",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/Ajnasz/IniReader/commit/c260e4e9050c731dbdb88e1d2e23e851528d3d93",
+  "version": "1.0.0",
+  "fixed_version": "2.0.0",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-INIREADER-1054843",
+    ""
+  ]
+}

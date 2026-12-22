@@ -1,0 +1,39 @@
+CVE-2018-3733     # crud-file-server@0.7.0
+CVE-2019-10744    # lodash@4.17.10
+CVE-2018-3728     # hoek@5.0.0
+CVE-2018-16492    # extend@3.0.1
+CVE-2019-10745    # assign-deep@1.0.0
+CVE-2020-8116     # dot-prop@2.0.0
+CVE-2020-28490    # async-git@1.13.1
+CVE-2021-23433    # algoliasearch-helper@3.6.0
+CVE-2021-23436    # immer@8.0.0
+CVE-2021-25927    # flat@5.0.0
+arpping_2.0.0     # arpping@2.0.0   (Snyk-only: SNYK-JS-ARPPING-1060047 — no CVE/GHSA assigned; keeps package_version slug)
+
+# Sprint s3 (2026-05-21): CmdInj cohort for Z3 discrimination test
+CVE-2014-9682     # dns-sync@0.1.0       (regex whitelist sanitizer)
+CVE-2017-16034    # pidusage@1.0.0       (parseInt type coercion)
+CVE-2019-10788    # im-metadata@3.0.1    (regex blacklist sanitizer)
+
+# Sprint s3 (2026-05-21): PathTrav cohort to balance CWE skew (was 1/10 PathTrav)
+CVE-2017-16029    # hostr@2.0.0          (regex blacklist 2-stage)
+CVE-2018-3715     # glance@3.0.0         (prefix-slice equality check)
+
+# ── Expansion to stratified-30 (2026-06-04)
+# PathTrav 3 to 10 (supply ceiling: node-srv dropped — CoffeeScript, out of scope)
+CVE-2017-16083            # node-simple-router@0.10.0
+CVE-2018-16485           # m-server@1.4.0
+CVE-2019-5444            # serve-here.js@1.1.0
+GHSA-4rvg-955w-h68q      # angular-http-server@1.0.0  (GHSA-only)
+GHSA-rwv8-jvff-jq28      # public@0.1.2               (GHSA-only; bin-script JS)
+GHSA-m4vv-p6fq-jhqp       # @vivaxy/here@3.1.0         (GHSA; merge-commit fix; was @vivaxy-here_3.1.0)
+CVE-2020-7712            # hangersteak@0.2.2          (CVE; was hangersteak_0.2.2)
+# CmdInj 5 to 11
+CVE-2017-16042           # growl@1.9.0
+CVE-2019-10807           # blamer@0.1.13
+CVE-2020-15123           # codecov@3.6.4
+CVE-2020-6836            # hot-formula-parser@3.0.0
+CVE-2020-7631            # diskusage-ng@0.2.6
+CVE-2020-7730            # bestzip@2.1.6
+# ProtoPoll 8 to 9
+CVE-2018-3750            # deep-extend@0.5.0

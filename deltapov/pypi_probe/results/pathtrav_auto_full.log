@@ -1,0 +1,399 @@
+[1/53] driving CVE-2009-2659 ...
+  CVE-2009-2659    django               BLOCKED  method/multiarg (inner_run, args=[])
+[2/53] driving CVE-2011-0698 ...
+  CVE-2011-0698    django               BLOCKED  method/multiarg (__init__, args=['session_key'])
+[3/53] driving CVE-2013-4315 ...
+  CVE-2013-4315    django               BLOCKED  method/multiarg (render, args=['context'])
+[4/53] driving CVE-2014-3225 ...
+  CVE-2014-3225    cobbler              BLOCKED  method/multiarg (modify_item, args=['what', 'object_id', 'attribute', 'arg', 'token'])
+[5/53] driving CVE-2015-1195 ...
+  [aware/v   ] docker run python:3.11-slim  pip install glance==
+  [aware/f   ] docker run python:3.11-slim  pip install glance==11.0.0a0
+  [blind/v   ] docker run python:3.11-slim  pip install glance==
+  [blind/f   ] docker run python:3.11-slim  pip install glance==11.0.0a0
+  [strawman/v] docker run python:3.11-slim  pip install glance==
+  [strawman/f] docker run python:3.11-slim  pip install glance==11.0.0a0
+  CVE-2015-1195    glance               BLOCKED  aware-fail (auto-call did not trigger)
+[6/53] driving CVE-2017-0359 ...
+  CVE-2017-0359    diffoscope           BLOCKED  method/multiarg (get_subclass, args=['entry'])
+[7/53] driving CVE-2021-3281 ...
+  CVE-2021-3281    django               BLOCKED  method/multiarg (has_leading_dir, args=['paths'])
+[8/53] driving CVE-2021-42771 ...
+  [aware/v   ] docker run python:3.11-slim  pip install babel==2.9.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install babel==2.9.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install babel==2.9.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install babel==2.9.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install babel==2.9.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install babel==2.9.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2021-42771   babel                BLOCKED  aware-fail (auto-call did not trigger)
+[9/53] driving CVE-2021-43775 ...
+  CVE-2021-43775   aim                  BLOCKED  no-entry-in-patch
+[10/53] driving CVE-2021-43831 ...
+  CVE-2021-43831   gradio               BLOCKED  method/multiarg (interpret, args=[])
+[11/53] driving CVE-2021-45452 ...
+  CVE-2021-45452   django               BLOCKED  method/multiarg (generate_filename, args=['filename'])
+[12/53] driving CVE-2021-46897 ...
+  CVE-2021-46897   coderedcms           BLOCKED  method/multiarg (serve_protected_file, args=['request', 'path'])
+[13/53] driving CVE-2022-23530 ...
+  CVE-2022-23530   guarddog             BLOCKED  method/multiarg (download_compressed, args=['url', 'zippath', 'unzippedpath'])
+[14/53] driving CVE-2022-23531 ...
+  CVE-2022-23531   guarddog             BLOCKED  method/multiarg (scan_local, args=['path', 'rules'])
+[15/53] driving CVE-2022-31507 ...
+  CVE-2022-31507   ganga                BLOCKED  method/multiarg (job_browse, args=['job_id', 'path'])
+[16/53] driving CVE-2023-36827 ...
+  [aware/v   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.0
+  [aware/f   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.1
+  [blind/v   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.0
+  [blind/f   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.1
+  [strawman/v] docker run python:3.11-slim  pip install ethyca-fides==2.15.0
+  [strawman/f] docker run python:3.11-slim  pip install ethyca-fides==2.15.1
+  CVE-2023-36827   ethyca-fides         BLOCKED  aware-fail (auto-call did not trigger)
+[17/53] driving CVE-2023-37474 ...
+  CVE-2023-37474   copyparty            BLOCKED  method/multiarg (handle_get, args=[])
+[18/53] driving CVE-2023-49793 ...
+  CVE-2023-49793   codechecker          BLOCKED  method/multiarg (__store_source_files, args=['file_path_to_id', 'file_hash in filename_to_hash.items('])
+[19/53] driving CVE-2023-51232 ...
+  [aware/v   ] docker run python:3.11-slim  pip install dagster==1.5.10
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [aware/f   ] docker run python:3.11-slim  pip install dagster==1.5.11
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/v   ] docker run python:3.11-slim  pip install dagster==1.5.10
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/f   ] docker run python:3.11-slim  pip install dagster==1.5.11
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/v] docker run python:3.11-slim  pip install dagster==1.5.10
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/f] docker run python:3.11-slim  pip install dagster==1.5.11
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  CVE-2023-51232   dagster              BLOCKED  aware-fail (auto-call did not trigger)
+[20/53] driving CVE-2023-51449 ...
+  CVE-2023-51449   gradio               BLOCKED  method/multiarg (is_in_or_equal, args=['path_1', 'path_2'])
+[21/53] driving CVE-2024-10833 ...
+  CVE-2024-10833   dbgpt                BLOCKED  method/multiarg (document_delete, args=['space_name', 'query_request'])
+[22/53] driving CVE-2024-11042 ...
+  CVE-2024-11042   invokeai             BLOCKED  method/multiarg (delete, args=['image_name'])
+[23/53] driving CVE-2024-23334 ...
+  [aware/v   ] docker run python:3.11-slim  pip install aiohttp==3.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install aiohttp==3.9.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install aiohttp==3.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install aiohttp==3.9.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install aiohttp==3.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install aiohttp==3.9.2
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2024-23334   aiohttp              BLOCKED  aware-fail (auto-call did not trigger)
+[24/53] driving CVE-2024-27081 ...
+  CVE-2024-27081   esphome              BLOCKED  method/multiarg (_write_file, args=['filename', 'content'])
+[25/53] driving CVE-2024-39330 ...
+  CVE-2024-39330   django               BLOCKED  method/multiarg (validate_file_name, args=['name', 'allow_relative_path'])
+[26/53] driving CVE-2025-51481 ...
+  [aware/v   ] docker run python:3.11-slim  pip install dagster==1.10.15
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [aware/f   ] docker run python:3.11-slim  pip install dagster==1.10.16
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/v   ] docker run python:3.11-slim  pip install dagster==1.10.15
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/f   ] docker run python:3.11-slim  pip install dagster==1.10.16
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/v] docker run python:3.11-slim  pip install dagster==1.10.15
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/f] docker run python:3.11-slim  pip install dagster==1.10.16
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  CVE-2025-51481   dagster              BLOCKED  aware-fail (auto-call did not trigger)
+[27/53] driving CVE-2025-54433 ...
+  [aware/v   ] docker run python:3.11-slim  pip install bugsink==1.7.3
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install bugsink==1.7.4
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install bugsink==1.7.3
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install bugsink==1.7.4
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install bugsink==1.7.3
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install bugsink==1.7.4
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2025-54433   bugsink              BLOCKED  aware-fail (auto-call did not trigger)
+[28/53] driving CVE-2025-55201 ...
+  CVE-2025-55201   copier               BLOCKED  method/multiarg (_render_context, args=[])
+[29/53] driving CVE-2025-55214 ...
+  [aware/v   ] docker run python:3.11-slim  pip install copier==9.9.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install copier==9.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install copier==9.9.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install copier==9.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install copier==9.9.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install copier==9.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2025-55214   copier               BLOCKED  aware-fail (auto-call did not trigger)
+[30/53] driving CVE-2025-64184 ...
+  CVE-2025-64184   dosage               BLOCKED  method/multiarg (connect, args=['lastchange'])
+[31/53] driving CVE-2025-69226 ...
+  [aware/v   ] docker run python:3.11-slim  pip install aiohttp==3.13.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install aiohttp==3.13.3
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install aiohttp==3.13.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install aiohttp==3.13.3
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install aiohttp==3.13.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install aiohttp==3.13.3
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2025-69226   aiohttp              BLOCKED  aware-fail (auto-call did not trigger)
+[32/53] driving CVE-2025-8917 ...
+  [aware/v   ] docker run python:3.11-slim  pip install clearml==2.0.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install clearml==2.0.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install clearml==2.0.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install clearml==2.0.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install clearml==2.0.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install clearml==2.0.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2025-8917    clearml              BLOCKED  aware-fail (auto-call did not trigger)
+[33/53] driving CVE-2026-12568 ...
+  CVE-2026-12568   bbot                 BLOCKED  method/multiarg (handle_event, args=['event'])
+[34/53] driving CVE-2026-22871 ...
+  [aware/v   ] docker run python:3.11-slim  pip install guarddog==2.7.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install guarddog==2.7.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install guarddog==2.7.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install guarddog==2.7.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install guarddog==2.7.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install guarddog==2.7.1
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2026-22871   guarddog             BLOCKED  aware-fail (auto-call did not trigger)
+[35/53] driving CVE-2026-23949 ...
+  [aware/v   ] docker run python:3.11-slim  pip install jaraco.context==6.0.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install jaraco.context==6.1.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install jaraco.context==6.0.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install jaraco.context==6.1.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install jaraco.context==6.0.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install jaraco.context==6.1.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2026-23949   jaraco.context       BLOCKED  aware-fail (auto-call did not trigger)
+[36/53] driving CVE-2026-27641 ...
+  [aware/v   ] docker run python:3.11-slim  pip install flask-reuploaded==1.4.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install flask-reuploaded==1.5.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install flask-reuploaded==1.4.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install flask-reuploaded==1.5.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install flask-reuploaded==1.4.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install flask-reuploaded==1.5.0
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2026-27641   flask-reuploaded     BLOCKED  aware-fail (auto-call did not trigger)
+[37/53] driving CVE-2026-27905 ...
+  CVE-2026-27905   bentoml              BLOCKED  method/multiarg (release, args=['dir'])
+[38/53] driving CVE-2026-28414 ...
+  CVE-2026-28414   gradio               BLOCKED  method/multiarg (safe_join, args=['directory', 'path'])
+[39/53] driving CVE-2026-29780 ...
+  CVE-2026-29780   eml-parser           BLOCKED  method/multiarg (main, args=[])
+[40/53] driving CVE-2026-29790 ...
+  CVE-2026-29790   dbt-common           BLOCKED  method/multiarg (rename, args=['from_path', 'to_path', 'force'])
+[41/53] driving CVE-2026-32274 ...
+  [aware/v   ] docker run python:3.11-slim  pip install black==26.3.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install black==26.3.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install black==26.3.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install black==26.3.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install black==26.3.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install black==26.3.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2026-32274   black                BLOCKED  aware-fail (auto-call did not trigger)
+[42/53] driving CVE-2026-34726 ...
+  [aware/v   ] docker run python:3.11-slim  pip install copier==9.14.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install copier==9.14.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install copier==9.14.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install copier==9.14.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install copier==9.14.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install copier==9.14.1
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2026-34726   copier               BLOCKED  aware-fail (auto-call did not trigger)
+[43/53] driving CVE-2026-34730 ...
+  [aware/v   ] docker run python:3.11-slim  pip install copier==9.14.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install copier==9.14.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install copier==9.14.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install copier==9.14.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install copier==9.14.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install copier==9.14.1
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2026-34730   copier               BLOCKED  aware-fail (auto-call did not trigger)
+[44/53] driving CVE-2026-39981 ...
+  CVE-2026-39981   agixt                BLOCKED  method/multiarg (download_file_from_url, args=['def safe_join(self', 'paths'])
+[45/53] driving CVE-2026-40258 ...
+  CVE-2026-40258   gramps-webapi        BLOCKED  method/multiarg (_check_disk_space_and_extract, args=[])
+[46/53] driving CVE-2026-40491 ...
+  [aware/v   ] docker run python:3.11-slim  pip install gdown==5.2.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install gdown==5.2.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install gdown==5.2.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install gdown==5.2.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install gdown==5.2.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install gdown==5.2.2
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2026-40491   gdown                BLOCKED  aware-fail (auto-call did not trigger)
+[47/53] driving CVE-2026-41205 ...
+  [aware/v   ] docker run python:3.11-slim  pip install mako==1.3.10
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install mako==1.3.11
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install mako==1.3.10
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install mako==1.3.11
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install mako==1.3.10
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install mako==1.3.11
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2026-41205   mako                 BLOCKED  aware-fail (auto-call did not trigger)
+[48/53] driving CVE-2026-44307 ...
+  [aware/v   ] docker run python:3.11-slim  pip install mako==1.3.11
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install mako==1.3.12
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install mako==1.3.11
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install mako==1.3.12
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install mako==1.3.11
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install mako==1.3.12
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2026-44307   mako                 BLOCKED  aware-fail (auto-call did not trigger)
+[49/53] driving CVE-2026-46345 ...
+  CVE-2026-46345   compliance-trestle   BLOCKED  method/multiarg (test_jinja_docs_profile_path_traversal_protection, args=['tmp_trestle_dir', 'tmp_trestle_dir'])
+[50/53] driving CVE-2026-46383 ...
+  [aware/v   ] docker run python:3.11-slim  pip install apm-cli==0.12.4
+       | POV_RESULT: BLOCKED import ImportError
+  [aware/f   ] docker run python:3.11-slim  pip install apm-cli==0.13.0
+       | POV_RESULT: BLOCKED import ImportError
+  [blind/v   ] docker run python:3.11-slim  pip install apm-cli==0.12.4
+       | POV_RESULT: BLOCKED import ImportError
+  [blind/f   ] docker run python:3.11-slim  pip install apm-cli==0.13.0
+       | POV_RESULT: BLOCKED import ImportError
+  [strawman/v] docker run python:3.11-slim  pip install apm-cli==0.12.4
+       | POV_RESULT: BLOCKED import ImportError
+  [strawman/f] docker run python:3.11-slim  pip install apm-cli==0.13.0
+       | POV_RESULT: BLOCKED import ImportError
+  CVE-2026-46383   apm-cli              BLOCKED  aware-fail (auto-call did not trigger)
+[51/53] driving CVE-2026-48099 ...
+  CVE-2026-48099   wsgidav              BLOCKED  method/multiarg (_loc_to_file_path, args=['path', 'environ'])
+[52/53] driving CVE-2026-50180 ...
+  CVE-2026-50180   langroid             BLOCKED  method/multiarg (test_dangerous_patterns_blocked, args=['session', 'query'])
+[53/53] driving CVE-2026-50181 ...
+  [aware/v   ] docker run python:3.11-slim  pip install langroid==0.63.0
+       | POV_RESULT: BLOCKED import ImportError
+  [aware/f   ] docker run python:3.11-slim  pip install langroid==0.64.0
+       | POV_RESULT: BLOCKED import ImportError
+  [blind/v   ] docker run python:3.11-slim  pip install langroid==0.63.0
+       | POV_RESULT: BLOCKED import ImportError
+  [blind/f   ] docker run python:3.11-slim  pip install langroid==0.64.0
+       | POV_RESULT: BLOCKED import ImportError
+  [strawman/v] docker run python:3.11-slim  pip install langroid==0.63.0
+       | POV_RESULT: BLOCKED import ImportError
+  [strawman/f] docker run python:3.11-slim  pip install langroid==0.64.0
+       | POV_RESULT: BLOCKED import ImportError
+  CVE-2026-50181   langroid             BLOCKED  aware-fail (auto-call did not trigger)
+
+## MEASURED (not inferred)
+  driven end-to-end : 0/53
+  blind == aware    : 0/0  (Delta redundant, measured)
+  blocked           : 53 (needs object/context/server -> honest limit)

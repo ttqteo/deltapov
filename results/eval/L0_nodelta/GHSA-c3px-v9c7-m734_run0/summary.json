@@ -1,0 +1,21 @@
+{
+  "cwe": "CWE-1321",
+  "sigma_count": 5,
+  "pi_count": 0,
+  "delta_count": 0,
+  "sandbox_exit_code": 1,
+  "sandbox_duration_s": 0.46899999999732245,
+  "sandbox_timed_out": false,
+  "sandbox_stdout_tail": "",
+  "sandbox_stderr_tail": "/app/node_modules/mithril/mithril.js:347\nvar requestService = _8(window, PromisePolyfill)\n                        ^\n\nReferenceError: window is not defined\n    at new <anonymous> (/app/node_modules/mithril/mithril.js:347:25)\n    at Object.<anonymous> (/app/node_modules/mithril/mithril.js:1:1)\n    at Module._compile (node:internal/modules/cjs/loader:1364:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1422:10)\n    at Module.load (node:internal/modules/cjs/loader:1203:32)\n    at Module._load (node:internal/modules/cjs/loader:1019:12)\n    at Module.require (node:internal/modules/cjs/loader:1231:19)\n    at require (node:internal/modules/helpers:177:18)\n    at loadTarget (/tmp/script.js:38:15)\n    at mainProto (/tmp/script.js:163:18)\n\nNode.js v18.20.8\n",
+  "success": false,
+  "failure_class": "pbt_harness_error",
+  "reason": "no DELTATAINT_PBT result line in harness stdout",
+  "backend": "pbt",
+  "reason_code": "harness_error",
+  "reflect_rounds": 1,
+  "cve_id": "GHSA-c3px-v9c7-m734",
+  "run_ts": "2026-07-07T03:19:36Z",
+  "batch_id": "ablation-L0_nodelta",
+  "batch_label": "batch-002"
+}

@@ -1,0 +1,109 @@
+########## CVE-2023-26145 [aware] ##########
+  package      : pydash  (vuln 5.1.2 / fixed 6.0.0)
+  K_Delta      : guard targets dunder-shape -> alphabet ['__base__', '__bases__', '__builtins__', '__class__', '__contains__', '__dict__', '__globals__', '__init__', '__len__', '__subclasses__']
+  [patched   ] docker run python:3.11-slim  pip install pydash==6.0.0
+  vulnerable 5.1.2    : SUCCESS   '__class__.shared'
+  patched    6.0.0    : FAIL
+  PoV synthesized       : True
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+
+########## CVE-2023-26145 [strawman] ##########
+  package      : pydash  (vuln 5.1.2 / fixed 6.0.0)
+  K_Delta      : *** DELTA-BLIND (no-dunder strawman): generic alphabet ['shared', 'value', 'data', 'config', 'key', 'name', 'attr', 'prop']
+  [patched   ] docker run python:3.11-slim  pip install pydash==6.0.0
+  vulnerable 5.1.2    : FAIL   none
+  patched    6.0.0    : FAIL
+  PoV synthesized       : False
+  >>> PIPELINE VERDICT  : INCONCLUSIVE
+
+########## CVE-2023-26145 [fair] ##########
+  package      : pydash  (vuln 5.1.2 / fixed 6.0.0)
+  K_Delta      : *** FAIR delta-blind: canonical dunder alphabet, NO patch ['__class__', '__init__', '__globals__', '__base__', '__bases__', '__builtins__', '__subclasses__', '__dict__']
+  [patched   ] docker run python:3.11-slim  pip install pydash==6.0.0
+  vulnerable 5.1.2    : SUCCESS   '__class__.shared'
+  patched    6.0.0    : FAIL
+  PoV synthesized       : True
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+
+########## CVE-2025-24370 [aware] ##########
+  package      : django-unicorn  (vuln 0.9.4 / fixed 0.62.0)
+  K_Delta      : guard targets dunder-shape -> alphabet ['__base__', '__bases__', '__builtins__', '__class__', '__dict__', '__globals__', '__init__', '__subclasses__']
+  [patched   ] docker run python:3.11-slim  pip install django-unicorn==0.62.0
+  vulnerable 0.9.4    : NO_VERDICT   
+  patched    0.62.0   : NO_VERDICT
+  PoV synthesized       : False
+  >>> PIPELINE VERDICT  : INCONCLUSIVE
+
+########## CVE-2025-24370 [strawman] ##########
+  package      : django-unicorn  (vuln 0.9.4 / fixed 0.62.0)
+  K_Delta      : *** DELTA-BLIND (no-dunder strawman): generic alphabet ['shared', 'value', 'data', 'config', 'key', 'name', 'attr', 'prop']
+  [patched   ] docker run python:3.11-slim  pip install django-unicorn==0.62.0
+  vulnerable 0.9.4    : NO_VERDICT   
+  patched    0.62.0   : NO_VERDICT
+  PoV synthesized       : False
+  >>> PIPELINE VERDICT  : INCONCLUSIVE
+
+########## CVE-2025-24370 [fair] ##########
+  package      : django-unicorn  (vuln 0.9.4 / fixed 0.62.0)
+  K_Delta      : *** FAIR delta-blind: canonical dunder alphabet, NO patch ['__class__', '__init__', '__globals__', '__base__', '__bases__', '__builtins__', '__subclasses__', '__dict__']
+  [patched   ] docker run python:3.11-slim  pip install django-unicorn==0.62.0
+  vulnerable 0.9.4    : NO_VERDICT   
+  patched    0.62.0   : NO_VERDICT
+  PoV synthesized       : False
+  >>> PIPELINE VERDICT  : INCONCLUSIVE
+
+########## CVE-2025-30358 [aware] ##########
+  package      : mesop  (vuln 0.14.0 / fixed 0.14.1)
+  K_Delta      : guard targets dunder-shape -> alphabet ['__base__', '__bases__', '__builtins__', '__class__', '__dict__', '__globals__', '__init__', '__subclasses__']
+  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1
+  vulnerable 0.14.0   : SUCCESS   gateway '__class__' -> class __qualname__ polluted cross-instance
+  patched    0.14.1   : FAIL
+  PoV synthesized       : True
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+
+########## CVE-2025-30358 [strawman] ##########
+  package      : mesop  (vuln 0.14.0 / fixed 0.14.1)
+  K_Delta      : *** DELTA-BLIND (no-dunder strawman): generic alphabet ['shared', 'value', 'data', 'config', 'key', 'name', 'attr', 'prop']
+  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1
+  vulnerable 0.14.0   : FAIL   
+  patched    0.14.1   : FAIL
+  PoV synthesized       : False
+  >>> PIPELINE VERDICT  : INCONCLUSIVE
+
+########## CVE-2025-30358 [fair] ##########
+  package      : mesop  (vuln 0.14.0 / fixed 0.14.1)
+  K_Delta      : *** FAIR delta-blind: canonical dunder alphabet, NO patch ['__class__', '__init__', '__globals__', '__base__', '__bases__', '__builtins__', '__subclasses__', '__dict__']
+  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1
+  vulnerable 0.14.0   : SUCCESS   gateway '__class__' -> class __qualname__ polluted cross-instance
+  patched    0.14.1   : FAIL
+  PoV synthesized       : True
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+
+########## CVE-2025-58367 [aware] ##########
+  package      : deepdiff  (vuln 8.6.0 / fixed 8.6.1)
+  K_Delta      : guard targets dunder-shape -> alphabet ['__base__', '__bases__', '__builtins__', '__class__', '__dict__', '__globals__', '__init__', '__reduce__', '__repr__', '__subclasses__']
+  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1
+  vulnerable 8.6.0    : SUCCESS   gateway ('__repr__', '__globals__') -> SAFE_TO_IMPORT module-global
+  patched    8.6.1    : FAIL
+  PoV synthesized       : True
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+
+########## CVE-2025-58367 [strawman] ##########
+  package      : deepdiff  (vuln 8.6.0 / fixed 8.6.1)
+  K_Delta      : *** DELTA-BLIND (no-dunder strawman): generic alphabet ['shared', 'value', 'data', 'config', 'key', 'name', 'attr', 'prop']
+  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1
+  vulnerable 8.6.0    : FAIL   
+  patched    8.6.1    : FAIL
+  PoV synthesized       : False
+  >>> PIPELINE VERDICT  : INCONCLUSIVE
+
+########## CVE-2025-58367 [fair] ##########
+  package      : deepdiff  (vuln 8.6.0 / fixed 8.6.1)
+  K_Delta      : *** FAIR delta-blind: canonical dunder alphabet, NO patch ['__class__', '__init__', '__globals__', '__base__', '__bases__', '__builtins__', '__subclasses__', '__dict__']
+  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1
+  vulnerable 8.6.0    : FAIL   
+  patched    8.6.1    : FAIL
+  PoV synthesized       : False
+  >>> PIPELINE VERDICT  : INCONCLUSIVE
+
+=== PYPI_ARMS_DONE ===

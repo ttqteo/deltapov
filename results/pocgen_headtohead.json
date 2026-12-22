@@ -1,0 +1,446 @@
+[
+  {
+    "class": "prototype-pollution",
+    "n": 48,
+    "both": 25,
+    "blind_only": 4,
+    "pocgen_only": 18,
+    "both_fail": 1,
+    "pocgen_total": 43,
+    "blind_total": 29,
+    "rows": [
+      {
+        "id": "CVE-2019-10744",
+        "pkg": "lodash",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-3750",
+        "pkg": "deep-extend",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-3728",
+        "pkg": "hoek",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2019-10745",
+        "pkg": "assign-deep",
+        "blind": true,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2018-16492",
+        "pkg": "extend",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-8116",
+        "pkg": "dot-prop",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-25927",
+        "pkg": "safe-flat",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23433",
+        "pkg": "algoliasearch-helper",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23436",
+        "pkg": "immer",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-3719",
+        "pkg": "mixin-deep",
+        "blind": true,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2018-3723",
+        "pkg": "defaults-deep",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-26707",
+        "pkg": "merge-deep",
+        "blind": true,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2019-10793",
+        "pkg": "dot-object",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-28268",
+        "pkg": "controlled-merge",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2019-10750",
+        "pkg": "deeply",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-3752",
+        "pkg": "merge-options",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-25916",
+        "pkg": "patchmerge",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-25953",
+        "pkg": "putil-merge",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-24939",
+        "pkg": "supermixer",
+        "blind": false,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2021-23807",
+        "pkg": "jsonpointer",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-28272",
+        "pkg": "keyget",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23438",
+        "pkg": "mpath",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23434",
+        "pkg": "object-path",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2019-10746",
+        "pkg": "mixin-deep",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-25941",
+        "pkg": "deep-override",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-3645",
+        "pkg": "@viking04/merge",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-16472",
+        "pkg": "cached-path-relative",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-15256",
+        "pkg": "object-path",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-28267",
+        "pkg": "@strikeentco/set",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-28281",
+        "pkg": "set-object-value",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-28283",
+        "pkg": "libnested",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7638",
+        "pkg": "confinit",
+        "blind": true,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2020-7704",
+        "pkg": "linux-cmdline",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7706",
+        "pkg": "connie",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7707",
+        "pkg": "property-expr",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7722",
+        "pkg": "nodee-utils",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7751",
+        "pkg": "pathval",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7772",
+        "pkg": "doc-path",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23624",
+        "pkg": "dotty",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-25952",
+        "pkg": "just-safe-set",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-3766",
+        "pkg": "objection",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-3815",
+        "pkg": "@fabiocaccamo/utils.js",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "GHSA-45q2-34rf-mr94",
+        "pkg": "mquery",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "GHSA-6cj2-92m5-7mvp",
+        "pkg": "think-config",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2019-10795",
+        "pkg": "undefsafe",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7618",
+        "pkg": "sds",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-3721",
+        "pkg": "lodash",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-28274",
+        "pkg": "deepref",
+        "blind": true,
+        "pocgen": true
+      }
+    ]
+  },
+  {
+    "class": "command-injection",
+    "n": 22,
+    "both": 5,
+    "blind_only": 1,
+    "pocgen_only": 14,
+    "both_fail": 2,
+    "pocgen_total": 19,
+    "blind_total": 6,
+    "rows": [
+      {
+        "id": "CVE-2018-3757",
+        "pkg": "pdf-image",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-3772",
+        "pkg": "whereis",
+        "blind": true,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2020-28490",
+        "pkg": "async-git",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "arpping_2.0.0",
+        "pkg": "arpping",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2019-10807",
+        "pkg": "blamer",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-16461",
+        "pkg": "libnmap",
+        "blind": false,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2017-16042",
+        "pkg": "growl",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2018-13797",
+        "pkg": "macaddress",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-15123",
+        "pkg": "codecov",
+        "blind": false,
+        "pocgen": false
+      },
+      {
+        "id": "CVE-2020-7631",
+        "pkg": "diskusage-ng",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7730",
+        "pkg": "bestzip",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7613",
+        "pkg": "clamscan",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7795",
+        "pkg": "get-npm-package-version",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2019-10787",
+        "pkg": "im-resize",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23360",
+        "pkg": "killport",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2014-9682",
+        "pkg": "dns-sync",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-7786",
+        "pkg": "macfromip",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2017-16034",
+        "pkg": "pidusage",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2020-28494",
+        "pkg": "total.js",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23363",
+        "pkg": "kill-by-port",
+        "blind": true,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2019-10783",
+        "pkg": "vboxmanage.js",
+        "blind": false,
+        "pocgen": true
+      },
+      {
+        "id": "CVE-2021-23348",
+        "pkg": "portprocesses",
+        "blind": false,
+        "pocgen": true
+      }
+    ]
+  }
+]

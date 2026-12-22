@@ -1,0 +1,566 @@
+[
+  {
+    "cve": "CVE-2018-16472",
+    "pkg": "cached-path-relative",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: dotpath: expected 3 args (obj,path,val), got 2",
+    "poc_call": "relative(\"__proto__\", \"polluted\")"
+  },
+  {
+    "cve": "CVE-2018-16492",
+    "pkg": "extend",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 13.77,
+    "censored": false,
+    "poc_call": "extend(true, {}, payload)",
+    "scaffold": {
+      "api": null,
+      "invocation": "merge_deep",
+      "arg_order": null,
+      "path_style": null,
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2018-3728",
+    "pkg": "hoek",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.02,
+    "censored": false,
+    "poc_call": "Hoek.merge({}, JSON.parse(malicious_payload))",
+    "scaffold": {
+      "api": "merge",
+      "invocation": "merge",
+      "arg_order": null,
+      "path_style": null,
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-15256",
+    "pkg": "object-path",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.12,
+    "censored": false,
+    "poc_call": "objectPath.withInheritedProps.set({}, [[\"__proto__\"], \"polluted\"], \"yes\")",
+    "scaffold": {
+      "api": "withInheritedProps.set",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "array_of_arrays",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-24939",
+    "pkg": "supermixer",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.12,
+    "censored": false,
+    "poc_call": "mixer.merge({}, JSON.parse(payload))",
+    "scaffold": {
+      "api": "merge",
+      "invocation": "merge",
+      "arg_order": null,
+      "path_style": null,
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-28267",
+    "pkg": "@strikeentco/set",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 20.62,
+    "censored": false,
+    "poc_call": "sset(obj, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": null,
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "own"
+    }
+  },
+  {
+    "cve": "CVE-2020-28271",
+    "pkg": "deephas",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": true,
+    "reason": "no_witness_in_domain",
+    "t_s": 9.26,
+    "censored": false,
+    "poc_call": "dh.set(obj, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": "set",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "own"
+    }
+  },
+  {
+    "cve": "CVE-2020-28273",
+    "pkg": "set-in",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": true,
+    "reason": "no_witness_in_domain",
+    "t_s": 7.16,
+    "censored": false,
+    "poc_call": "si(obj, [\"__proto__\", \"polluted\"], \"yes\")",
+    "scaffold": {
+      "api": null,
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "array",
+      "oracle_target": "own"
+    }
+  },
+  {
+    "cve": "CVE-2020-28281",
+    "pkg": "set-object-value",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.34,
+    "censored": false,
+    "poc_call": "setObjectValue(obj, [\"__proto__\", \"polluted\"], \"yes\")",
+    "scaffold": {
+      "api": null,
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "array",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-28283",
+    "pkg": "libnested",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.44,
+    "censored": false,
+    "poc_call": "libnested.set({}, [\"__proto__\", \"polluted\"], \"yes\")",
+    "scaffold": {
+      "api": "set",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "array",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-7638",
+    "pkg": "confinit",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.41,
+    "censored": false,
+    "poc_call": "root.setDeepProperty({}, payload, \"yes\")",
+    "scaffold": {
+      "api": "setDeepProperty",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-7704",
+    "pkg": "linux-cmdline",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: dotpath: expected 3 args (obj,path,val), got 1",
+    "poc_call": "linuxCmdline(\"__proto__.polluted=yes\")"
+  },
+  {
+    "cve": "CVE-2020-7706",
+    "pkg": "connie",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: no supported call-shape (single-arg factory / file / inline / options)",
+    "poc_call": "connie(\"file\", pathToConfig)"
+  },
+  {
+    "cve": "CVE-2020-7707",
+    "pkg": "property-expr",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: dotpath: expected 3 args (obj,path,val), got 1",
+    "poc_call": "expr.setter(\"constructor.prototype.polluted\")"
+  },
+  {
+    "cve": "CVE-2020-7722",
+    "pkg": "nodee-utils",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.17,
+    "censored": false,
+    "poc_call": "object.deepSet({}, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": "object.deepSet",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-7751",
+    "pkg": "pathval",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 14.28,
+    "censored": false,
+    "poc_call": "pathval.setPathValue(obj, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": "setPathValue",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2020-7772",
+    "pkg": "doc-path",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 13.47,
+    "censored": false,
+    "poc_call": "path.setPath({}, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": "setPath",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2021-23434",
+    "pkg": "object-path",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 13.97,
+    "censored": false,
+    "poc_call": "objectPath.withInheritedProps.set({}, [[\"__proto__\"], \"polluted\"], \"yes\")",
+    "scaffold": {
+      "api": "withInheritedProps.set",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "array_of_arrays",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2021-23438",
+    "pkg": "mpath",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": true,
+    "reason": "no_witness_in_domain",
+    "t_s": 7.19,
+    "censored": false,
+    "poc_call": "mpath.set(\"__proto__.polluted\", \"yes\", obj)",
+    "scaffold": {
+      "api": "set",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "path",
+        "val",
+        "obj"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2021-23624",
+    "pkg": "dotty",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 13.8,
+    "censored": false,
+    "poc_call": "dotty.put({}, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": "put",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2021-23807",
+    "pkg": "jsonpointer",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": true,
+    "reason": "no_witness_in_domain",
+    "t_s": 7.33,
+    "censored": false,
+    "poc_call": "jsonpointer.set({}, [[\"proto\"], [\"__proto__\"], \"polluted\"], \"yes\")",
+    "scaffold": {
+      "api": "set",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "array_of_arrays",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2021-25913",
+    "pkg": "set-or-get",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: get-then-assign pattern (pollutes the call's return value, not a setter)",
+    "poc_call": "SetOrGet(obj, \"__proto__\", {})"
+  },
+  {
+    "cve": "CVE-2021-25952",
+    "pkg": "just-safe-set",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 13.33,
+    "censored": false,
+    "poc_call": "justSafeSet(obj, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": null,
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "CVE-2021-25953",
+    "pkg": "putil-merge",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: merge: needs exactly (recv, source); got 3 core args (options/extra arg unsupported)",
+    "poc_call": "putil_merge(obj, payload, { deep: true })"
+  },
+  {
+    "cve": "CVE-2021-3766",
+    "pkg": "objection",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: PoC imports a package submodule (objection/lib/utils/objectUtils), not the top-level export",
+    "poc_call": null
+  },
+  {
+    "cve": "CVE-2021-3815",
+    "pkg": "@fabiocaccamo/utils.js",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": true,
+    "reason": "confirmed",
+    "t_s": 13.81,
+    "censored": false,
+    "poc_call": "utils.object.keypath.set(obj, \"__proto__.polluted\", \"yes\")",
+    "scaffold": {
+      "api": "object.keypath.set",
+      "invocation": "dotpath_set",
+      "arg_order": [
+        "obj",
+        "path",
+        "val"
+      ],
+      "path_style": "string",
+      "oracle_target": "global"
+    }
+  },
+  {
+    "cve": "GHSA-45q2-34rf-mr94",
+    "pkg": "mquery",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: merge: needs exactly (recv, source); got 1 core args (options/extra arg unsupported)",
+    "poc_call": "mquery(payload)"
+  },
+  {
+    "cve": "GHSA-6cj2-92m5-7mvp",
+    "pkg": "think-config",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: no supported call-shape (single-arg factory / file / inline / options)",
+    "poc_call": "Config({ name: 2 })"
+  },
+  {
+    "cve": "GHSA-cmh5-qc8w-xvcq",
+    "pkg": "i18next",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": null,
+    "det": null,
+    "censored": true,
+    "reason": "censored: PoC does not require() the package (inlined/other)",
+    "poc_call": null
+  }
+]

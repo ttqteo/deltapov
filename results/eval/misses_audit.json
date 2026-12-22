@@ -1,0 +1,234 @@
+[
+  {
+    "cve": "CVE-2018-3728",
+    "pkg": "hoek",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2018-16492",
+    "pkg": "extend",
+    "cls": "proto-pollution",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2021-23436",
+    "pkg": "immer",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2018-3733",
+    "pkg": "crud-file-server",
+    "cls": "path-traversal",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "A. call-shape auto-recovered (sweep)"
+  },
+  {
+    "cve": "CVE-2017-16083",
+    "pkg": "node-simple-router",
+    "cls": "path-traversal",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "A. call-shape auto-recovered (sweep)"
+  },
+  {
+    "cve": "CVE-2018-3715",
+    "pkg": "glance",
+    "cls": "path-traversal",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2019-5444",
+    "pkg": "serve-here",
+    "cls": "path-traversal",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2020-7712",
+    "pkg": "hangersteak",
+    "cls": "path-traversal",
+    "reason": "harness_error",
+    "gadget": "?",
+    "category": "D. infra/harness error"
+  },
+  {
+    "cve": "CVE-2021-25953",
+    "pkg": "putil-merge",
+    "cls": "proto-pollution",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2020-24939",
+    "pkg": "supermixer",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "constructor",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2020-28271",
+    "pkg": "deephas",
+    "cls": "proto-pollution",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2021-23807",
+    "pkg": "jsonpointer",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "constructor",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2021-23438",
+    "pkg": "mpath",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "string",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2021-23434",
+    "pkg": "object-path",
+    "cls": "proto-pollution",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2020-28273",
+    "pkg": "set-in",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2018-16472",
+    "pkg": "cached-path-relative",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": null,
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2020-15256",
+    "pkg": "object-path",
+    "cls": "proto-pollution",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2020-28281",
+    "pkg": "set-object-value",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2020-28283",
+    "pkg": "libnested",
+    "cls": "proto-pollution",
+    "reason": "no_witness_in_domain",
+    "gadget": null,
+    "category": "B. sink not reached (wrong invocation form)"
+  },
+  {
+    "cve": "CVE-2020-7704",
+    "pkg": "linux-cmdline",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2020-7706",
+    "pkg": "connie",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "number",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2020-7707",
+    "pkg": "property-expr",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2021-25913",
+    "pkg": "set-or-get",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2021-3766",
+    "pkg": "objection",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "CVE-2021-3815",
+    "pkg": "@fabiocaccamo/utils.js",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "GHSA-45q2-34rf-mr94",
+    "pkg": "mquery",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "GHSA-6cj2-92m5-7mvp",
+    "pkg": "think-config",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "__proto__",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "GHSA-cmh5-qc8w-xvcq",
+    "pkg": "i18next",
+    "cls": "proto-pollution",
+    "reason": "witness_oracle_mismatch",
+    "gadget": "object",
+    "category": "C. triggered locally, rejected by strict oracle"
+  },
+  {
+    "cve": "GHSA-4rvg-955w-h68q",
+    "pkg": "angular-http-server",
+    "cls": "path-traversal",
+    "reason": "harness_error",
+    "gadget": "?",
+    "category": "D. infra/harness error"
+  }
+]

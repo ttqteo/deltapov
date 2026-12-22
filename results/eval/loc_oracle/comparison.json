@@ -1,0 +1,810 @@
+{
+  "class": "prototype-pollution",
+  "set": "frozen 29 floor-misses of the (stale) L0_singlerun floor; baseline re-run under current config",
+  "n_floor_miss": 29,
+  "n_usable_scaffold": 19,
+  "n_censored": 10,
+  "baseline_current_L0": {
+    "confirmed_on_29": 8,
+    "cves": [
+      "CVE-2020-28267",
+      "CVE-2020-7638",
+      "CVE-2020-7722",
+      "CVE-2020-7751",
+      "CVE-2020-7772",
+      "CVE-2021-23434",
+      "CVE-2021-23624",
+      "CVE-2021-25952"
+    ]
+  },
+  "loc_oracle": {
+    "confirmed_on_29": 15,
+    "cves": [
+      "CVE-2018-16492",
+      "CVE-2018-3728",
+      "CVE-2020-15256",
+      "CVE-2020-24939",
+      "CVE-2020-28267",
+      "CVE-2020-28281",
+      "CVE-2020-28283",
+      "CVE-2020-7638",
+      "CVE-2020-7722",
+      "CVE-2020-7751",
+      "CVE-2020-7772",
+      "CVE-2021-23434",
+      "CVE-2021-23624",
+      "CVE-2021-25952",
+      "CVE-2021-3815"
+    ],
+    "net_new_over_current_config": 7,
+    "net_new_cves": [
+      [
+        "CVE-2018-16492",
+        "extend",
+        "merge_deep",
+        null,
+        null
+      ],
+      [
+        "CVE-2018-3728",
+        "hoek",
+        "merge",
+        "merge",
+        null
+      ],
+      [
+        "CVE-2020-15256",
+        "object-path",
+        "dotpath_set",
+        "withInheritedProps.set",
+        "array_of_arrays"
+      ],
+      [
+        "CVE-2020-24939",
+        "supermixer",
+        "merge",
+        "merge",
+        null
+      ],
+      [
+        "CVE-2020-28281",
+        "set-object-value",
+        "dotpath_set",
+        null,
+        "array"
+      ],
+      [
+        "CVE-2020-28283",
+        "libnested",
+        "dotpath_set",
+        "set",
+        "array"
+      ],
+      [
+        "CVE-2021-3815",
+        "@fabiocaccamo/utils.js",
+        "dotpath_set",
+        "object.keypath.set",
+        "string"
+      ]
+    ],
+    "vs_stale_floor_all_29_missed_lift": 15,
+    "non_monotone_regressions": []
+  },
+  "flip_by_stale_l0_reason": {
+    "no_witness_in_domain": 4,
+    "witness_oracle_mismatch": 11
+  },
+  "still_fail": {
+    "n": 4,
+    "detail": [
+      {
+        "cve": "CVE-2020-28271",
+        "pkg": "deephas",
+        "loc_reason": "no_witness_in_domain",
+        "path_style": "string",
+        "oracle_target": "own"
+      },
+      {
+        "cve": "CVE-2020-28273",
+        "pkg": "set-in",
+        "loc_reason": "no_witness_in_domain",
+        "path_style": "array",
+        "oracle_target": "own"
+      },
+      {
+        "cve": "CVE-2021-23438",
+        "pkg": "mpath",
+        "loc_reason": "no_witness_in_domain",
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      {
+        "cve": "CVE-2021-23807",
+        "pkg": "jsonpointer",
+        "loc_reason": "no_witness_in_domain",
+        "path_style": "array_of_arrays",
+        "oracle_target": "global"
+      }
+    ]
+  },
+  "determinism_repeat2": {
+    "det_ok": 19,
+    "total_usable": 19,
+    "det_diff": []
+  },
+  "overall_floor_current": {
+    "eligible": 48,
+    "l0_confirmed_current": 26,
+    "note": "fresh full-44 eval proto floor under current config"
+  },
+  "staleness": {
+    "stale_file": "results/eval/L0_singlerun.json",
+    "stale_proto_confirmed": 15,
+    "stale_proto_eligible": 44,
+    "config_rescued_among_29": 8,
+    "config_rescued_cves": [
+      "CVE-2020-28267",
+      "CVE-2020-7638",
+      "CVE-2020-7722",
+      "CVE-2020-7751",
+      "CVE-2020-7772",
+      "CVE-2021-23434",
+      "CVE-2021-23624",
+      "CVE-2021-25952"
+    ],
+    "explanation": "current eval_config carries 'Wave-2' call-shape fixes absent when L0_singlerun.json was written; a fresh L0 confirms these 8 without any oracle. They are localization fixed via config."
+  },
+  "censored_list": [
+    {
+      "cve": "CVE-2018-16472",
+      "pkg": "cached-path-relative",
+      "reason": "dotpath: expected 3 args (obj,path,val), got 2",
+      "poc_call": "relative(\"__proto__\", \"polluted\")"
+    },
+    {
+      "cve": "CVE-2020-7704",
+      "pkg": "linux-cmdline",
+      "reason": "dotpath: expected 3 args (obj,path,val), got 1",
+      "poc_call": "linuxCmdline(\"__proto__.polluted=yes\")"
+    },
+    {
+      "cve": "CVE-2020-7706",
+      "pkg": "connie",
+      "reason": "no supported call-shape (single-arg factory / file / inline / options)",
+      "poc_call": "connie(\"file\", pathToConfig)"
+    },
+    {
+      "cve": "CVE-2020-7707",
+      "pkg": "property-expr",
+      "reason": "dotpath: expected 3 args (obj,path,val), got 1",
+      "poc_call": "expr.setter(\"constructor.prototype.polluted\")"
+    },
+    {
+      "cve": "CVE-2021-25913",
+      "pkg": "set-or-get",
+      "reason": "get-then-assign pattern (pollutes the call's return value, not a setter)",
+      "poc_call": "SetOrGet(obj, \"__proto__\", {})"
+    },
+    {
+      "cve": "CVE-2021-25953",
+      "pkg": "putil-merge",
+      "reason": "merge: needs exactly (recv, source); got 3 core args (options/extra arg unsupported)",
+      "poc_call": "putil_merge(obj, payload, { deep: true })"
+    },
+    {
+      "cve": "CVE-2021-3766",
+      "pkg": "objection",
+      "reason": "PoC imports a package submodule (objection/lib/utils/objectUtils), not the top-level export",
+      "poc_call": null
+    },
+    {
+      "cve": "GHSA-45q2-34rf-mr94",
+      "pkg": "mquery",
+      "reason": "merge: needs exactly (recv, source); got 1 core args (options/extra arg unsupported)",
+      "poc_call": "mquery(payload)"
+    },
+    {
+      "cve": "GHSA-6cj2-92m5-7mvp",
+      "pkg": "think-config",
+      "reason": "no supported call-shape (single-arg factory / file / inline / options)",
+      "poc_call": "Config({ name: 2 })"
+    },
+    {
+      "cve": "GHSA-cmh5-qc8w-xvcq",
+      "pkg": "i18next",
+      "reason": "PoC does not require() the package (inlined/other)",
+      "poc_call": null
+    }
+  ],
+  "cases": [
+    {
+      "cve": "CVE-2018-16472",
+      "pkg": "cached-path-relative",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "dotpath: expected 3 args (obj,path,val), got 2",
+      "poc_call": "relative(\"__proto__\", \"polluted\")",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "CVE-2018-16492",
+      "pkg": "extend",
+      "stale_l0_reason": "no_witness_in_domain",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "extend(true, {}, payload)",
+      "scaffold": {
+        "api": null,
+        "invocation": "merge_deep",
+        "arg_order": null,
+        "path_style": null,
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "no_witness_in_domain",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2018-3728",
+      "pkg": "hoek",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "Hoek.merge({}, JSON.parse(malicious_payload))",
+      "scaffold": {
+        "api": "merge",
+        "invocation": "merge",
+        "arg_order": null,
+        "path_style": null,
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-15256",
+      "pkg": "object-path",
+      "stale_l0_reason": "no_witness_in_domain",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "objectPath.withInheritedProps.set({}, [[\"__proto__\"], \"polluted\"], \"yes\")",
+      "scaffold": {
+        "api": "withInheritedProps.set",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "array_of_arrays",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "no_witness_in_domain",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-24939",
+      "pkg": "supermixer",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "mixer.merge({}, JSON.parse(payload))",
+      "scaffold": {
+        "api": "merge",
+        "invocation": "merge",
+        "arg_order": null,
+        "path_style": null,
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-28267",
+      "pkg": "@strikeentco/set",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "sset(obj, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": null,
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "own"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-28271",
+      "pkg": "deephas",
+      "stale_l0_reason": "no_witness_in_domain",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "dh.set(obj, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": "set",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "own"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "no_witness_in_domain",
+      "loc_success": false,
+      "loc_reason": "no_witness_in_domain",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-28273",
+      "pkg": "set-in",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "si(obj, [\"__proto__\", \"polluted\"], \"yes\")",
+      "scaffold": {
+        "api": null,
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "array",
+        "oracle_target": "own"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "no_witness_in_domain",
+      "loc_success": false,
+      "loc_reason": "no_witness_in_domain",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-28281",
+      "pkg": "set-object-value",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "setObjectValue(obj, [\"__proto__\", \"polluted\"], \"yes\")",
+      "scaffold": {
+        "api": null,
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "array",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-28283",
+      "pkg": "libnested",
+      "stale_l0_reason": "no_witness_in_domain",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "libnested.set({}, [\"__proto__\", \"polluted\"], \"yes\")",
+      "scaffold": {
+        "api": "set",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "array",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "no_witness_in_domain",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-7638",
+      "pkg": "confinit",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "root.setDeepProperty({}, payload, \"yes\")",
+      "scaffold": {
+        "api": "setDeepProperty",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-7704",
+      "pkg": "linux-cmdline",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "dotpath: expected 3 args (obj,path,val), got 1",
+      "poc_call": "linuxCmdline(\"__proto__.polluted=yes\")",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "CVE-2020-7706",
+      "pkg": "connie",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "no supported call-shape (single-arg factory / file / inline / options)",
+      "poc_call": "connie(\"file\", pathToConfig)",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "CVE-2020-7707",
+      "pkg": "property-expr",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "dotpath: expected 3 args (obj,path,val), got 1",
+      "poc_call": "expr.setter(\"constructor.prototype.polluted\")",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "CVE-2020-7722",
+      "pkg": "nodee-utils",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "object.deepSet({}, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": "object.deepSet",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-7751",
+      "pkg": "pathval",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "pathval.setPathValue(obj, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": "setPathValue",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2020-7772",
+      "pkg": "doc-path",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "path.setPath({}, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": "setPath",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2021-23434",
+      "pkg": "object-path",
+      "stale_l0_reason": "no_witness_in_domain",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "objectPath.withInheritedProps.set({}, [[\"__proto__\"], \"polluted\"], \"yes\")",
+      "scaffold": {
+        "api": "withInheritedProps.set",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "array_of_arrays",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2021-23438",
+      "pkg": "mpath",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "mpath.set(\"__proto__.polluted\", \"yes\", obj)",
+      "scaffold": {
+        "api": "set",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "path",
+          "val",
+          "obj"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "no_witness_in_domain",
+      "loc_success": false,
+      "loc_reason": "no_witness_in_domain",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2021-23624",
+      "pkg": "dotty",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "dotty.put({}, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": "put",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2021-23807",
+      "pkg": "jsonpointer",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "jsonpointer.set({}, [[\"proto\"], [\"__proto__\"], \"polluted\"], \"yes\")",
+      "scaffold": {
+        "api": "set",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "array_of_arrays",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": false,
+      "loc_reason": "no_witness_in_domain",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2021-25913",
+      "pkg": "set-or-get",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "get-then-assign pattern (pollutes the call's return value, not a setter)",
+      "poc_call": "SetOrGet(obj, \"__proto__\", {})",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "CVE-2021-25952",
+      "pkg": "just-safe-set",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "justSafeSet(obj, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": null,
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": true,
+      "l0_fresh_reason": "confirmed",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "CVE-2021-25953",
+      "pkg": "putil-merge",
+      "stale_l0_reason": "no_witness_in_domain",
+      "censored": true,
+      "censor_reason": "merge: needs exactly (recv, source); got 3 core args (options/extra arg unsupported)",
+      "poc_call": "putil_merge(obj, payload, { deep: true })",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "no_witness_in_domain",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "CVE-2021-3766",
+      "pkg": "objection",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "PoC imports a package submodule (objection/lib/utils/objectUtils), not the top-level export",
+      "poc_call": null,
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "CVE-2021-3815",
+      "pkg": "@fabiocaccamo/utils.js",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": false,
+      "censor_reason": null,
+      "poc_call": "utils.object.keypath.set(obj, \"__proto__.polluted\", \"yes\")",
+      "scaffold": {
+        "api": "object.keypath.set",
+        "invocation": "dotpath_set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "path_style": "string",
+        "oracle_target": "global"
+      },
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": true,
+      "loc_reason": "confirmed",
+      "loc_det": true
+    },
+    {
+      "cve": "GHSA-45q2-34rf-mr94",
+      "pkg": "mquery",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "merge: needs exactly (recv, source); got 1 core args (options/extra arg unsupported)",
+      "poc_call": "mquery(payload)",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "GHSA-6cj2-92m5-7mvp",
+      "pkg": "think-config",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "no supported call-shape (single-arg factory / file / inline / options)",
+      "poc_call": "Config({ name: 2 })",
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    },
+    {
+      "cve": "GHSA-cmh5-qc8w-xvcq",
+      "pkg": "i18next",
+      "stale_l0_reason": "witness_oracle_mismatch",
+      "censored": true,
+      "censor_reason": "PoC does not require() the package (inlined/other)",
+      "poc_call": null,
+      "scaffold": null,
+      "l0_fresh_success": false,
+      "l0_fresh_reason": "witness_oracle_mismatch",
+      "loc_success": null,
+      "loc_reason": null,
+      "loc_det": null
+    }
+  ],
+  "self_check": {
+    "ok": true,
+    "errors": []
+  }
+}

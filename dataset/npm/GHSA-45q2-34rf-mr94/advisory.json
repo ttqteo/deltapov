@@ -1,0 +1,17 @@
+{
+  "entry_id": "mquery_3.2.1",
+  "cve_id": "mquery_3.2.1",
+  "package": "mquery",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/aheckmann/mquery/commit/158f059e058579d2d08c2f1380689f5f69336778",
+  "version": "3.2.1",
+  "ghsa_id": "GHSA-45q2-34rf-mr94",
+  "fixed_version": "3.2.5",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-MQUERY-1089718",
+    "https://github.com/advisories/GHSA-45q2-34rf-mr94"
+  ]
+}

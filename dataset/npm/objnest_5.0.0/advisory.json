@@ -1,0 +1,16 @@
+{
+  "entry_id": "objnest_5.0.0",
+  "cve_id": "objnest_5.0.0",
+  "package": "objnest",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/okunishinishi/node-objnest/commit/c541e1a775b562d63402a14dac9f8cbc52b116d7",
+  "version": "5.0.0",
+  "fixed_version": "5.1.0",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-OBJNEST-1041787",
+    ""
+  ]
+}

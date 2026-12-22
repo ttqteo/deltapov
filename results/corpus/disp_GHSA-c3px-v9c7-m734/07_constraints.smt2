@@ -1,0 +1,11 @@
+(set-logic ALL)
+(declare-const string String)
+(declare-const p1 String)
+(declare-const p2 String)
+(declare-const p3 String)
+(declare-const p0 String)
+; --- strategy-specific constraints ---
+(declare-const key String)
+(assert (or (= key "__proto__") (= key "constructor") (= key "prototype")))
+(check-sat)
+(get-model)

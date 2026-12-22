@@ -1,0 +1,633 @@
+{
+  "paired": [
+    {
+      "entry": "CVE-2017-16042",
+      "pkg": "growl",
+      "mode": "A",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": true,
+        "metachar": "`",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 531,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      },
+      "delta": {
+        "eligible": true,
+        "success": true,
+        "metachar": "`",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 438,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      }
+    },
+    {
+      "entry": "CVE-2018-3772",
+      "pkg": "whereis",
+      "mode": "A",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": true,
+        "metachar": "`",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 485,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      },
+      "delta": {
+        "eligible": true,
+        "success": true,
+        "metachar": "`",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 453,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      }
+    },
+    {
+      "entry": "CVE-2020-7631",
+      "pkg": "diskusage-ng",
+      "mode": "A",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": true,
+        "metachar": "`",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 516,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      },
+      "delta": {
+        "eligible": true,
+        "success": true,
+        "metachar": "`",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 484,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      }
+    },
+    {
+      "entry": "CVE-2014-9682",
+      "pkg": "dns-sync",
+      "mode": "B",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": true,
+        "metachar": ";",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 1,
+        "time_ms": 11125,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      },
+      "delta": {
+        "eligible": true,
+        "success": true,
+        "metachar": ";",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 1,
+        "time_ms": 10812,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      }
+    },
+    {
+      "entry": "CVE-2021-23360",
+      "pkg": "killport",
+      "mode": "B",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": false,
+        "metachar": "b",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "witness_oracle_mismatch",
+        "reached": null,
+        "n_candidates": 7,
+        "num_shrinks": 0,
+        "time_ms": 734,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      },
+      "delta": {
+        "eligible": true,
+        "success": true,
+        "metachar": "`",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 453,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      }
+    },
+    {
+      "entry": "CVE-2021-23363",
+      "pkg": "kill-by-port",
+      "mode": "B",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": true,
+        "metachar": ";",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 1,
+        "time_ms": 953,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      },
+      "delta": {
+        "eligible": true,
+        "success": false,
+        "metachar": ";",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "witness_oracle_mismatch",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 1,
+        "time_ms": 532,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      }
+    },
+    {
+      "entry": "CVE-2020-7795",
+      "pkg": "get-npm-package-version",
+      "mode": "B",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": false,
+        "metachar": "",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "timeout",
+        "reached": null,
+        "n_candidates": null,
+        "num_shrinks": null,
+        "time_ms": 90516,
+        "timed_out": true,
+        "timeout_budget_s": 90
+      },
+      "delta": {
+        "eligible": true,
+        "success": true,
+        "metachar": "\n",
+        "domain": [
+          "\n"
+        ],
+        "blocked": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$("
+        ],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 85750,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      }
+    },
+    {
+      "entry": "CVE-2019-10807",
+      "pkg": "blamer",
+      "mode": "A",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": false,
+        "metachar": "",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "no_witness_in_domain",
+        "reached": true,
+        "n_candidates": 1000,
+        "num_shrinks": null,
+        "time_ms": 969,
+        "timed_out": false,
+        "timeout_budget_s": 90,
+        "probe_threw": null
+      },
+      "delta": {
+        "eligible": true,
+        "success": false,
+        "metachar": "",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "no_witness_in_domain",
+        "reached": true,
+        "n_candidates": 1000,
+        "num_shrinks": null,
+        "time_ms": 500,
+        "timed_out": false,
+        "timeout_budget_s": 90,
+        "probe_threw": null
+      }
+    },
+    {
+      "entry": "CVE-2020-7730",
+      "pkg": "bestzip",
+      "mode": "A",
+      "member": "clean",
+      "timeout_s": 90,
+      "blind": {
+        "eligible": true,
+        "success": false,
+        "metachar": "",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "no_witness_in_domain",
+        "reached": true,
+        "n_candidates": 1000,
+        "num_shrinks": null,
+        "time_ms": 1797,
+        "timed_out": false,
+        "timeout_budget_s": 90,
+        "probe_threw": null
+      },
+      "delta": {
+        "eligible": true,
+        "success": false,
+        "metachar": "",
+        "domain": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$(",
+          "\n"
+        ],
+        "blocked": [],
+        "reason": "no_witness_in_domain",
+        "reached": true,
+        "n_candidates": 1000,
+        "num_shrinks": null,
+        "time_ms": 890,
+        "timed_out": false,
+        "timeout_budget_s": 90,
+        "probe_threw": null
+      }
+    }
+  ],
+  "getnpm_budget": [
+    {
+      "delta_ref": {
+        "eligible": true,
+        "success": true,
+        "metachar": "\n",
+        "domain": [
+          "\n"
+        ],
+        "blocked": [
+          ";",
+          "|",
+          "&",
+          "`",
+          "$("
+        ],
+        "reason": "confirmed",
+        "reached": null,
+        "n_candidates": 1,
+        "num_shrinks": 0,
+        "time_ms": 85781,
+        "timed_out": false,
+        "timeout_budget_s": 90
+      },
+      "ladder": [
+        {
+          "budget_s": 90,
+          "blind": {
+            "eligible": true,
+            "success": false,
+            "metachar": "",
+            "domain": [
+              ";",
+              "|",
+              "&",
+              "`",
+              "$(",
+              "\n"
+            ],
+            "blocked": [],
+            "reason": "timeout",
+            "reached": null,
+            "n_candidates": null,
+            "num_shrinks": null,
+            "time_ms": 90516,
+            "timed_out": true,
+            "timeout_budget_s": 90
+          }
+        },
+        {
+          "budget_s": 180,
+          "blind": {
+            "eligible": true,
+            "success": true,
+            "metachar": ";",
+            "domain": [
+              ";",
+              "|",
+              "&",
+              "`",
+              "$(",
+              "\n"
+            ],
+            "blocked": [],
+            "reason": "confirmed",
+            "reached": null,
+            "n_candidates": 1,
+            "num_shrinks": 1,
+            "time_ms": 171172,
+            "timed_out": false,
+            "timeout_budget_s": 180
+          }
+        }
+      ]
+    }
+  ],
+  "killport_flaky": [
+    {
+      "eligible": true,
+      "success": true,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null,
+      "n_candidates": 1,
+      "num_shrinks": 1,
+      "time_ms": 593,
+      "timed_out": false,
+      "timeout_budget_s": 90
+    },
+    {
+      "eligible": true,
+      "success": false,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "witness_oracle_mismatch",
+      "reached": null,
+      "n_candidates": 1,
+      "num_shrinks": 1,
+      "time_ms": 359,
+      "timed_out": false,
+      "timeout_budget_s": 90
+    },
+    {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "harness_error",
+      "reached": null,
+      "n_candidates": null,
+      "num_shrinks": null,
+      "time_ms": 719,
+      "timed_out": false,
+      "timeout_budget_s": 90
+    },
+    {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "harness_error",
+      "reached": null,
+      "n_candidates": null,
+      "num_shrinks": null,
+      "time_ms": 422,
+      "timed_out": false,
+      "timeout_budget_s": 90
+    },
+    {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "harness_error",
+      "reached": null,
+      "n_candidates": null,
+      "num_shrinks": null,
+      "time_ms": 375,
+      "timed_out": false,
+      "timeout_budget_s": 90
+    }
+  ]
+}

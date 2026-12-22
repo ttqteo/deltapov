@@ -1,0 +1,90 @@
+[
+  {
+    "cve": "CVE-2017-16029",
+    "pkg": "hostr",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.06
+  },
+  {
+    "cve": "CVE-2018-16485",
+    "pkg": "m-server",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.5
+  },
+  {
+    "cve": "GHSA-m4vv-p6fq-jhqp",
+    "pkg": "@vivaxy/here",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 8.36
+  },
+  {
+    "cve": "CVE-2018-3733",
+    "pkg": "crud-file-server",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 6.81
+  },
+  {
+    "cve": "CVE-2017-16083",
+    "pkg": "node-simple-router",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 6.86
+  },
+  {
+    "cve": "CVE-2018-3715",
+    "pkg": "glance",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 6.64
+  },
+  {
+    "cve": "CVE-2019-5444",
+    "pkg": "serve-here",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 3.62
+  },
+  {
+    "cve": "CVE-2020-7712",
+    "pkg": "hangersteak",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "harness_error",
+    "t_s": 3.48
+  }
+]

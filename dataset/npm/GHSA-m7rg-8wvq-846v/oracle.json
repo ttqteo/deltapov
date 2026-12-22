@@ -1,0 +1,4 @@
+{
+  "sink": "dist/index.js:29:14",
+  "source": "SecBench.js per-package package.json"
+}

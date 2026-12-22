@@ -1,0 +1,478 @@
+{
+  "CVE-2018-16487": {
+    "pkg": "lodash",
+    "ver": "4.17.9",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-28274": {
+    "pkg": "deepref",
+    "ver": "1.1.1",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": true,
+      "cwe": "CWE-1321",
+      "via": "pbt",
+      "reason": "confirmed"
+    },
+    "classification": "confirmed"
+  },
+  "CVE-2020-7639": {
+    "pkg": "eivindfjeldstad-dot",
+    "ver": "0.0.1",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-25949": {
+    "pkg": "set-getter",
+    "ver": "0.1.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-4278": {
+    "pkg": "tree-kit",
+    "ver": "0.6.1",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-28471": {
+    "pkg": "properties-reader",
+    "ver": "2.0.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "GHSA-m7rg-8wvq-846v": {
+    "pkg": "nestie",
+    "ver": "1.0.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2019-11358": {
+    "pkg": "jquery",
+    "ver": "1.11.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-7743": {
+    "pkg": "mathjs",
+    "ver": "7.4.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-23370": {
+    "pkg": "swiper",
+    "ver": "6.5.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2019-10792": {
+    "pkg": "bodymen",
+    "ver": "1.0.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-7600": {
+    "pkg": "querymen",
+    "ver": "2.1.3",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-7720": {
+    "pkg": "node-forge",
+    "ver": "0.9.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-25915": {
+    "pkg": "changeset",
+    "ver": "0.1.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-3918": {
+    "pkg": "json-schema",
+    "ver": "0.3.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "GHSA-c3px-v9c7-m734": {
+    "pkg": "mithril",
+    "ver": "1.0.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "validation_runtime_error"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-28495": {
+    "pkg": "total.js",
+    "ver": "3.4.6",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-23444": {
+    "pkg": "jointjs",
+    "ver": "3.4.0",
+    "cls": "proto",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-1321",
+      "via": "pbt_then_z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2018-13797": {
+    "pkg": "macaddress",
+    "ver": "0.2.8",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2018-16461": {
+    "pkg": "libnmap",
+    "ver": "0.4.11",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2018-16462": {
+    "pkg": "diskstats",
+    "ver": "0.0.2",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2018-3757": {
+    "pkg": "pdf-image",
+    "ver": "1.0.5",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2018-3772": {
+    "pkg": "whereis",
+    "ver": "0.4.0",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2019-10776": {
+    "pkg": "scp",
+    "ver": "0.0.3",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2019-10783": {
+    "pkg": "vboxmanage.js",
+    "ver": "1.0.6",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2019-10787": {
+    "pkg": "im-resize",
+    "ver": "2.3.2",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-28494": {
+    "pkg": "total.js",
+    "ver": "3.4.6",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-7613": {
+    "pkg": "clamscan",
+    "ver": "1.2.0",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "validation_runtime_error"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-7786": {
+    "pkg": "macfromip",
+    "ver": "1.1.1",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2020-7795": {
+    "pkg": "get-npm-package-version",
+    "ver": "1.0.6",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": true,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": null
+    },
+    "classification": "confirmed"
+  },
+  "CVE-2021-23348": {
+    "pkg": "portprocesses",
+    "ver": "1.0.4",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-23360": {
+    "pkg": "killport",
+    "ver": "1.0.1",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  },
+  "CVE-2021-23363": {
+    "pkg": "kill-by-port",
+    "ver": "0.0.1",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "sig present",
+    "verdict": {
+      "success": true,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": null
+    },
+    "classification": "confirmed"
+  },
+  "CVE-2021-29300": {
+    "pkg": "samsung-remote",
+    "ver": "1.2.5",
+    "cls": "cmd",
+    "materialized": true,
+    "detail": "materialized",
+    "verdict": {
+      "success": false,
+      "cwe": "CWE-77",
+      "via": "z3",
+      "reason": "synthesis_no_trigger"
+    },
+    "classification": "not-confirmed"
+  }
+}

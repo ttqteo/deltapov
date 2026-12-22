@@ -1,0 +1,4 @@
+{
+  "sink": "lib/read-file.js:11:19",
+  "source": "SecBench.js per-package package.json"
+}

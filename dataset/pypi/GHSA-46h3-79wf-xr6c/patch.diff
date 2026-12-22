@@ -1,0 +1,103 @@
+diff --git a/setup.cfg b/setup.cfg
+index 1a83a33..304e993 100644
+--- a/setup.cfg
++++ b/setup.cfg
+@@ -1,6 +1,6 @@
+ [metadata]
+ name = picklescan
+-version = 0.0.33
++version = 0.0.34
+ author = Matthieu Maitre
+ author_email = mmaitre314@users.noreply.github.com
+ description = Security scanner detecting Python Pickle files performing suspicious actions
+diff --git a/src/picklescan/scanner.py b/src/picklescan/scanner.py
+index 3112dad..ef823b2 100644
+--- a/src/picklescan/scanner.py
++++ b/src/picklescan/scanner.py
+@@ -99,6 +99,7 @@ def __str__(self) -> str:
+ 
+ _unsafe_globals = {
+     "__builtin__": {
++        # Pickle versions 0, 1, 2 have those function under '__builtin__'
+         "eval",
+         "compile",
+         "getattr",
+@@ -106,8 +107,9 @@ def __str__(self) -> str:
+         "exec",
+         "open",
+         "breakpoint",
+-    },  # Pickle versions 0, 1, 2 have those function under '__builtin__'
++    },
+     "builtins": {
++        # Pickle versions 3, 4 have those function under 'builtins'
+         "eval",
+         "compile",
+         "getattr",
+@@ -115,7 +117,7 @@ def __str__(self) -> str:
+         "exec",
+         "open",
+         "breakpoint",
+-    },  # Pickle versions 3, 4 have those function under 'builtins'
++    },
+     "aiohttp": "*",
+     "asyncio": "*",
+     "bdb": "*",
+@@ -127,6 +129,11 @@ def __str__(self) -> str:
+     "numpy.testing._private.utils": "*",  # runstring() in this module is a synonym for exec()
+     "nt": "*",  # Alias for 'os' on Windows. Includes os.system()
+     "posix": "*",  # Alias for 'os' on Linux. Includes os.system()
++    "_operator": {
++        "attrgetter",  # Ex of code execution: operator.attrgetter("system")(__import__("os"))("echo pwned")
++        "itemgetter",
++        "methodcaller",
++    },
+     "operator": {
+         "attrgetter",  # Ex of code execution: operator.attrgetter("system")(__import__("os"))("echo pwned")
+         "itemgetter",
+diff --git a/tests/data2/GHSA-46h3-79wf-xr6c.pkl b/tests/data2/GHSA-46h3-79wf-xr6c.pkl
+new file mode 100644
+index 0000000..753230e
+--- /dev/null
++++ b/tests/data2/GHSA-46h3-79wf-xr6c.pkl
+@@ -0,0 +1,10 @@
++cbuiltins
++__import__
++(Vos
++tRp0
++0c_operator
++attrgetter
++(Vsystem
++tR(g0
++tR(Vecho "pwned by _operator.attrgetter"
++tR.
+\ No newline at end of file
+diff --git a/tests/data2/GHSA-955r-x9j8-7rhh.pkl b/tests/data2/GHSA-955r-x9j8-7rhh.pkl
+new file mode 100644
+index 0000000..5d4793e
+--- /dev/null
++++ b/tests/data2/GHSA-955r-x9j8-7rhh.pkl
+@@ -0,0 +1,10 @@
++cbuiltins
++__import__
++(Vos
++tRp0
++0c_operator
++methodcaller
++(Vsystem
++Vecho "pwned by _operator.methodcaller"
++tR(g0
++tR.
+\ No newline at end of file
+diff --git a/tests/test_scanner.py b/tests/test_scanner.py
+index b6295b5..fb437b1 100644
+--- a/tests/test_scanner.py
++++ b/tests/test_scanner.py
+@@ -385,6 +385,8 @@ def test_scan_file_path():
+     assert_scan("malicious1_crc.zip", [Global("builtins", name="eval", safety=SafetyLevel.Dangerous)])
+     assert_scan("keyerror-exploit.pkl", [Global("os", "system", SafetyLevel.Dangerous), Global("unknown", "os", SafetyLevel.Dangerous)])
+     assert_scan("type-confusion-exploit.pkl", [Global("42", "os", SafetyLevel.Suspicious), Global("os", "system", SafetyLevel.Dangerous)])
++    assert_scan("GHSA-955r-x9j8-7rhh.pkl", [Global('_operator', 'methodcaller', SafetyLevel.Dangerous), Global('builtins', '__import__', SafetyLevel.Suspicious)])
++    assert_scan("GHSA-46h3-79wf-xr6c.pkl", [Global('_operator', 'attrgetter', SafetyLevel.Dangerous), Global('builtins', '__import__', SafetyLevel.Suspicious)])
+ 
+ 
+ def test_scan_file_path_npz():

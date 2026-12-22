@@ -1,0 +1,109 @@
+=== RUN L0 (L0 --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval) ===
+   MERGED L0.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': True, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+=== RUN L0_nodelta (L0_nodelta --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval) ===
+   MERGED L0_nodelta.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': True, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+=== RUN L_dom_rule (L_dom_rule --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval) ===
+   MERGED L_dom_rule.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': True, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+=== RUN L_dom_llm (L_dom_llm --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval) ===
+   MERGED L_dom_llm.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': True, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+=== RUN L_cs_rule (L_cs_rule --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval) ===
+   MERGED L_cs_rule.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': False, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+=== RUN L_cs_llm (L_cs_llm --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval) ===
+   MERGED L_cs_llm.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': True, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+=== RUN L0_labelfree (L0 --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval --label-free) ===
+   MERGED L0_labelfree.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': True, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+=== RUN L0_nodelta_labelfree (L0_nodelta --cves CVE-2021-23433,CVE-2019-10795,CVE-2020-7618,CVE-2018-3721 --eval --label-free) ===
+   MERGED L0_nodelta_labelfree.json: 48 -> 52 rows; new-4 success={'CVE-2021-23433': True, 'CVE-2019-10795': True, 'CVE-2020-7618': True, 'CVE-2018-3721': True}
+
+=== PHASE B DONE ===
+{
+  "L0": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 26,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": true,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  },
+  "L0_nodelta": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 26,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": true,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  },
+  "L_dom_rule": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 26,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": true,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  },
+  "L_dom_llm": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 26,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": true,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  },
+  "L_cs_rule": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 25,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": false,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  },
+  "L_cs_llm": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 26,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": true,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  },
+  "L0_labelfree": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 24,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": true,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  },
+  "L0_nodelta_labelfree": {
+    "rows": 52,
+    "was": 48,
+    "success_total": 24,
+    "new4": {
+      "CVE-2021-23433": true,
+      "CVE-2019-10795": true,
+      "CVE-2020-7618": true,
+      "CVE-2018-3721": true
+    }
+  }
+}
+EXPAND B DONE

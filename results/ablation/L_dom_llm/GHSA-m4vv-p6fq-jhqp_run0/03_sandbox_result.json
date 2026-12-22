@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "duration_s": 0.8589999999967404,
+  "timed_out": false,
+  "stdout_tail": "[07:40:59.232]   server: listen http://127.0.0.1:3000/\nDELTATAINT_PBT {\"found\":true,\"witness\":{\"path\":\"../../../etc/passwd\"},\"call_shape\":\"http_server\",\"seed\":8821345,\"numShrinks\":0,\"numRuns\":44}\n",
+  "stderr_tail": ""
+}

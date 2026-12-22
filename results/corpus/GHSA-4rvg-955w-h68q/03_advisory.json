@@ -1,0 +1,5 @@
+{
+  "cve_id": "angular-http-server_1.0.0",
+  "package": "angular-http-server",
+  "vuln_type": "path_traversal"
+}

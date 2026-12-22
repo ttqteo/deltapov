@@ -1,0 +1,15 @@
+[
+  {
+    "cve": "GHSA-4rvg-955w-h68q",
+    "pkg": "angular-http-server",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.1,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  }
+]

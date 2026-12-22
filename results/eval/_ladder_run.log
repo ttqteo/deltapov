@@ -1,0 +1,146 @@
+===== 14:25:44 layer=L_dom_rule =====
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+GHSA-rwv8-jvff-jq28    public             ?                False          no taint_signature.json / *_dte.json for GHSA-rwv8-jvff-jq28
+GHSA-4rvg-955w-h68q    angular-http-server path-traversal   False          harness_error
+CVE-2018-3719          mixin-deep         proto-pollution  True           confirmed
+CVE-2018-3723          defaults-deep      proto-pollution  True           confirmed
+CVE-2018-3752          merge-options      proto-pollution  True           confirmed
+CVE-2019-10750         deeply             proto-pollution  True           confirmed
+CVE-2019-10793         dot-object         proto-pollution  True           confirmed
+CVE-2020-24939         supermixer         proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28268         controlled-merge   proto-pollution  True           confirmed
+CVE-2020-28271         deephas            proto-pollution  False          no_witness_in_domain
+CVE-2020-28272         keyget             proto-pollution  True           confirmed
+CVE-2020-28273         set-in             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23434         object-path        proto-pollution  False          no_witness_in_domain
+CVE-2021-23438         mpath              proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23807         jsonpointer        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25916         patchmerge         proto-pollution  True           confirmed
+CVE-2021-25953         putil-merge        proto-pollution  False          no_witness_in_domain
+CVE-2021-26707         merge-deep         proto-pollution  True           confirmed
+
+## Ablation L_dom_rule — per-class (repeat=1)
+- ?: success 0/1
+- path-traversal: success 0/1
+- proto-pollution: success 9/16
+
+[written] results\eval\L_dom_rule.json
+----- 14:27:45 done L_dom_rule (exit 0) -----
+===== 14:27:45 layer=L_cs_rule =====
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+GHSA-rwv8-jvff-jq28    public             ?                False          no taint_signature.json / *_dte.json for GHSA-rwv8-jvff-jq28
+GHSA-4rvg-955w-h68q    angular-http-server path-traversal   False          harness_error
+CVE-2018-3719          mixin-deep         proto-pollution  True           confirmed
+CVE-2018-3723          defaults-deep      proto-pollution  True           confirmed
+CVE-2018-3752          merge-options      proto-pollution  True           confirmed
+CVE-2019-10750         deeply             proto-pollution  True           confirmed
+CVE-2019-10793         dot-object         proto-pollution  True           confirmed
+CVE-2020-24939         supermixer         proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28268         controlled-merge   proto-pollution  True           confirmed
+CVE-2020-28271         deephas            proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28272         keyget             proto-pollution  True           confirmed
+CVE-2020-28273         set-in             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23434         object-path        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23438         mpath              proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23807         jsonpointer        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25916         patchmerge         proto-pollution  True           confirmed
+CVE-2021-25953         putil-merge        proto-pollution  False          no_witness_in_domain
+CVE-2021-26707         merge-deep         proto-pollution  True           confirmed
+
+## Ablation L_cs_rule — per-class (repeat=1)
+- ?: success 0/1
+- path-traversal: success 0/1
+- proto-pollution: success 9/16
+
+[written] results\eval\L_cs_rule.json
+----- 14:38:46 done L_cs_rule (exit 0) -----
+===== 14:38:46 layer=L_dom_llm =====
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+GHSA-rwv8-jvff-jq28    public             ?                False          no taint_signature.json / *_dte.json for GHSA-rwv8-jvff-jq28
+GHSA-4rvg-955w-h68q    angular-http-server path-traversal   False          harness_error
+CVE-2018-3719          mixin-deep         proto-pollution  True           confirmed
+CVE-2018-3723          defaults-deep      proto-pollution  True           confirmed
+CVE-2018-3752          merge-options      proto-pollution  True           confirmed
+CVE-2019-10750         deeply             proto-pollution  True           confirmed
+CVE-2019-10793         dot-object         proto-pollution  True           confirmed
+CVE-2020-24939         supermixer         proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28268         controlled-merge   proto-pollution  True           confirmed
+CVE-2020-28271         deephas            proto-pollution  False          no_witness_in_domain
+CVE-2020-28272         keyget             proto-pollution  True           confirmed
+CVE-2020-28273         set-in             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23434         object-path        proto-pollution  False          no_witness_in_domain
+CVE-2021-23438         mpath              proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23807         jsonpointer        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25916         patchmerge         proto-pollution  True           confirmed
+CVE-2021-25953         putil-merge        proto-pollution  False          no_witness_in_domain
+CVE-2021-26707         merge-deep         proto-pollution  True           confirmed
+
+## Ablation L_dom_llm — per-class (repeat=1)
+- ?: success 0/1
+- path-traversal: success 0/1
+- proto-pollution: success 9/16
+
+[written] results\eval\L_dom_llm.json
+----- 14:41:32 done L_dom_llm (exit 0) -----
+===== 14:41:32 layer=L_cs_llm =====
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+GHSA-rwv8-jvff-jq28    public             ?                False          no taint_signature.json / *_dte.json for GHSA-rwv8-jvff-jq28
+GHSA-4rvg-955w-h68q    angular-http-server path-traversal   False          harness_error
+CVE-2018-3719          mixin-deep         proto-pollution  True           confirmed
+CVE-2018-3723          defaults-deep      proto-pollution  True           confirmed
+CVE-2018-3752          merge-options      proto-pollution  True           confirmed
+CVE-2019-10750         deeply             proto-pollution  True           confirmed
+CVE-2019-10793         dot-object         proto-pollution  True           confirmed
+CVE-2020-24939         supermixer         proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28268         controlled-merge   proto-pollution  True           confirmed
+CVE-2020-28271         deephas            proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28272         keyget             proto-pollution  True           confirmed
+CVE-2020-28273         set-in             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23434         object-path        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23438         mpath              proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23807         jsonpointer        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25916         patchmerge         proto-pollution  True           confirmed
+CVE-2021-25953         putil-merge        proto-pollution  False          no_witness_in_domain
+CVE-2021-26707         merge-deep         proto-pollution  True           confirmed
+
+## Ablation L_cs_llm — per-class (repeat=1)
+- ?: success 0/1
+- path-traversal: success 0/1
+- proto-pollution: success 9/16
+
+[written] results\eval\L_cs_llm.json
+----- 14:53:46 done L_cs_llm (exit 0) -----
+===== SUMMARY (success/eligible per class) =====
+--- L0 ---
+    ?                  success=0/1
+    path-traversal     success=0/1
+    proto-pollution    success=9/16
+--- L0_nodelta ---
+    ?                  success=0/1
+    path-traversal     success=0/1
+    proto-pollution    success=9/16
+--- L_dom_rule ---
+    ?                  success=0/1
+    path-traversal     success=0/1
+    proto-pollution    success=9/16
+--- L_dom_llm ---
+    ?                  success=0/1
+    path-traversal     success=0/1
+    proto-pollution    success=9/16
+--- L_cs_rule ---
+    ?                  success=0/1
+    path-traversal     success=0/1
+    proto-pollution    success=9/16
+--- L_cs_llm ---
+    ?                  success=0/1
+    path-traversal     success=0/1
+    proto-pollution    success=9/16
+===== ALL DONE 14:53:46 =====

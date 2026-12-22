@@ -1,0 +1,4 @@
+{
+  "sink": "build/utils.js:391:28",
+  "source": "SecBench.js per-package package.json"
+}

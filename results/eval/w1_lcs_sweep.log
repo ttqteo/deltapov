@@ -1,0 +1,15 @@
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2019-10793         dot-object         proto-pollution  True           confirmed
+CVE-2020-28271         deephas            proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28272         keyget             proto-pollution  True           confirmed
+CVE-2020-28273         set-in             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23434         object-path        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23438         mpath              proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23807         jsonpointer        proto-pollution  False          witness_oracle_mismatch
+
+## Ablation L_cs_rule — per-class (repeat=1)
+- proto-pollution: success 2/7
+
+[written] results/eval/L_cs_rule.json

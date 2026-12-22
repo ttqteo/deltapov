@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "failure_class": null,
+  "reason": "pbt witness confirmed by authoritative oracle",
+  "backend": "pbt",
+  "reason_code": "confirmed"
+}

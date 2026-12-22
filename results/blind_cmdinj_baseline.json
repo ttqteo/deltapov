@@ -1,0 +1,1067 @@
+[
+  {
+    "entry": "CVE-2018-3757",
+    "pkg": "pdf-image",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "this.setPdfFileBaseName is not a function"
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "this.setPdfFileBaseName is not a function"
+    }
+  },
+  {
+    "entry": "CVE-2018-3772",
+    "pkg": "whereis",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": true,
+      "metachar": "`",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": true,
+      "metachar": "`",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    }
+  },
+  {
+    "entry": "CVE-2020-28490",
+    "pkg": "async-git",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "arpping_2.0.0",
+    "pkg": "arpping",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "Cannot set properties of undefined (setting 'timeout')"
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "Cannot set properties of undefined (setting 'timeout')"
+    }
+  },
+  {
+    "entry": "CVE-2019-10807",
+    "pkg": "blamer",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": true,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": true,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2018-16461",
+    "pkg": "libnmap",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2017-16042",
+    "pkg": "growl",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": true,
+      "metachar": "`",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": true,
+      "metachar": "`",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    }
+  },
+  {
+    "entry": "CVE-2018-13797",
+    "pkg": "macaddress",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2020-15123",
+    "pkg": "codecov",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2020-7631",
+    "pkg": "diskusage-ng",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": true,
+      "metachar": "`",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": true,
+      "metachar": "`",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    }
+  },
+  {
+    "entry": "CVE-2020-7730",
+    "pkg": "bestzip",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": true,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": true,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2020-7613",
+    "pkg": "clamscan",
+    "mode": "A",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "Class constructor NodeClam cannot be invoked without 'new'"
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "Class constructor NodeClam cannot be invoked without 'new'"
+    }
+  },
+  {
+    "entry": "CVE-2020-6836",
+    "pkg": "hot-formula-parser",
+    "mode": "A",
+    "member": "cwe94",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2020-7795",
+    "pkg": "get-npm-package-version",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "timeout",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": true,
+      "metachar": "\n",
+      "domain": [
+        "\n"
+      ],
+      "blocked": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$("
+      ],
+      "reason": "confirmed",
+      "reached": null
+    }
+  },
+  {
+    "entry": "CVE-2019-10787",
+    "pkg": "im-resize",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "Cannot read properties of undefined (reading 'versions')"
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "Cannot read properties of undefined (reading 'versions')"
+    }
+  },
+  {
+    "entry": "CVE-2021-23360",
+    "pkg": "killport",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": true,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": true,
+      "metachar": "`",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    }
+  },
+  {
+    "entry": "CVE-2014-9682",
+    "pkg": "dns-sync",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": true,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": true,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    }
+  },
+  {
+    "entry": "CVE-2020-7786",
+    "pkg": "macfromip",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2017-16034",
+    "pkg": "pidusage",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2020-28494",
+    "pkg": "total.js",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2021-23363",
+    "pkg": "kill-by-port",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": true,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "harness_error",
+      "reached": null
+    }
+  },
+  {
+    "entry": "CVE-2019-10783",
+    "pkg": "vboxmanage.js",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2021-23348",
+    "pkg": "portprocesses",
+    "mode": "B",
+    "member": "clean",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2018-16462",
+    "pkg": "diskstats",
+    "mode": "A",
+    "member": "collide",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2019-10776",
+    "pkg": "scp",
+    "mode": "A",
+    "member": "collide",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": null
+    }
+  },
+  {
+    "entry": "CVE-2021-29300",
+    "pkg": "samsung-remote",
+    "mode": "B",
+    "member": "collide",
+    "blind": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "TV IP address is required"
+    },
+    "delta": {
+      "eligible": true,
+      "success": false,
+      "metachar": "",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "no_witness_in_domain",
+      "reached": false,
+      "probe_threw": "TV IP address is required"
+    }
+  },
+  {
+    "entry": "CVE-2019-10788",
+    "pkg": "im-metadata",
+    "mode": "B",
+    "member": "pilot",
+    "blind": {
+      "eligible": true,
+      "success": true,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    },
+    "delta": {
+      "eligible": true,
+      "success": true,
+      "metachar": ";",
+      "domain": [
+        ";",
+        "|",
+        "&",
+        "`",
+        "$(",
+        "\n"
+      ],
+      "blocked": [],
+      "reason": "confirmed",
+      "reached": null
+    }
+  }
+]

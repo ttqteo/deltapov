@@ -1,0 +1,692 @@
+{
+  "n_proto": 57,
+  "vuln_trigger": 57,
+  "n_with_usable_fixed": 50,
+  "fixed_block": 31,
+  "full_differential": 31,
+  "excluded_no_fixed": [
+    {
+      "pkg": "extend",
+      "fixed": "1.0.1"
+    },
+    {
+      "pkg": "defaults-deep",
+      "fixed": "0.2.4"
+    },
+    {
+      "pkg": "eivindfjeldstad-dot",
+      "fixed": null
+    },
+    {
+      "pkg": "jointjs",
+      "fixed": null
+    },
+    {
+      "pkg": "safe-flat",
+      "fixed": null
+    },
+    {
+      "pkg": "set-getter",
+      "fixed": null
+    },
+    {
+      "pkg": "tree-kit",
+      "fixed": null
+    }
+  ],
+  "rows": [
+    {
+      "subject": "npm_deep-extend_20180409",
+      "pkg": "deep-extend",
+      "vuln": "0.5.0",
+      "fixed": "0.5.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "npm_defaults-deep_20180215",
+      "pkg": "defaults-deep",
+      "vuln": "0.2.0",
+      "fixed": "0.2.4",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "npm_extend_20180424",
+      "pkg": "extend",
+      "vuln": "3.0.1",
+      "fixed": "1.0.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": false,
+      "fixed_oracle": null
+    },
+    {
+      "subject": "npm_hoek_20180212",
+      "pkg": "hoek",
+      "vuln": "5.0.0",
+      "fixed": "5.0.3",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "npm_merge-options_20180415",
+      "pkg": "merge-options",
+      "vuln": "1.0.0",
+      "fixed": "1.0.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-ALGOLIASEARCHHELPER-1570421",
+      "pkg": "algoliasearch-helper",
+      "vuln": "3.6.0",
+      "fixed": "3.6.2",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-CACHEDPATHRELATIVE-72573",
+      "pkg": "cached-path-relative",
+      "vuln": "1.0.1",
+      "fixed": "1.0.2",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-CHANGESET-1083989",
+      "pkg": "changeset",
+      "vuln": "0.1.0",
+      "fixed": "0.2.6",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-CONNIELANG-598853",
+      "pkg": "connie",
+      "vuln": "0.1.0",
+      "fixed": "0.1.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "NO_VERDICT",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-CONTROLLEDMERGE-1040460",
+      "pkg": "controlled-merge",
+      "vuln": "1.0.0",
+      "fixed": "1.3.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-DEEPLY-451026",
+      "pkg": "deeply",
+      "vuln": "3.0.0",
+      "fixed": "3.1.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-DEEPOVERRIDE-1292344",
+      "pkg": "deep-override",
+      "vuln": "1.0.0",
+      "fixed": "1.0.2",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-DEEPREF-1049536",
+      "pkg": "deepref",
+      "vuln": "1.1.1",
+      "fixed": "1.2.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-DEFAULTSDEEP-173661",
+      "pkg": "defaults-deep",
+      "vuln": "0.2.4",
+      "fixed": "0.2.4",
+      "vuln_trigger": true,
+      "fixed_version_usable": false,
+      "fixed_oracle": null
+    },
+    {
+      "subject": "SNYK-JS-DOCPATH-1011952",
+      "pkg": "doc-path",
+      "vuln": "2.0.0",
+      "fixed": "2.3.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-DOTOBJECT-548905",
+      "pkg": "dot-object",
+      "vuln": "2.1.2",
+      "fixed": "2.1.3",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-DOTPROP-543489",
+      "pkg": "dot-prop",
+      "vuln": "2.0.0",
+      "fixed": "5.1.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-DOTTY-1577292",
+      "pkg": "dotty",
+      "vuln": "0.0.1",
+      "fixed": "0.1.2",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-EIVINDFJELDSTADDOT-564434",
+      "pkg": "eivindfjeldstad-dot",
+      "vuln": "0.0.1",
+      "fixed": null,
+      "vuln_trigger": true,
+      "fixed_version_usable": false,
+      "fixed_oracle": null
+    },
+    {
+      "subject": "SNYK-JS-EXTENDMERGE-609868",
+      "pkg": "extend-merge",
+      "vuln": "1.0.5",
+      "fixed": "1.0.6",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-IMMER-1540542",
+      "pkg": "immer",
+      "vuln": "8.0.0",
+      "fixed": "9.0.6",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-INIREADER-1054843",
+      "pkg": "inireader",
+      "vuln": "1.0.0",
+      "fixed": "2.0.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-JOINTJS-1579578",
+      "pkg": "jointjs",
+      "vuln": "2.2.1",
+      "fixed": null,
+      "vuln_trigger": true,
+      "fixed_version_usable": false,
+      "fixed_oracle": null
+    },
+    {
+      "subject": "SNYK-JS-JSONPOINTER-1577288",
+      "pkg": "jsonpointer",
+      "vuln": "4.0.0",
+      "fixed": "5.0.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-JSONSCHEMA-1920922",
+      "pkg": "json-schema",
+      "vuln": "0.3.0",
+      "fixed": "0.4.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-JUSTSAFESET-1316267",
+      "pkg": "just-safe-set",
+      "vuln": "1.0.0",
+      "fixed": "2.2.2",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-KEYGET-1048048",
+      "pkg": "keyget",
+      "vuln": "2.2.0",
+      "fixed": "2.3.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-LIBNESTED-1054930",
+      "pkg": "libnested",
+      "vuln": "1.5.0",
+      "fixed": "1.5.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-LINUXCMDLINE-598674",
+      "pkg": "linux-cmdline",
+      "vuln": "1.0.0",
+      "fixed": "1.0.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-LODASH-450202",
+      "pkg": "lodash",
+      "vuln": "4.17.10",
+      "fixed": "4.17.12",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-LODASH-608086",
+      "pkg": "lodash",
+      "vuln": "4.17.11",
+      "fixed": "4.17.12",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-MITHRIL-460113",
+      "pkg": "mithril",
+      "vuln": "1.0.0",
+      "fixed": "1.1.7",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-MIXINDEEP-450212",
+      "pkg": "mixin-deep",
+      "vuln": "2.0.0",
+      "fixed": "2.0.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-MPATH-1577289",
+      "pkg": "mpath",
+      "vuln": "0.4.1",
+      "fixed": "0.8.4",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-MQUERY-1089718",
+      "pkg": "mquery",
+      "vuln": "3.2.1",
+      "fixed": "3.2.5",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-NESTEDPROPERTY-1022154",
+      "pkg": "nested-property",
+      "vuln": "0.0.5",
+      "fixed": "3.0.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-NESTIE-1300518",
+      "pkg": "nestie",
+      "vuln": "1.0.0",
+      "fixed": "1.0.2",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-NODEEUTILS-598679",
+      "pkg": "nodee-utils",
+      "vuln": "1.2.2",
+      "fixed": "1.2.3",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-NODEFORGE-598677",
+      "pkg": "node-forge",
+      "vuln": "0.9.0",
+      "fixed": "0.10.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-OBJECTION-1582910",
+      "pkg": "objection",
+      "vuln": "2.0.0",
+      "fixed": "3.0.0-alpha.5",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-OBJECTPATH-1017036",
+      "pkg": "object-path",
+      "vuln": "0.11.4",
+      "fixed": "0.11.6",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-OBJECTPATH-1569453",
+      "pkg": "object-path",
+      "vuln": "0.11.4",
+      "fixed": "0.11.6",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-PATCHMERGE-1086585",
+      "pkg": "patchmerge",
+      "vuln": "1.0.0",
+      "fixed": "1.0.2",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-PATHVAL-596926",
+      "pkg": "pathval",
+      "vuln": "1.1.0",
+      "fixed": "1.1.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-PROPERTIESREADER-1048968",
+      "pkg": "properties-reader",
+      "vuln": "2.0.0",
+      "fixed": "2.2.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-PROPERTYEXPR-598800",
+      "pkg": "property-expr",
+      "vuln": "2.0.2",
+      "fixed": "2.0.3",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-PUTILMERGE-1317077",
+      "pkg": "putil-merge",
+      "vuln": "3.0.0",
+      "fixed": "3.7.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-QUERYMEN-559867",
+      "pkg": "querymen",
+      "vuln": "2.1.3",
+      "fixed": "2.1.4",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-SAFEFLAT-1277112",
+      "pkg": "safe-flat",
+      "vuln": "2.0.1",
+      "fixed": null,
+      "vuln_trigger": true,
+      "fixed_version_usable": false,
+      "fixed_oracle": null
+    },
+    {
+      "subject": "SNYK-JS-SDS-564123",
+      "pkg": "sds",
+      "vuln": "3.2.0",
+      "fixed": "4.0.0",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-SETGETTER-1303099",
+      "pkg": "set-getter",
+      "vuln": "0.1.0",
+      "fixed": null,
+      "vuln_trigger": true,
+      "fixed_version_usable": false,
+      "fixed_oracle": null
+    },
+    {
+      "subject": "SNYK-JS-SETOBJECTVALUE-1054931",
+      "pkg": "set-object-value",
+      "vuln": "0.0.5",
+      "fixed": " 0.0.6",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "NO_VERDICT",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-SWIPER-1088062",
+      "pkg": "swiper",
+      "vuln": "6.5.0",
+      "fixed": "6.5.1",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "POLLUTED",
+      "fixed_block": false,
+      "differential": false
+    },
+    {
+      "subject": "SNYK-JS-THINKCONFIG-1536566",
+      "pkg": "think-config",
+      "vuln": "1.0.0",
+      "fixed": "1.1.3",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-TOTALJS-1046671",
+      "pkg": "total.js",
+      "vuln": "3.4.6",
+      "fixed": "3.4.7",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    },
+    {
+      "subject": "SNYK-JS-TREEKIT-1077068",
+      "pkg": "tree-kit",
+      "vuln": "0.6.1",
+      "fixed": null,
+      "vuln_trigger": true,
+      "fixed_version_usable": false,
+      "fixed_oracle": null
+    },
+    {
+      "subject": "SNYK-JS-UNDEFSAFE-548940",
+      "pkg": "undefsafe",
+      "vuln": "2.0.2",
+      "fixed": "2.0.3",
+      "vuln_trigger": true,
+      "fixed_version_usable": true,
+      "fixed_oracle": "CLEAN",
+      "fixed_block": true,
+      "differential": true
+    }
+  ],
+  "summary_differential": {
+    "vuln_trigger": 57,
+    "n_usable_fixed": 50,
+    "genuine_differential": 31,
+    "non_discriminating_direct_assign": 16,
+    "infra_or_metadata": 3,
+    "direct_assign_pkgs": [
+      "deep-extend",
+      "deeply",
+      "dot-object",
+      "dotty",
+      "extend-merge",
+      "inireader",
+      "json-schema",
+      "lodash",
+      "mpath",
+      "mquery",
+      "objection",
+      "object-path",
+      "object-path",
+      "putil-merge",
+      "sds",
+      "swiper"
+    ],
+    "other": [
+      [
+        "connie",
+        "no_verdict"
+      ],
+      [
+        "deepref",
+        "genuine_but_fixed_pollutes"
+      ],
+      [
+        "set-object-value",
+        "no_verdict"
+      ]
+    ],
+    "reading": "Of PoCGen proto successes replayed with a usable fixed version (50), 31 are genuine patch-differentials; 16 assign Object.prototype directly and pollute the patched version too (non-discriminating); 2 fail to run, 1 (deepref) uses a real __proto__ path yet the tagged fix still pollutes. The differential oracle exposes the 16 that self-report and a vuln-only check both accept."
+  }
+}

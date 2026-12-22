@@ -1,0 +1,16 @@
+feasible	have	ghsa	cve	package	patched	fixtype	commit	range
+1	0	GHSA-qcx9-j53g-ccgf	CVE-2021-32807	accesscontrol	4.3	commit	https://github.com/zopefoundation/AccessControl/commit/b42dd4badf803bb9fb71ac34cd9cb0c249262f2c	>= 4.0, < 4.3
+1	0	GHSA-6c3j-c64m-qhgq	CVE-2019-11358	jquery-rails	4.3.4	commit	https://github.com/jquery/jquery/commit/753d591aea698e57d6db58c9f722cd0808619b1b	< 4.3.4
+1	0	GHSA-cgwc-qvrx-rf7f	CVE-2024-5452	lightning	2.3.3	commit	https://github.com/lightning-ai/pytorch-lightning/commit/330af381de88cff17515418a341cbc1f9f127f9a	< 2.3.3
+1	0	GHSA-f83h-ghpp-7wcc	CVE-2025-70559	pdfminer.six	20251230	commit	https://github.com/pdfminer/pdfminer.six/commit/b808ee05dd7f0c8ea8ec34bdf394d40e63501086	< 20251230
+1	0	GHSA-g4gq-j4p2-j8fr	CVE-2021-32811	zope	4.6.3	commit	https://github.com/zopefoundation/Zope/commit/f72a18dda8e9bf2aedb46168761668464a4be988	>= 4.0, < 4.6.3
+0	1	GHSA-mw26-5g2v-hqw3	CVE-2025-58367	deepdiff	8.6.1	commit	https://github.com/dgilland/pydash/commit/2015f0a4bcdbc3a5b27652e38fe97b3ee13ac15f	>= 5.0.0, <= 8.6.0
+0	1	GHSA-g9wf-5777-gq43	CVE-2025-24370	django-unicorn	0.62.0	commit	https://github.com/adamghill/django-unicorn/commit/17614200f27174f789d4af54cc3a1f2b0df7870c	< 0.62.0
+0	1	GHSA-f3mf-hm6v-jfhh	CVE-2025-30358	mesop	0.14.1	commit	https://github.com/mesop-dev/mesop/commit/748e20d4a363d89b841d62213f5b0c6b4bed788f	< 0.14.1
+0	1	GHSA-538c-55jv-c5g9	CVE-2026-34445	onnx	1.21.0	commit	https://github.com/onnx/onnx/commit/e30c6935d67cc3eca2fa284e37248e7c0036c46b	<= 1.20.1
+0	0	GHSA-rjmp-vjf2-qf4g	CVE-2026-45396	open-webui	0.9.5	tag	https://github.com/open-webui/open-webui/releases/tag/v0.9.5	< 0.9.5
+0	0	GHSA-44vg-5wv2-h2hg	CVE-2026-32640	simpleeval	1.0.5	tag	https://github.com/danthedeckie/simpleeval/releases/tag/1.0.5	< 1.0.5
+0	1	GHSA-ffv6-jj46-x367	CVE-2026-31815	django-unicorn	0.67.0			< 0.67.0
+0	0	GHSA-j9wp-865g-rf48	CVE-2025-5150	docarray				<= 0.40.1
+0	0	GHSA-9xq9-36w5-q796	CVE-2026-46517	lmdeploy				<= 0.12.3
+0	0	GHSA-pj4g-4488-wmxm	CVE-2019-16328	rpyc	4.1.1			= 4.1.0

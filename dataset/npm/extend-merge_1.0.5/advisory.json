@@ -1,0 +1,16 @@
+{
+  "entry_id": "extend-merge_1.0.5",
+  "cve_id": "extend-merge_1.0.5",
+  "package": "extend-merge",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/crysalead-js/extend-merge/commit/6c8dc4e4b5983fa3e85544716f8e347dea2ba3b0",
+  "version": "1.0.5",
+  "fixed_version": "1.0.6",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-EXTENDMERGE-609868",
+    ""
+  ]
+}

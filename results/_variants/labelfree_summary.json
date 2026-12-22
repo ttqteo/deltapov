@@ -1,0 +1,33 @@
+{
+  "universe_bounded": 61,
+  "cwe_routed_confirmed": 32,
+  "covered_by_labelfree_run": 32,
+  "reproduced_identical_verdict": 30,
+  "lost_under_labelfree": [
+    {
+      "cve": "CVE-2018-3750",
+      "pkg": "deep-extend",
+      "routed_cls": "CWE-Unknown",
+      "reason": "transformational (C4 boundary, no PBT backend)"
+    },
+    {
+      "cve": "CVE-2020-7638",
+      "pkg": "confinit",
+      "routed_cls": "path-traversal",
+      "reason": "no_witness_in_domain"
+    }
+  ],
+  "labelfree_blind_vs_aware": {
+    "n": 61,
+    "agree": 60,
+    "discordant": [
+      {
+        "cve": "CVE-2021-23438",
+        "pkg": "mpath",
+        "aware": false,
+        "blind": true
+      }
+    ]
+  },
+  "note": "The losses are misroutings of a deliberately crude patch-code classifier, not cases where advisory prose supplied the answer: one bounded case is routed to the wrong structural class and one to the transformational branch, which has no PBT backend."
+}

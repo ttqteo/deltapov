@@ -1,0 +1,60 @@
+=== L0 (patch-aware floor) ===
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2018-16487         lodash             proto-pollution  False          no_witness_in_domain
+CVE-2019-10792         bodymen            proto-pollution  False          witness_oracle_mismatch
+CVE-2019-11358         jquery             proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28471         properties-reader  proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28495         total.js           proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7600          querymen           proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7639          eivindfjeldstad-dot proto-pollution  False          no_witness_in_domain
+CVE-2020-7720          node-forge         proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7743          mathjs             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23370         swiper             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23444         jointjs            proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25915         changeset          proto-pollution  False          no_witness_in_domain
+CVE-2021-25949         set-getter         proto-pollution  False          witness_oracle_mismatch
+CVE-2021-3918          json-schema        proto-pollution  False          no_witness_in_domain
+CVE-2021-4278          tree-kit           proto-pollution  False          witness_oracle_mismatch
+GHSA-c3px-v9c7-m734    mithril            proto-pollution  False          harness_error
+GHSA-m7rg-8wvq-846v    nestie             proto-pollution  False          witness_oracle_mismatch
+extend-merge_1.0.5     extend-merge       proto-pollution  False          witness_oracle_mismatch
+inireader_1.0.0        inireader          proto-pollution  False          witness_oracle_mismatch
+nested-property_0.0.5  nested-property    proto-pollution  False          no_witness_in_domain
+objnest_5.0.0          objnest            proto-pollution  False          witness_oracle_mismatch
+
+## Ablation L0 — per-class (repeat=1)
+- proto-pollution: success 0/21
+
+[written] results\holdout_a1\L0.json
+=== L0_nodelta (DELTA-BLIND floor) ===
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2018-16487         lodash             proto-pollution  True           confirmed
+CVE-2019-10792         bodymen            proto-pollution  False          witness_oracle_mismatch
+CVE-2019-11358         jquery             proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28471         properties-reader  proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28495         total.js           proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7600          querymen           proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7639          eivindfjeldstad-dot proto-pollution  True           confirmed
+CVE-2020-7720          node-forge         proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7743          mathjs             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23370         swiper             proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23444         jointjs            proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25915         changeset          proto-pollution  False          no_witness_in_domain
+CVE-2021-25949         set-getter         proto-pollution  False          witness_oracle_mismatch
+CVE-2021-3918          json-schema        proto-pollution  False          no_witness_in_domain
+CVE-2021-4278          tree-kit           proto-pollution  False          witness_oracle_mismatch
+GHSA-c3px-v9c7-m734    mithril            proto-pollution  False          harness_error
+GHSA-m7rg-8wvq-846v    nestie             proto-pollution  False          witness_oracle_mismatch
+extend-merge_1.0.5     extend-merge       proto-pollution  False          witness_oracle_mismatch
+inireader_1.0.0        inireader          proto-pollution  False          witness_oracle_mismatch
+nested-property_0.0.5  nested-property    proto-pollution  True           confirmed
+objnest_5.0.0          objnest            proto-pollution  False          witness_oracle_mismatch
+
+## Ablation L0_nodelta — per-class (repeat=1)
+- proto-pollution: success 3/21
+
+[written] results\holdout_a1\L0_nodelta.json

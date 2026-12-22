@@ -1,0 +1,7 @@
+START Mon Jul  6 09:40:04 SEAST 2026
+=== RUN 1: L0 label-free on census (all 48) ===
+=== RUN 1 done Mon Jul  6 09:45:10 SEAST 2026 ===
+=== RUN 2: L_dom_llm on 7 api-fix cases ===
+=== RUN 2 done Mon Jul  6 09:46:01 SEAST 2026 ===
+ALL DONE
+L0_nodelta labelfree census DONE

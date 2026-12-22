@@ -1,0 +1,17 @@
+{
+  "n": 1,
+  "reproduced": 0,
+  "rows": [
+    {
+      "cve": "CVE-2024-11042",
+      "package": "invokeai",
+      "vuln": "5.2.0",
+      "fixed": "5.3.0rc1",
+      "vuln_state": "timeout",
+      "vuln_note": "",
+      "fixed_state": null,
+      "fixed_note": null,
+      "outcome": "timeout"
+    }
+  ]
+}

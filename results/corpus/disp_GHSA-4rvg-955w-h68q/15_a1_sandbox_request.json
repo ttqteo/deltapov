@@ -1,0 +1,6 @@
+{
+  "image": "deltapov-sandbox:angular-http-server-1.0.0",
+  "package": null,
+  "timeout_s": 90,
+  "attempt": 1
+}

@@ -1,0 +1,43 @@
+{
+  "cwe": "CWE-1321",
+  "sigma_count": 12,
+  "pi_count": 0,
+  "delta_count": 3,
+  "signature": {
+    "cve_id": "disp_GHSA-6cj2-92m5-7mvp",
+    "cwe": "CWE-1321",
+    "package": "think-config",
+    "sigma": [
+      "item",
+      "name",
+      "value",
+      "m",
+      "configs",
+      "isMultiModule",
+      "config",
+      "index",
+      "p1",
+      "p2",
+      "p0",
+      "p3"
+    ],
+    "pi": [],
+    "delta": [
+      "if (name.some(item => /^__proto__|prototype|construcotr$/.test(item))) {",
+      "config.set('name.__proto__', 1234);",
+      "t.deepEqual(config.get('name.__proto__'), undefined);"
+    ],
+    "not_san": [
+      "if (name.some(item => /^__proto__|prototype|construcotr$/.test(item))) {",
+      "config.set('name.__proto__', 1234);",
+      "t.deepEqual(config.get('name.__proto__'), undefined);"
+    ],
+    "function_hints": [
+      "set"
+    ],
+    "patch_functions": [
+      "class Config {"
+    ],
+    "diagnostics": {}
+  }
+}

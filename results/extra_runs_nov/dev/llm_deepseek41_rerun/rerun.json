@@ -1,0 +1,65 @@
+{
+  "summary": {
+    "layer": "L_cs_llm",
+    "set": "",
+    "model_tag": "deepseek41",
+    "provider": "river",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "prompt_mode": "neutral",
+    "temperature": 0,
+    "seed": 8821345,
+    "docker_timeout_s": 90,
+    "code_commit": "5a9e3c4cfcf1d789a78b19fcf7453070266bd747",
+    "price_usd_per_1M": {
+      "in": 0.5,
+      "out": 2.0
+    },
+    "n_cases": 1,
+    "n_pass": 0,
+    "n_pass_via_llm": 0,
+    "n_pass_via_llm_dotpath": 0,
+    "n_pass_via_llm_reflect": 0,
+    "n_pass_via_sweep": 0,
+    "n_pass_via_default": 0,
+    "n_llm_invoked": 0,
+    "n_refusal": 0,
+    "n_timeout_affected": 1,
+    "n_clean_verdicts": 0,
+    "n_rerun": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "usd_estimate": 0.0
+  },
+  "rows": [
+    {
+      "cve": "GHSA-cmh5-qc8w-xvcq",
+      "pkg": "i18next",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 114.26,
+      "wall_s": 114.26,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [
+        0
+      ],
+      "docker_runs": 36,
+      "docker_timeouts": 0,
+      "introspect_failed": true,
+      "timeout_affected": true
+    }
+  ]
+}

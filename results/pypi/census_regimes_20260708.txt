@@ -1,0 +1,77 @@
+## Exploit-space census across PyPI regimes (patch-only, witness-free, scalable)
+
+### class_pollution (5)  [bounded]
+    exploit space = dunder gateways; Z3 SAT-census (pypi_sat_census.py) = 3 distinct
+    models (__class__, __repr__, __str__), all universal -> Delta REDUNDANT.
+
+### path_traversal (53)  [bounded]
+    CVE-2009-2659    traversal tokens: ['../']
+    CVE-2011-0698    traversal tokens: ['../']
+    CVE-2013-4315    traversal tokens: ['../']
+    CVE-2014-3225    traversal tokens: []
+    CVE-2015-1195    traversal tokens: []
+    CVE-2017-0359    traversal tokens: []
+    CVE-2021-3281    traversal tokens: ['../']
+    CVE-2021-42771   traversal tokens: []
+    CVE-2021-43775   traversal tokens: ['../']
+    CVE-2021-43831   traversal tokens: []
+    CVE-2021-45452   traversal tokens: ['../', '..\\']
+    CVE-2021-46897   traversal tokens: ['../']
+    CVE-2022-23530   traversal tokens: ['../']
+    CVE-2022-23531   traversal tokens: ['..\\']
+    CVE-2022-31507   traversal tokens: []
+    CVE-2023-36827   traversal tokens: ['../']
+    CVE-2023-37474   traversal tokens: ['../']
+    CVE-2023-49793   traversal tokens: ['../']
+    CVE-2023-51232   traversal tokens: ['../']
+    CVE-2023-51449   traversal tokens: ['../']
+    CVE-2024-10833   traversal tokens: ['../']
+    CVE-2024-11042   traversal tokens: ['../']
+    CVE-2024-23334   traversal tokens: ['../']
+    CVE-2024-27081   traversal tokens: ['../']
+    CVE-2024-39330   traversal tokens: ['..\\']
+    CVE-2025-51481   traversal tokens: ['../']
+    CVE-2025-54433   traversal tokens: []
+    CVE-2025-55201   traversal tokens: ['../']
+    CVE-2025-55214   traversal tokens: ['../', '/abs']
+    CVE-2025-64184   traversal tokens: []
+    CVE-2025-69226   traversal tokens: ['../', '..\\']
+    CVE-2025-8917    traversal tokens: ['../']
+    CVE-2026-12568   traversal tokens: ['../']
+    CVE-2026-22871   traversal tokens: []
+    CVE-2026-23949   traversal tokens: ['../']
+    CVE-2026-27641   traversal tokens: ['../']
+    CVE-2026-27905   traversal tokens: ['../']
+    CVE-2026-28414   traversal tokens: ['../']
+    CVE-2026-29780   traversal tokens: ['../']
+    CVE-2026-29790   traversal tokens: ['../', '..\\', '/abs']
+    CVE-2026-32274   traversal tokens: ['../', '..\\']
+    CVE-2026-34726   traversal tokens: ['../', '/abs']
+    CVE-2026-34730   traversal tokens: ['../', '/abs']
+    CVE-2026-39981   traversal tokens: ['../']
+    CVE-2026-40258   traversal tokens: ['../']
+    CVE-2026-40491   traversal tokens: ['../', '..\\', '/abs']
+    CVE-2026-41205   traversal tokens: ['../', '//']
+    CVE-2026-44307   traversal tokens: ['../', '..\\', '//']
+    CVE-2026-46345   traversal tokens: ['../']
+    CVE-2026-46383   traversal tokens: ['../', '/abs']
+    CVE-2026-48099   traversal tokens: ['../']
+    CVE-2026-50180   traversal tokens: ['../', '..\\']
+    CVE-2026-50181   traversal tokens: ['../']
+    POOLED distinct traversal models: 4  {'../': 42, '..\\': 9, '/abs': 6, '//': 2}
+    all are language-universal traversal tokens -> Delta REDUNDANT (like npm path).
+
+### code+command_injection (53)  [unbounded]
+    exploit space is VALUE-SEMANTIC by regime: the guard-delta filters an unbounded
+    string space (payload = arbitrary code/command), so no finite trigger alphabet exists
+    -- unlike the bounded regimes' small key/token sets. This is structural, holds at scale.
+    detailed guard-delta taxonomy (hand-classified subset, 21/53):
+       {'B': 15, 'A': 2, 'N': 4}  (A=sink-harden B=value-guard C=bounds-trigger N=doc)
+    cases whose guard bounds the trigger to a FINITE value set (C): 0/21
+    => Delta NECESSARY-BUT-UNEXTRACTABLE (0 usable trigger; C=0 on the classified subset).
+
+## crossed boundary (quantitative, scales without witnesses)
+  bounded   class_pollution : 3 universal models   -> Delta redundant
+  bounded   path_traversal  : 4 universal models   -> Delta redundant
+  unbounded injection       : unbounded (0 finite) -> Delta necessary-but-unextractable
+  npm reference bounded     : 4 universal models   -> Delta redundant

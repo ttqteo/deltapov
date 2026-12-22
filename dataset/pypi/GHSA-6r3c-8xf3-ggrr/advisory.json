@@ -1,0 +1,18 @@
+{
+  "entry_id": "django-sendfile2_0.5.1",
+  "cve_id": "",
+  "package": "django-sendfile2",
+  "ecosystem": "PyPI",
+  "vuln_type": "path_traversal",
+  "cwe_ids": [
+    "CWE-22"
+  ],
+  "fix_commit": "https://github.com/moggers87/django-sendfile2/commit/f870c52398a55b9b5189932dd8caa24efb4bc1e1",
+  "version": "0.5.1",
+  "ghsa_id": "GHSA-6r3c-8xf3-ggrr",
+  "fixed_version": "0.6.0",
+  "references": [
+    "https://github.com/moggers87/django-sendfile2/commit/f870c52398a55b9b5189932dd8caa24efb4bc1e1",
+    "https://github.com/advisories/GHSA-6r3c-8xf3-ggrr"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "cve_id": "arpping_2.0.0",
+  "success": false,
+  "reason": "orchestrator: arpping_2.0.0: no strategy registered for CWE-77"
+}

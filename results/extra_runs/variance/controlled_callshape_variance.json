@@ -1,0 +1,22 @@
+{
+  "layer": "L_cs_llm",
+  "k": 5,
+  "temperature": 0,
+  "fresh_cache": true,
+  "n_cases": 1,
+  "verdict_flip_cases": 0,
+  "rows": [
+    {
+      "cve": "CVE-2021-4278",
+      "k": 5,
+      "successes": 5,
+      "p_hat": 1.0,
+      "ci95": [
+        0.566,
+        1.0
+      ],
+      "flip": false,
+      "seq": "TTTTT"
+    }
+  ]
+}

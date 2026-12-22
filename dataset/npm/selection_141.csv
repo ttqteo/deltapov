@@ -1,0 +1,142 @@
+secbench_entry,package,version,class,advisory_id,status,reason
+@vivaxy-here_3.1.0,@vivaxy/here,3.1.0,path traversal,,analysed_set,
+angular-http-server_1.0.0,angular-http-server,1.0.0,path traversal,GHSA-4rvg-955w-h68q,analysed_set,
+crud-file-server_0.7.0,crud-file-server,0.7.0,path traversal,CVE-2018-3733,analysed_set,
+glance_3.0.0,glance,3.0.0,path traversal,CVE-2018-3715,analysed_set,
+hangersteak_0.2.2,hangersteak,0.2.2,path traversal,,analysed_set,
+hostr_2.0.0,hostr,2.0.0,path traversal,CVE-2017-16029,analysed_set,
+m-server_1.4.0,m-server,1.4.0,path traversal,CVE-2018-16485,analysed_set,
+node-simple-router_0.10.0,node-simple-router,0.10.0,path traversal,CVE-2017-16083,analysed_set,
+serve-here.js_1.1.0,serve-here.js,1.1.0,path traversal,CVE-2019-5444,analysed_set,
+algoliasearch-helper_3.6.0,algoliasearch-helper,3.6.0,prototype pollution,CVE-2021-23433,analysed_set,
+assign-deep_1.0.0,assign-deep,1.0.0,prototype pollution,CVE-2019-10745,analysed_set,
+cached-path-relative_1.0.1,cached-path-relative,1.0.1,prototype pollution,CVE-2018-16472,analysed_set,
+confinit_0.3.0,confinit,0.3.0,prototype pollution,CVE-2020-7638,analysed_set,
+connie_0.1.0,connie,0.1.0,prototype pollution,CVE-2020-7706,analysed_set,
+controlled-merge_1.0.0,controlled-merge,1.0.0,prototype pollution,CVE-2020-28268,analysed_set,
+deep-extend_0.5.0,deep-extend,0.5.0,prototype pollution,CVE-2018-3750,analysed_set,
+deep-override_1.0.0,deep-override,1.0.0,prototype pollution,CVE-2021-25941,analysed_set,
+deephas_1.0.5,deephas,1.0.5,prototype pollution,CVE-2020-28271,analysed_set,
+deeply_3.0.0,deeply,3.0.0,prototype pollution,CVE-2019-10750,analysed_set,
+deepref_1.1.1,deepref,1.1.1,prototype pollution,CVE-2020-28274,analysed_set,
+defaults-deep_0.2.0,defaults-deep,0.2.0,prototype pollution,CVE-2018-3723,analysed_set,
+doc-path_2.0.0,doc-path,2.0.0,prototype pollution,CVE-2020-7772,analysed_set,
+dot-object_2.1.2,dot-object,2.1.2,prototype pollution,CVE-2019-10793,analysed_set,
+dot-prop_2.0.0,dot-prop,2.0.0,prototype pollution,CVE-2020-8116,analysed_set,
+dotty_0.0.1,dotty,0.0.1,prototype pollution,CVE-2021-23624,analysed_set,
+extend_3.0.1,extend,3.0.1,prototype pollution,CVE-2018-16492,analysed_set,
+fabiocaccamo-utils.js_0.17.0,@fabiocaccamo/utils.js,0.17.0,prototype pollution,CVE-2021-3815,analysed_set,
+hoek_5.0.0,hoek,5.0.0,prototype pollution,CVE-2018-3728,analysed_set,
+i18next_19.7.0,i18next,19.7.0,prototype pollution,GHSA-cmh5-qc8w-xvcq,analysed_set,
+immer_8.0.0,immer,8.0.0,prototype pollution,CVE-2021-23436,analysed_set,
+jsonpointer_4.0.0,jsonpointer,4.0.0,prototype pollution,CVE-2021-23807,analysed_set,
+just-safe-set_1.0.0,just-safe-set,1.0.0,prototype pollution,CVE-2021-25952,analysed_set,
+keyget_2.2.0,keyget,2.2.0,prototype pollution,CVE-2020-28272,analysed_set,
+libnested_1.5.0,libnested,1.5.0,prototype pollution,CVE-2020-28283,analysed_set,
+linux-cmdline_1.0.0,linux-cmdline,1.0.0,prototype pollution,CVE-2020-7704,analysed_set,
+lodash_4.17.10,lodash,4.17.10,prototype pollution,CVE-2019-10744,analysed_set,
+lodash_4.17.15,lodash,4.17.15,prototype pollution,CVE-2018-3721,analysed_set,
+merge-deep_3.0.0,merge-deep,3.0.0,prototype pollution,CVE-2021-26707,analysed_set,
+merge-options_1.0.0,merge-options,1.0.0,prototype pollution,CVE-2018-3752,analysed_set,
+mixin-deep_1.3.0,mixin-deep,1.3.0,prototype pollution,CVE-2018-3719,analysed_set,
+mixin-deep_2.0.0,mixin-deep,2.0.0,prototype pollution,CVE-2019-10746,analysed_set,
+mpath_0.4.1,mpath,0.4.1,prototype pollution,CVE-2021-23438,analysed_set,
+mquery_3.2.1,mquery,3.2.1,prototype pollution,GHSA-45q2-34rf-mr94,analysed_set,
+nodee-utils_1.2.2,nodee-utils,1.2.2,prototype pollution,CVE-2020-7722,analysed_set,
+object-path_0.11.0,object-path,0.11.4,prototype pollution,CVE-2020-15256,analysed_set,
+object-path_0.11.4,object-path,0.11.4,prototype pollution,CVE-2021-23434,analysed_set,
+objection_2.0.0,objection,2.0.0,prototype pollution,CVE-2021-3766,analysed_set,
+patchmerge_1.0.0,patchmerge,1.0.0,prototype pollution,CVE-2021-25916,analysed_set,
+pathval_1.1.0,pathval,1.1.0,prototype pollution,CVE-2020-7751,analysed_set,
+property-expr_2.0.2,property-expr,2.0.2,prototype pollution,CVE-2020-7707,analysed_set,
+putil-merge_3.0.0,putil-merge,3.0.0,prototype pollution,CVE-2021-25953,analysed_set,
+safe-flat_2.0.0,safe-flat,2.0.0,prototype pollution,CVE-2021-25927,analysed_set,
+sds_3.2.0,sds,3.2.0,prototype pollution,CVE-2020-7618,analysed_set,
+set-in_1.0.0,set-in,1.0.0,prototype pollution,CVE-2020-28273,analysed_set,
+set-object-value_0.0.5,set-object-value,0.0.5,prototype pollution,CVE-2020-28281,analysed_set,
+set-or-get_1.2.10,set-or-get,1.2.10,prototype pollution,CVE-2021-25913,analysed_set,
+strikeentco-set_1.0.0,@strikeentco/set,1.0.0,prototype pollution,CVE-2020-28267,analysed_set,
+supermixer_1.0.3,supermixer,1.0.3,prototype pollution,CVE-2020-24939,analysed_set,
+think-config_1.0.0,think-config,1.0.0,prototype pollution,GHSA-6cj2-92m5-7mvp,analysed_set,
+undefsafe_2.0.2,undefsafe,2.0.2,prototype pollution,CVE-2019-10795,analysed_set,
+viking04-merge_1.0.0,@viking04/merge,1.0.0,prototype pollution,CVE-2021-3645,analysed_set,
+bodymen_1.0.0,bodymen,1.0.0,prototype pollution,CVE-2019-10792,held_out_set,
+changeset_0.1.0,changeset,0.1.0,prototype pollution,CVE-2021-25915,held_out_set,
+eivindfjeldstad-dot_0.0.1,eivindfjeldstad-dot,0.0.1,prototype pollution,CVE-2020-7639,held_out_set,
+extend-merge_1.0.5,extend-merge,1.0.5,prototype pollution,,held_out_set,
+inireader_1.0.0,inireader,1.0.0,prototype pollution,,held_out_set,
+jointjs_3.4.0,jointjs,3.4.0,prototype pollution,CVE-2021-23444,held_out_set,
+jquery_1.11.0,jquery,1.11.0,prototype pollution,CVE-2019-11358,held_out_set,
+json-schema_0.3.0,json-schema,0.3.0,prototype pollution,CVE-2021-3918,held_out_set,
+lodash_4.17.9,lodash,4.17.9,prototype pollution,CVE-2018-16487,held_out_set,
+mathjs_7.4.0,mathjs,7.4.0,prototype pollution,CVE-2020-7743,held_out_set,
+mithril_1.0.0,mithril,1.0.0,prototype pollution,GHSA-c3px-v9c7-m734,held_out_set,
+nested-property_0.0.5,nested-property,0.0.5,prototype pollution,,held_out_set,
+nestie_1.0.0,nestie,1.0.0,prototype pollution,GHSA-m7rg-8wvq-846v,held_out_set,
+node-forge_0.9.0,node-forge,0.9.0,prototype pollution,CVE-2020-7720,held_out_set,
+objnest_5.0.0,objnest,5.0.0,prototype pollution,,held_out_set,
+properties-reader_2.0.0,properties-reader,2.0.0,prototype pollution,CVE-2020-28471,held_out_set,
+querymen_2.1.3,querymen,2.1.3,prototype pollution,CVE-2020-7600,held_out_set,
+set-getter_0.1.0,set-getter,0.1.0,prototype pollution,CVE-2021-25949,held_out_set,
+swiper_6.5.0,swiper,6.5.0,prototype pollution,CVE-2021-23370,held_out_set,
+total.js_3.4.6,total.js,3.4.6,prototype pollution,CVE-2020-28495,held_out_set,
+tree-kit_0.6.1,tree-kit,0.6.1,prototype pollution,CVE-2021-4278,held_out_set,
+arpping_2.0.0,arpping,2.0.0,command injection,,command_injection_set,
+async-git_1.13.1,async-git,1.13.1,command injection,CVE-2020-28490,command_injection_set,
+bestzip_2.1.6,bestzip,2.1.6,command injection,CVE-2020-7730,command_injection_set,
+blamer_0.1.13,blamer,0.1.13,command injection,CVE-2019-10807,command_injection_set,
+clamscan_1.2.0,clamscan,1.2.0,command injection,CVE-2020-7613,command_injection_set,
+codecov_3.6.4,codecov,3.6.4,command injection,CVE-2020-15123,command_injection_set,
+diskusage-ng_0.2.6,diskusage-ng,0.2.6,command injection,CVE-2020-7631,command_injection_set,
+dns-sync_0.1.0,dns-sync,0.1.0,command injection,CVE-2014-9682,command_injection_set,
+get-npm-package-version_1.0.6,get-npm-package-version,1.0.6,command injection,CVE-2020-7795,command_injection_set,
+growl_1.9.0,growl,1.9.0,command injection,CVE-2017-16042,command_injection_set,
+im-resize_2.3.2,im-resize,2.3.2,command injection,CVE-2019-10787,command_injection_set,
+kill-by-port_0.0.1,kill-by-port,0.0.1,command injection,CVE-2021-23363,command_injection_set,
+killport_1.0.1,killport,1.0.1,command injection,CVE-2021-23360,command_injection_set,
+libnmap_0.4.11,libnmap,0.4.11,command injection,CVE-2018-16461,command_injection_set,
+macaddress_0.2.8,macaddress,0.2.8,command injection,CVE-2018-13797,command_injection_set,
+macfromip_1.1.1,macfromip,1.1.1,command injection,CVE-2020-7786,command_injection_set,
+pdf-image_1.0.5,pdf-image,1.0.5,command injection,CVE-2018-3757,command_injection_set,
+pidusage_1.0.0,pidusage,1.0.0,command injection,CVE-2017-16034,command_injection_set,
+portprocesses_1.0.4,portprocesses,1.0.4,command injection,CVE-2021-23348,command_injection_set,
+total.js_3.4.6,total.js,3.4.6,command injection,CVE-2020-28494,command_injection_set,
+vboxmanage.js_1.0.6,vboxmanage.js,1.0.6,command injection,CVE-2019-10783,command_injection_set,
+whereis_0.4.0,whereis,0.4.0,command injection,CVE-2018-3772,command_injection_set,
+diskstats_0.0.2,diskstats,0.0.2,command injection,CVE-2018-16462,set_aside,"provenance: the fix commit is in repository apex-publish-static-files, but the advisory names package diskstats"
+hot-formula-parser_3.0.0,hot-formula-parser,3.0.0,command injection,CVE-2020-6836,set_aside,recorded as code injection (CWE-94): the fix removes a call to eval
+im-metadata_3.0.1,im-metadata,3.0.1,command injection,CVE-2019-10788,set_aside,"run only in an early trial, not in the main run"
+samsung-remote_1.2.5,samsung-remote,1.2.5,command injection,CVE-2021-29300,set_aside,"provenance: the fix commit is in repository ronomon/opened, but the advisory names package samsung-remote"
+scp_0.0.3,scp,0.0.3,command injection,CVE-2019-10776,set_aside,"provenance: the fix commit is in repository git-diff-apply, but the advisory names package scp"
+strider-git_1.0.3,strider-git,1.0.3,command injection,CVE-2019-10788,set_aside,"provenance: the fix commit is in repository node-im-metadata, but the advisory names package strider-git"
+alfred-workflow-nodejs_2.0.1,alfred-workflow-nodejs,2.0.1,command injection,CVE-2018-16462,not_kept,shares CVE-2018-16462 with diskstats_0.0.2; one advisory is kept per identifier
+apex-publish-static-files_2.0.0,apex-publish-static-files,2.0.0,command injection,CVE-2018-16462,not_kept,shares CVE-2018-16462 with diskstats_0.0.2; one advisory is kept per identifier
+command-exists_1.2.2,command-exists,1.2.2,command injection,CVE-2019-10776,not_kept,shares CVE-2019-10776 with scp_0.0.3; one advisory is kept per identifier
+extra-asciinema_1.0.0,extra-asciinema,1.0.0,command injection,,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+find-process_1.4.4,find-process,1.4.4,command injection,CVE-2019-10788,not_kept,"shares CVE-2019-10788 with im-metadata_3.0.1, strider-git_1.0.3; one advisory is kept per identifier"
+giting_0.0.7,giting,0.0.7,command injection,CVE-2019-10802,not_kept,the package repository no longer exists
+thi.ng-egf_0.3.0,@thi.ng/egf,0.3.0,command injection,CVE-2021-21412,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+xps_1.0.2,xps,1.0.2,command injection,CVE-2019-15597,not_kept,the package repository no longer exists
+node-srv_2.0.0,node-srv,2.0.0,path traversal,CVE-2018-3714,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+public_0.1.2,public,0.1.2,path traversal,GHSA-rwv8-jvff-jq28,not_kept,stored but never run
+aurelia-path_1.1.7,aurelia-path,1.1.0,prototype pollution,CVE-2021-41097,not_kept,"the fix link points to a release tag or a pull-request page, not to a commit"
+aws-sdk-shared-ini-file-loader_1.0.0-rc.8,@aws-sdk/shared-ini-file-loader,1.0.0-rc.8,prototype pollution,CVE-2020-28472,not_kept,"run, but the pipeline produced no constraint signature, so the case has no verdict"
+eivifj-dot_1.0.2,@eivifj/dot,1.0.2,prototype pollution,CVE-2020-7639,not_kept,shares CVE-2020-7639 with eivindfjeldstad-dot_0.0.1; one advisory is kept per identifier
+fast-json-patch_2.0.4,fast-json-patch,2.0.4,prototype pollution,,not_kept,the fix commit could not be fetched at run time (results/corpus/fast-json-patch_2.0.4/error.json)
+firebase-util_0.3.3-canary.c47ba31d0,@firebase/util,0.3.3,prototype pollution,CVE-2020-7765,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+flat_5.0.0,flat,5.0.0,prototype pollution,CVE-2021-25927,not_kept,shares CVE-2021-25927 with safe-flat_2.0.0; one advisory is kept per identifier
+jointjs_2.2.1,jointjs,2.2.1,prototype pollution,CVE-2021-23444,not_kept,shares CVE-2021-23444 with jointjs_3.4.0; one advisory is kept per identifier
+js-data_3.0.9,js-data,3.0.9,prototype pollution,CVE-2021-23574,not_kept,"run, but the pipeline produced no constraint signature, so the case has no verdict"
+js-ini_1.2.0,js-ini,1.2.0,prototype pollution,CVE-2020-28461,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+json-pointer_0.6.0,json-pointer,0.6.0,prototype pollution,CVE-2021-23820,not_kept,"the fix link points to a release tag or a pull-request page, not to a commit"
+json-ptr_1.1.0,json-ptr,1.1.0,prototype pollution,CVE-2021-23509,not_kept,the package repository no longer exists
+object-collider_1.0.3,object-collider,1.0.3,prototype pollution,CVE-2021-25914,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+object-path-set_1.0.0,object-path-set,1.0.0,prototype pollution,CVE-2020-15256,not_kept,shares CVE-2020-15256 with object-path_0.11.0; one advisory is kept per identifier
+patchmerge_1.0.1,patchmerge,1.0.1,prototype pollution,CVE-2021-25916,not_kept,shares CVE-2021-25916 with patchmerge_1.0.0; one advisory is kept per identifier
+plain-object-merge_1.0.1,plain-object-merge,1.0.1,prototype pollution,,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+prototyped.js_2.0.0,prototyped.js,2.0.0,prototype pollution,,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+set-value_3.0.0,set-value,3.0.0,prototype pollution,CVE-2021-23440,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+shvl_2.0.1,shvl,2.0.1,prototype pollution,,not_kept,the fix commit could not be fetched at run time (results/corpus/shvl_2.0.1/error.json)
+ts-dot-prop_1.4.0,ts-dot-prop,1.4.0,prototype pollution,,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+tsed-core_5.62.3,@tsed/core,5.62.3,prototype pollution,CVE-2020-7748,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"
+utilitify_1.0.2,utilitify,1.0.2,prototype pollution,CVE-2019-10808,not_kept,"the fix commit changes no JavaScript file (TypeScript source, monorepo, or tests only)"

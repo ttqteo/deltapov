@@ -1,0 +1,124 @@
+[1/21] driving CVE-2015-1195 ...
+  [aware/v   ] docker run python:3.11-slim  pip install glance==
+  [aware/f   ] docker run python:3.11-slim  pip install glance==11.0.0a0
+  [blind/v   ] docker run python:3.11-slim  pip install glance==
+  [blind/f   ] docker run python:3.11-slim  pip install glance==11.0.0a0
+  [strawman/v] docker run python:3.11-slim  pip install glance==
+  [strawman/f] docker run python:3.11-slim  pip install glance==11.0.0a0
+  CVE-2015-1195    glance               BLOCKED  aware-fail (auto-call did not trigger)
+[2/21] driving CVE-2021-42771 ...
+  [aware/v   ] docker run python:3.11-slim  pip install babel==2.9.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install babel==2.9.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install babel==2.9.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install babel==2.9.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install babel==2.9.0
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install babel==2.9.1
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2021-42771   babel                BLOCKED  aware-fail (auto-call did not trigger)
+[3/21] driving CVE-2023-36827 ...
+  [aware/v   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.0
+  [aware/f   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.1
+  [blind/v   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.0
+  [blind/f   ] docker run python:3.11-slim  pip install ethyca-fides==2.15.1
+  [strawman/v] docker run python:3.11-slim  pip install ethyca-fides==2.15.0
+  [strawman/f] docker run python:3.11-slim  pip install ethyca-fides==2.15.1
+  CVE-2023-36827   ethyca-fides         BLOCKED  aware-fail (auto-call did not trigger)
+[4/21] driving CVE-2023-51232 ...
+  [aware/v   ] docker run python:3.11-slim  pip install dagster==1.5.10
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [aware/f   ] docker run python:3.11-slim  pip install dagster==1.5.11
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/v   ] docker run python:3.11-slim  pip install dagster==1.5.10
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/f   ] docker run python:3.11-slim  pip install dagster==1.5.11
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/v] docker run python:3.11-slim  pip install dagster==1.5.10
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/f] docker run python:3.11-slim  pip install dagster==1.5.11
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  CVE-2023-51232   dagster              BLOCKED  aware-fail (auto-call did not trigger)
+[5/21] driving CVE-2024-23334 ...
+  [aware/v   ] docker run python:3.11-slim  pip install aiohttp==3.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install aiohttp==3.9.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install aiohttp==3.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install aiohttp==3.9.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install aiohttp==3.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install aiohttp==3.9.2
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2024-23334   aiohttp              BLOCKED  aware-fail (auto-call did not trigger)
+[6/21] driving CVE-2025-51481 ...
+  [aware/v   ] docker run python:3.11-slim  pip install dagster==1.10.15
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [aware/f   ] docker run python:3.11-slim  pip install dagster==1.10.16
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/v   ] docker run python:3.11-slim  pip install dagster==1.10.15
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [blind/f   ] docker run python:3.11-slim  pip install dagster==1.10.16
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/v] docker run python:3.11-slim  pip install dagster==1.10.15
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  [strawman/f] docker run python:3.11-slim  pip install dagster==1.10.16
+       | POV_RESULT: BLOCKED import ModuleNotFoundError
+  CVE-2025-51481   dagster              BLOCKED  aware-fail (auto-call did not trigger)
+[7/21] driving CVE-2025-54433 ...
+  [aware/v   ] docker run python:3.11-slim  pip install bugsink==1.7.3
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [aware/f   ] docker run python:3.11-slim  pip install bugsink==1.7.4
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/v   ] docker run python:3.11-slim  pip install bugsink==1.7.3
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [blind/f   ] docker run python:3.11-slim  pip install bugsink==1.7.4
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/v] docker run python:3.11-slim  pip install bugsink==1.7.3
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  [strawman/f] docker run python:3.11-slim  pip install bugsink==1.7.4
+       | POV_WITNESS: None
+       | POV_RESULT: FAIL
+  CVE-2025-54433   bugsink              BLOCKED  aware-fail (auto-call did not trigger)
+[8/21] driving CVE-2025-55214 ...
+  [aware/v   ] docker run python:3.11-slim  pip install copier==9.9.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install copier==9.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install copier==9.9.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install copier==9.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install copier==9.9.0
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install copier==9.9.1
+       | POV_RESULT: BLOCKED import AttributeError
+  CVE-2025-55214   copier               BLOCKED  aware-fail (auto-call did not trigger)
+[9/21] driving CVE-2025-69226 ...
+  [aware/v   ] docker run python:3.11-slim  pip install aiohttp==3.13.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [aware/f   ] docker run python:3.11-slim  pip install aiohttp==3.13.3
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/v   ] docker run python:3.11-slim  pip install aiohttp==3.13.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [blind/f   ] docker run python:3.11-slim  pip install aiohttp==3.13.3
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/v] docker run python:3.11-slim  pip install aiohttp==3.13.2
+       | POV_RESULT: BLOCKED import AttributeError
+  [strawman/f] docker run python:3.11-slim  pip install aiohttp==3.13.3

@@ -1,0 +1,29 @@
+{
+  "cve_id": "abl_GHSA-c3px-v9c7-m734",
+  "package": "mithril",
+  "dte_duration_s": 0.0,
+  "dte_timed_out": false,
+  "cwe": "CWE-1321",
+  "sigma_count": 5,
+  "pi_count": 0,
+  "delta_count": 13,
+  "delta_preview": [
+    "// Disallow direct prototype pollution",
+    "else if (level === \"__proto__\") break",
+    "// prototype pollution"
+  ],
+  "strategy": "ProtoPollutionStrategy",
+  "sandbox_exit_code": 1,
+  "sandbox_duration_s": 1.1565138999976625,
+  "sandbox_timed_out": false,
+  "sandbox_stdout_tail": "",
+  "sandbox_stderr_tail": "/app/node_modules/mithril/mithril.js:347\nvar requestService = _8(window, PromisePolyfill)\n                        ^\n\nReferenceError: window is not defined\n    at new <anonymous> (/app/node_modules/mithril/mithril.js:347:25)\n    at Object.<anonymous> (/app/node_modules/mithril/mithril.js:1:1)\n    at Module._compile (node:internal/modules/cjs/loader:1364:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1422:10)\n    at Module.load (node:internal/modules/cjs/loader:1203:32)\n    at Module._load (node:internal/modules/cjs/loader:1019:12)\n    at Module.require (node:internal/modules/cjs/loader:1231:19)\n    at require (node:internal/modules/helpers:177:18)\n    at loadTarget (/tmp/script.js:38:15)\n    at mainProto (/tmp/script.js:266:18)\n\nNode.js v18.20.8\n",
+  "success": false,
+  "failure_class": "pbt_harness_error",
+  "reason": "no DELTAPOV_PBT result line in harness stdout",
+  "backend": "pbt",
+  "reason_code": "harness_error",
+  "run_ts": "2026-10-02T09:10:07Z",
+  "batch_id": "ablation-L_cs_llm",
+  "batch_label": "batch-002"
+}

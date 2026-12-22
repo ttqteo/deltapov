@@ -1,0 +1,5 @@
+{
+  "cve_id": "nested-property_0.0.5",
+  "package": "nested-property",
+  "vuln_type": "prototype_pollution"
+}

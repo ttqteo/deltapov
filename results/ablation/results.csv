@@ -1,0 +1,29 @@
+entry,package,cwe,exploit_space,L0,L0_reseed,L_route,L_route_llm,final_reason,cmdinj_reached,cmdinj_marker,cmdinj_class
+CVE-2014-9682,dns-sync,CWE-78,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",True,True,confirmed
+CVE-2017-16029,hostr,CWE-22,bounded,True,True,True,True,confirmed,,,
+CVE-2017-16034,pidusage,CWE-78,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",False,False,unreachable
+CVE-2017-16042,growl,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",True,False,witness_oracle_mismatch
+CVE-2017-16083,node-simple-router,CWE-22,bounded,False,False,True,True,confirmed,,,
+CVE-2018-16485,m-server,CWE-22,bounded,True,True,True,True,confirmed,,,
+CVE-2018-16492,extend,CWE-1321,bounded,True,True,True,True,confirmed,,,
+CVE-2018-3715,glance,CWE-22,bounded,False,False,False,False,no_witness_in_domain,,,
+CVE-2018-3728,hoek,CWE-1321,bounded,True,True,True,True,confirmed,,,
+CVE-2018-3733,crud-file-server,CWE-22,bounded,False,False,False,True,confirmed,,,
+CVE-2018-3750,deep-extend,CWE-1321,bounded,True,True,True,True,confirmed,,,
+CVE-2019-10744,lodash,CWE-1321,bounded,True,True,True,True,confirmed,,,
+CVE-2019-10745,assign-deep,CWE-1321,bounded,True,True,True,True,confirmed,,,
+CVE-2019-10788,im-metadata,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",True,True,confirmed
+CVE-2019-10807,blamer,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",True,False,reached_no_witness
+CVE-2019-5444,serve-here,CWE-22,bounded,False,False,False,False,no_witness_in_domain,,,
+CVE-2020-15123,codecov,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",False,False,unreachable
+CVE-2020-28490,async-git,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",False,False,unreachable
+CVE-2020-6836,hot-formula-parser,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",False,False,unreachable
+CVE-2020-7631,diskusage-ng,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",True,False,confirmed
+CVE-2020-7712,hangersteak,CWE-22,bounded,False,False,False,False,harness_error,,,
+CVE-2020-7730,bestzip,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",True,False,reached_no_witness
+CVE-2020-8116,dot-prop,CWE-1321,bounded,True,True,True,True,confirmed,,,
+CVE-2021-23433,algoliasearch-helper,CWE-1321,bounded,True,True,True,True,confirmed,,,
+CVE-2021-23436,immer,CWE-1321,bounded,False,False,False,False,witness_oracle_mismatch,,,
+CVE-2021-25927,safe-flat,CWE-1321,bounded,True,True,True,True,confirmed,,,
+GHSA-m4vv-p6fq-jhqp,@vivaxy/here,CWE-22,bounded,True,True,True,True,confirmed,,,
+arpping_2.0.0,arpping,CWE-77,unbounded,,,,,"transformational (C4 boundary, no PBT backend)",True,False,reached_no_witness

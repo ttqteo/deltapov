@@ -1,0 +1,32 @@
+[
+  {
+    "cve": "CVE-2019-10807",
+    "pkg": "blamer",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "CVE-2020-7730",
+    "pkg": "bestzip",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "arpping_2.0.0",
+    "pkg": "arpping",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  }
+]

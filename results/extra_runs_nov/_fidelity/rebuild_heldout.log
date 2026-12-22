@@ -1,0 +1,23 @@
+[rebuild] 19 images to rebuild (18 held-out + pathval)
+  [ok]   CVE-2020-7639            deltapov-sandbox:eivindfjeldstad-dot-0.0.1
+  [ok]   CVE-2021-25949           deltapov-sandbox:set-getter-0.1.0
+  [ok]   CVE-2021-4278            deltapov-sandbox:tree-kit-0.6.1
+  [ok]   CVE-2020-28471           deltapov-sandbox:properties-reader-2.0.0
+  [ok]   GHSA-m7rg-8wvq-846v      deltapov-sandbox:nestie-1.0.0
+  [ok]   CVE-2019-11358           deltapov-sandbox:jquery-1.11.0
+  [ok]   CVE-2020-7743            deltapov-sandbox:mathjs-7.4.0
+  [ok]   CVE-2021-23370           deltapov-sandbox:swiper-6.5.0
+  [ok]   CVE-2020-7600            deltapov-sandbox:querymen-2.1.3
+  [ok]   CVE-2020-7720            deltapov-sandbox:node-forge-0.9.0
+  [ok]   CVE-2021-25915           deltapov-sandbox:changeset-0.1.0
+  [ok]   CVE-2021-3918            deltapov-sandbox:json-schema-0.3.0
+  [ok]   GHSA-c3px-v9c7-m734      deltapov-sandbox:mithril-1.0.0
+  [ok]   CVE-2021-23444           deltapov-sandbox:jointjs-3.4.0
+  [ok]   extend-merge_1.0.5       deltapov-sandbox:extend-merge-1.0.5
+  [ok]   inireader_1.0.0          deltapov-sandbox:inireader-1.0.0
+  [ok]   nested-property_0.0.5    deltapov-sandbox:nested-property-0.0.5
+  [ok]   objnest_5.0.0            deltapov-sandbox:objnest-5.0.0
+  [ok]   CVE-2020-7751            deltapov-sandbox:pathval-1.1.0
+
+[rebuild] 19/19 built
+[written] results\extra_runs_nov\_fidelity\rebuilt_images.json

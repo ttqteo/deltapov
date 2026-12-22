@@ -1,0 +1,6 @@
+{
+  "package": "mquery",
+  "version": "3.2.1",
+  "status": "ready",
+  "image": "deltapov-sandbox:mquery-3.2.1"
+}

@@ -1,0 +1,16 @@
+{
+  "entry_id": "fast-json-patch_2.0.4",
+  "cve_id": "fast-json-patch_2.0.4",
+  "package": "fast-json-patch",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/Starcounter-Jack/JSON-Patch/pull/219/commits/dd5d353f5d65888aeac91359484a73f0e2a9e5bd",
+  "version": "2.0.4",
+  "fixed_version": "2.2.1",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-FASTJSONPATCH-595663",
+    ""
+  ]
+}

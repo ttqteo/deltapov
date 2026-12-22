@@ -1,0 +1,61 @@
+# Command-injection failure-mode partition (C3) — manually audited, patch-derived.
+# Each mode is a human reading of the fix diff (sink rewrite vs added value-guard),
+# corroborated against the static-reachability probe. This file is the single source
+# for tab:cmdinj and tab:appcmd; see results/CLAIMS.md.
+# This file is the source of truth for tab:cmdinj because the mode assignment requires
+# reading each patch (sink rewrite vs added value-guard), a human judgment captured by
+# the audit, NOT the stale auto-heuristic (which was confounded by the path_diff parser bug).
+# Mode A = no representation (sink swap/delete); B = value-guard captured but not
+#   invertible to a trigger -- denylist regex (B1) / opaque validator (B2) / type-format
+#   or allowlist-replace (B3, e.g. total.js supported-image set) / numeric coercion (B4,
+#   e.g. parseInt); the guard names what the input must NOT be, never the injecting payload.
+# C = extractable guard-delta that structurally BOUNDS the trigger (solver could invert to
+#   a concrete triggering value), short of a sink-swap. Principled, empty here because a
+#   shell payload is an open-ended string no guard in this corpus names. Verified 2026-07-07:
+#   total.js (allowlist) + pidusage/kill-by-port (coercion) are B3/B4, NOT C.
+#
+# UPDATE 2026-07-08 (provenance audit, results/provenance_audit.md): removed 4 rows whose
+#   advisory.package != fix_commit repo (kept below with member=quarantined):
+#   diskstats(CVE-2018-16462=apex-publish-static-files), scp(CVE-2019-10776=git-diff-apply),
+#   samsung-remote(CVE-2021-29300=ronomon/opened), strider-git(CVE-2019-10788=node-im-metadata).
+#   All were Mode A/B => headline C=0 unchanged.
+# Live rows (excluding the 4 quarantined): A=13, B=11, C=0 (total 24); im-metadata is pilot-only.
+# Caveat still open (NOT provenance): hot-formula-parser is a CWE-94 (eval) mislabel in a cmd corpus.
+#
+# MEMBER column (added for tab:cmdinj / tab:appcmd):
+#   clean       -- the 22-case headline subset
+#   cwe94       -- hot-formula-parser, a CWE-94 (eval) mislabel in a cmd corpus
+#   pilot       -- im-metadata, pilot-only subject outside the census
+#   quarantined -- 4 provenance-mismatched cases (results/provenance_audit.md);
+#                  kept here so the FULL materialized set of 28 is reconstructible.
+# clean = 22 (A=12, B=10).  clean+cwe94+pilot = 24 (A=13, B=11).
+# clean+cwe94+pilot+quarantined = 28 (A=16, B=12).  C = 0 in every subset.
+# Columns: cve<TAB>package<TAB>mode<TAB>member<TAB>decisive_evidence
+CVE-2018-3757	pdf-image	A	clean	exec->spawn
+CVE-2018-3772	whereis	A	clean	exec->execFile
+CVE-2020-28490	async-git	A	clean	exec->spawn (throw RangeError incidental)
+arpping_2.0.0	arpping	A	clean	exec->execFile
+CVE-2019-10807	blamer	A	clean	removed exec(git blame) string-concat
+CVE-2020-6836	hot-formula-parser	A	cwe94	removed eval (CWE-94 mislabel: sink=eval)
+CVE-2018-16461	libnmap	A	clean	exec->spawn
+CVE-2017-16042	growl	A	clean	exec->spawn
+CVE-2018-13797	macaddress	A	clean	exec->execFile
+CVE-2020-15123	codecov	A	clean	execSync(git ls-files)->execFileSync(git,[...]); execSync(gcov)->execFileSync
+CVE-2020-7631	diskusage-ng	A	clean	exec->execFile
+CVE-2020-7730	bestzip	A	clean	exec->spawn
+CVE-2020-7613	clamscan	A	clean	cp.exec->cp.execFile
+CVE-2020-7795	get-npm-package-version	B	clean	if(/[`$&{}[;|]/.test(packageName)) return null (B1)
+CVE-2019-10787	im-resize	B	clean	regex denylist on JSON.stringify(image) (B1)
+CVE-2021-23360	killport	B	clean	if(!/^\d+$/.test(port)) throw (B3 type/format)
+CVE-2014-9682	dns-sync	B	clean	if(!isValidHostName(hostname)) (B2 opaque validator)
+CVE-2020-7786	macfromip	B	clean	pre-existing IPv4 regex + encapsulation (caveat: not a new added-predicate)
+CVE-2017-16034	pidusage	B	clean	+pid=parseInt(pid,10) x3, sink kept (coercion)
+CVE-2020-28494	total.js	B	clean	+SUPPORTEDIMAGES allowlist, if(!type||!SUPPORTEDIMAGES[type]); spawn kept
+CVE-2021-23363	kill-by-port	B	clean	exec(`lsof...:${parseInt(port,10)}`) sink kept (coercion)
+CVE-2019-10783	vboxmanage.js	B	clean	escapeArg + throw unsafe-option (B2 validator+escape, sink kept)
+CVE-2021-23348	portprocesses	B	clean	parseInt(port)+parseInt(pid) coercion, exec kept (B4)
+im-metadata	im-metadata	B	pilot	regex denylist (pilot-only, outside 63-dataset)
+CVE-2018-16462	diskstats	A	quarantined	exec->execFile; provenance: fix-commit repo apex-publish-static-files != advisory package diskstats
+CVE-2019-10776	scp	A	quarantined	sink swap; provenance: fix-commit repo git-diff-apply != advisory package scp
+CVE-2019-10788	strider-git	B	quarantined	regex denylist (B1); provenance: fix-commit repo node-im-metadata != advisory package strider-git
+CVE-2021-29300	samsung-remote	A	quarantined	sink swap; provenance: fix-commit repo ronomon/opened != advisory package samsung-remote

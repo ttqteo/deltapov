@@ -1,0 +1,17 @@
+{
+  "entry_id": "mithril_1.0.0",
+  "cve_id": "mithril_1.0.0",
+  "package": "mithril",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/MithrilJS/mithril.js/commit/97fa1788c2184ff4b87fd3f558b7003f9eeee2b1",
+  "version": "1.0.0",
+  "ghsa_id": "GHSA-c3px-v9c7-m734",
+  "fixed_version": "1.1.7",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-MITHRIL-460113",
+    "https://github.com/advisories/GHSA-c3px-v9c7-m734"
+  ]
+}

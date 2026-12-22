@@ -1,0 +1,4 @@
+{
+  "cwe": "CWE-78",
+  "name": "CommandInjectionStrategy"
+}

@@ -1,0 +1,5 @@
+{
+  "cve_id": "disp_GHSA-4rvg-955w-h68q",
+  "package": "angular-http-server",
+  "vuln_type": "http_server"
+}

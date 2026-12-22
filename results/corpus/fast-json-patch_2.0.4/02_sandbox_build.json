@@ -1,0 +1,6 @@
+{
+  "package": "fast-json-patch",
+  "version": "2.0.4",
+  "status": "ready",
+  "image": "deltapov-sandbox:fast-json-patch-2.0.4"
+}

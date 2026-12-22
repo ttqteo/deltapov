@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0,
+    "k": 5,
+    "seed": 8821345
+  },
+  "cases": [
+    {
+      "cve": "CVE-2019-10807",
+      "pkg": "blamer",
+      "k": 5,
+      "p_recover": 1.0,
+      "ci": [
+        0.566,
+        1.0
+      ],
+      "n_success": 5,
+      "recovered_tokens": [
+        "\\n",
+        "&",
+        ";",
+        "backtick",
+        "|",
+        "||"
+      ],
+      "in_menu": [
+        "\\n",
+        "&",
+        ";",
+        "backtick",
+        "|"
+      ],
+      "out_of_menu": [
+        "||"
+      ]
+    },
+    {
+      "cve": "CVE-2021-23360",
+      "pkg": "killport",
+      "k": 5,
+      "p_recover": 1.0,
+      "ci": [
+        0.566,
+        1.0
+      ],
+      "n_success": 5,
+      "recovered_tokens": [
+        "\\n",
+        "$(",
+        "&&",
+        ";",
+        "backtick",
+        "|"
+      ],
+      "in_menu": [
+        "\\n",
+        "$(",
+        ";",
+        "backtick",
+        "|"
+      ],
+      "out_of_menu": [
+        "&&"
+      ]
+    },
+    {
+      "cve": "arpping_2.0.0",
+      "pkg": "arpping",
+      "k": 5,
+      "p_recover": 1.0,
+      "ci": [
+        0.566,
+        1.0
+      ],
+      "n_success": 5,
+      "recovered_tokens": [
+        "$()",
+        "&",
+        "backtick",
+        "|"
+      ],
+      "in_menu": [
+        "&",
+        "backtick",
+        "|"
+      ],
+      "out_of_menu": [
+        "$()"
+      ]
+    }
+  ]
+}

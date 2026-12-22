@@ -1,0 +1,233 @@
+[
+  {
+    "cve": "CVE-2018-16487",
+    "pkg": "lodash",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 5.57
+  },
+  {
+    "cve": "CVE-2020-7639",
+    "pkg": "eivindfjeldstad-dot",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 219.49
+  },
+  {
+    "cve": "CVE-2021-25949",
+    "pkg": "set-getter",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 151.59
+  },
+  {
+    "cve": "CVE-2021-4278",
+    "pkg": "tree-kit",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 13.79
+  },
+  {
+    "cve": "CVE-2020-28471",
+    "pkg": "properties-reader",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 251.61
+  },
+  {
+    "cve": "GHSA-m7rg-8wvq-846v",
+    "pkg": "nestie",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 12.87
+  },
+  {
+    "cve": "CVE-2019-11358",
+    "pkg": "jquery",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 12.93
+  },
+  {
+    "cve": "CVE-2020-7743",
+    "pkg": "mathjs",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 19.14
+  },
+  {
+    "cve": "CVE-2021-23370",
+    "pkg": "swiper",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 15.82
+  },
+  {
+    "cve": "CVE-2019-10792",
+    "pkg": "bodymen",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 276.03
+  },
+  {
+    "cve": "CVE-2020-7600",
+    "pkg": "querymen",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 251.18
+  },
+  {
+    "cve": "CVE-2020-7720",
+    "pkg": "node-forge",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 13.66
+  },
+  {
+    "cve": "CVE-2021-25915",
+    "pkg": "changeset",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 5.97
+  },
+  {
+    "cve": "CVE-2021-3918",
+    "pkg": "json-schema",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 6.12
+  },
+  {
+    "cve": "GHSA-c3px-v9c7-m734",
+    "pkg": "mithril",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "harness_error",
+    "t_s": 7.48
+  },
+  {
+    "cve": "CVE-2020-28495",
+    "pkg": "total.js",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 11.25
+  },
+  {
+    "cve": "CVE-2021-23444",
+    "pkg": "jointjs",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 7.57
+  },
+  {
+    "cve": "extend-merge_1.0.5",
+    "pkg": "extend-merge",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 9.21
+  },
+  {
+    "cve": "inireader_1.0.0",
+    "pkg": "inireader",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 7.23
+  },
+  {
+    "cve": "nested-property_0.0.5",
+    "pkg": "nested-property",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 176.49
+  },
+  {
+    "cve": "objnest_5.0.0",
+    "pkg": "objnest",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 11.07
+  }
+]

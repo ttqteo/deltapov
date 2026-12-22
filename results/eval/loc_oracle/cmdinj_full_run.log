@@ -1,0 +1,26 @@
+[loc-oracle cmd] 22 clean cases · k=5 · model=openai/gpt-oss-120b · temp=0 · seed=8821345 · det_only=False
+[1/22] pdf-image                reach=Y blind=backtick pa_det=backtick Δ_out_menu=N  (12s)
+[2/22] whereis                  reach=Y blind=; pa_det=; Δ_out_menu=N  (12s)
+[3/22] async-git                reach=Y blind=backtick pa_det=backtick Δ_out_menu=N  (12s)
+[4/22] arpping                  reach=Y blind=| pa_det=| Δ_out_menu=N  (12s)
+[5/22] blamer                   reach=Y blind=; pa_det=; Δ_out_menu=N  (12s)
+[6/22] libnmap                  reach=Y blind=; pa_det=; Δ_out_menu=N  (12s)
+[7/22] growl                    reach=Y blind=backtick pa_det=backtick Δ_out_menu=N  (12s)
+[8/22] macaddress               reach=Y blind=backtick pa_det=backtick Δ_out_menu=N  (12s)
+[9/22] codecov                  reach=N blind=None pa_det=None Δ_out_menu=N  (12s)
+[10/22] diskusage-ng             reach=Y blind=backtick pa_det=backtick Δ_out_menu=N  (12s)
+[11/22] bestzip                  reach=N blind=None pa_det=None Δ_out_menu=N  (12s)
+[12/22] clamscan                 reach=N blind=None pa_det=None Δ_out_menu=N  (12s)
+[13/22] get-npm-package-version  reach=Y blind=\n pa_det=\n Δ_out_menu=N  (63s)
+[14/22] im-resize                reach=Y blind=; pa_det=; Δ_out_menu=N  (12s)
+[15/22] killport                 reach=Y blind=; pa_det=; Δ_out_menu=N  (12s)
+[16/22] dns-sync                 reach=Y blind=; pa_det=; Δ_out_menu=N  (63s)
+[17/22] macfromip                reach=Y blind=| pa_det=| Δ_out_menu=N  (12s)
+[18/22] pidusage                 reach=N blind=None pa_det=None Δ_out_menu=N  (3s)
+[19/22] total.js                 reach=Y blind=backtick pa_det=backtick Δ_out_menu=N  (12s)
+[20/22] kill-by-port             reach=Y blind=; pa_det=; Δ_out_menu=N  (3s)
+[21/22] vboxmanage.js            reach=Y blind=backtick pa_det=backtick Δ_out_menu=N  (12s)
+[22/22] portprocesses            reach=Y blind=; pa_det=; Δ_out_menu=N  (12s)
+
+[written] results\eval\loc_oracle\comparison_cmdinj.json
+reached-after-oracle: 18/22  ·  not-reached: 4  ·  censored: 0  ·  Δ-trigger-outside-menu: 0

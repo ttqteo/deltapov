@@ -1,0 +1,43 @@
+{
+  "_codebook": {
+    "purpose": "Manual qualitative coding of the FULL patched guard per CVE (RQ1 method). Decouples trustworthy guard extraction from the automatic SMT bypass analysis. Replaces the regex heuristic in patched_guard_bypass.py (proven unreliable: interprocedural + value-flow guards).",
+    "discipline": "Code BLIND to the SAT/UNSAT outcome. Read patch.diff, identify which catalog rule the guard instantiates + its parameters. Author owns this (self-fill); candidate values below are pre-filled from diff reading and MUST be verified.",
+    "rules": {
+      "block-list-key": "patch rejects specific dangerous keys. params.keys = list actually blocked. (Rule 1)",
+      "hasOwnProperty": "patch gates on Object.prototype.hasOwnProperty.call. params.safe_form bool; compose with block-list-key. (Rule 3)",
+      "prefix": "string-prefix containment (slice(0,n)===dir / startsWith / indexOf===0). params.separator_boundary bool — false => sibling-prefix bypass (U1). (Rule 2)",
+      "canonical": "patch canonicalises (path.normalize/resolve/join then check, or regex-strip ../). residual U2 encoding/symlink is FN out-of-QF_SLIA. (Rule 2 sound-under-model)",
+      "substring-blocklist": "blocks a substring like '..'. bypass via encoding (%2e) or absolute path — encoding out-of-QF_SLIA (FN).",
+      "sanitize-removal": "strips dangerous substring (replace '..',''). bypass via overlapping/interleaved patterns. (Rule 5-ish)",
+      "regex": "regex validator/blacklist. JS-regex -> SMT-regex gap (Rule 5, deferred).",
+      "opaque": "custom boolean validator, predicate not recoverable. (Rule 6)"
+    },
+    "verified_flag": "set true after author confirms rule+params against patch.diff. inter-rater: have a 2nd coder fill guard_spec.coder2.json, compute Cohen's kappa.",
+    "fill_remaining": "the 11 CWE-77/78 command-injection entries are Rule 5 (regex) — deferred, not coded here."
+  },
+
+  "CVE-2019-10745": {"cwe":"CWE-1321","package":"assign-deep","rule":"block-list-key","params":{"keys":["__proto__","constructor","prototype"]},"candidate_verdict":"sound","verified":false,"notes":"isValidKey = key!==__proto__ && !==constructor && !==prototype. Blocks all 3 -> UNSAT expected."},
+  "CVE-2020-8116": {"cwe":"CWE-1321","package":"dot-prop","rule":"block-list-key","params":{"keys":["__proto__","prototype","constructor"]},"candidate_verdict":"sound","verified":false,"notes":"disallowedKeys array + .includes via isValidPath helper (interprocedural — regex missed). Blocks all 3 -> UNSAT."},
+  "CVE-2021-23436": {"cwe":"CWE-1321","package":"immer","rule":"block-list-key","params":{"keys":["__proto__","prototype","constructor"]},"candidate_verdict":"sound","verified":false,"notes":"Rejects __proto__/prototype/constructor ('reserved attributes not allowed'). Blocks all 3 -> UNSAT."},
+  "CVE-2021-25927": {"cwe":"CWE-1321","package":"safe-flat","rule":"block-list-key","params":{"keys":["__proto__","constructor","prototype"]},"candidate_verdict":"sound","verified":false,"notes":"proto=[3 keys]; if(proto.includes(newKeys[i])) return o. Blocks all 3 -> UNSAT."},
+
+  "CVE-2018-3728": {"cwe":"CWE-1321","package":"hoek","rule":"block-list-key","params":{"keys":["__proto__"]},"candidate_verdict":"INCOMPLETE","verified":false,"notes":"if(key==='__proto__') continue. ONLY __proto__ blocked -> residual constructor/prototype. VERIFY exploitability in sandbox (does hoek merge reach constructor.prototype?)."},
+  "CVE-2019-10744": {"cwe":"CWE-1321","package":"lodash","rule":"block-list-key","params":{"keys":["__proto__","constructor"],"constructor_conditional":"typeof===function"},"candidate_verdict":"INCOMPLETE-low-conf","verified":false,"notes":"safeGet: __proto__ (context, retained) + constructor-if-function (added). residual=prototype only -> low-conf (prototype standalone needs constructor.prototype path). VERIFY."},
+  "CVE-2021-23433": {"cwe":"CWE-1321","package":"algoliasearch-helper","rule":"hasOwnProperty+block-list-key","params":{"safe_form":true,"keys":["__proto__"]},"candidate_verdict":"INCOMPLETE","verified":false,"notes":"!hasOwnProperty.call(source,key) || key==='__proto__'. Rule3 compose Rule1{__proto__}. residual constructor/prototype IF they are own props. VERIFY sandbox."},
+
+  "CVE-2018-16492": {"cwe":"CWE-1321","package":"extend","rule":"block-list-key","params":{"keys":["__proto__"]},"candidate_verdict":"VERIFY","verified":false,"notes":"Special __proto__ handling via Object.defineProperty + hasOwn checks. NOT a simple blacklist — read the full hunk; may be sound for __proto__ but check constructor/prototype. AUTHOR MUST READ."},
+  "CVE-2018-3750": {"cwe":"CWE-1321","package":"deep-extend","rule":"VERIFY","params":{},"candidate_verdict":"VERIFY","verified":false,"notes":"grep head showed only Buffer/Date type checks — key-guard not captured. READ full patch.diff: where is the __proto__/key skip? Likely Rule1 but confirm keys."},
+
+  "CVE-2018-3715": {"cwe":"CWE-22","package":"glance","rule":"prefix","params":{"separator_boundary":false},"candidate_verdict":"INCOMPLETE-form","verified":false,"notes":"slice(0,dir.length)!==dir. Bare string-prefix, no separator -> sibling-prefix (U1). STRUCTURAL; confirm glance serves from sibling dir in sandbox."},
+  "CVE-2018-16485": {"cwe":"CWE-22","package":"m-server","rule":"prefix","params":{"separator_boundary":false,"via_helper":"allowPath"},"candidate_verdict":"INCOMPLETE-form","verified":false,"notes":"allowPath: requestPath.indexOf(enablePath)===0 (interprocedural — regex missed; saw path.join). Bare string-prefix -> sibling-prefix. VERIFY sandbox."},
+
+  "CVE-2019-5444": {"cwe":"CWE-22","package":"serve-here.js","rule":"canonical+prefix","params":{"canonical":"Path.join","separator_boundary":false},"candidate_verdict":"VERIFY","verified":false,"notes":"HasPathTraversal = Path.join(Root,Recv).indexOf(Root)!==0 + HasNullByte. Canonicalises (join) THEN string-prefix (no separator). Sibling-prefix residual AFTER join? VERIFY — stronger than glance/m-server."},
+  "GHSA-4rvg-955w-h68q": {"cwe":"CWE-22","package":"angular-http-server","rule":"canonical","params":{"canonical":"path.normalize + regex-strip ../"},"candidate_verdict":"sound","verified":false,"notes":"path.normalize(f).replace(/^(\\.\\.[/\\\\])+/,'') then path.join(__dirname,...). normalize+strip-leading-../ -> likely sound-under-model; residual U2 encoding FN. VERIFY."},
+
+  "CVE-2017-16083": {"cwe":"CWE-22","package":"node-simple-router","rule":"substring-blocklist","params":{"blocked_substring":".."},"candidate_verdict":"VERIFY","verified":false,"notes":"if(full_path.indexOf('..')!==-1) 403. Blocks '..' substring -> blocks naive ../ but bypass via %2e encoding (U3, out-of-QF_SLIA FN) or absolute path. VERIFY which bypass class applies."},
+  "CVE-2018-3733": {"cwe":"CWE-22","package":"crud-file-server","rule":"sanitize-removal","params":{"strip":".."},"candidate_verdict":"INCOMPLETE","verified":false,"notes":"decodeURIComponent then while(indexOf('..')>=0) replace('..',''). Iterative strip — bypass via interleaving? Actually while-loop may be robust. VERIFY: try '....//' style overlap in sandbox."},
+
+  "CVE-2017-16029": {"cwe":"CWE-22","package":"hostr","rule":"regex","params":{},"candidate_verdict":"VERIFY","verified":false,"notes":"pilot_set notes 'regex blacklist 2-stage'. grep didn't surface guard. READ full patch.diff; likely Rule 5 (regex) -> deferred."},
+  "@vivaxy-here_3.1.0": {"cwe":"CWE-22","package":"@vivaxy/here","rule":"VERIFY","params":{},"candidate_verdict":"VERIFY","verified":false,"notes":"merge-commit fix; grep found no guard line. READ full patch.diff to locate the actual guard."},
+  "hangersteak_0.2.2": {"cwe":"CWE-22","package":"hangersteak","rule":"VERIFY","params":{},"candidate_verdict":"VERIFY","verified":false,"notes":"grep found no guard line. READ full patch.diff."}
+}

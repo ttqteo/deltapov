@@ -1,0 +1,4 @@
+{
+  "sink": "lib/objnest.js:44:35",
+  "source": "SecBench.js per-package package.json"
+}

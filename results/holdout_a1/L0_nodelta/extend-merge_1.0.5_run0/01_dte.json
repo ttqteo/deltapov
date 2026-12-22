@@ -1,0 +1,7 @@
+{
+  "cwe": "CWE-1321",
+  "package": "extend-merge",
+  "sigma_count": 7,
+  "pi_count": 2,
+  "delta_count": 0
+}

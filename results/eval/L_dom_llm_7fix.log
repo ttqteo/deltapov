@@ -1,0 +1,15 @@
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2020-28267         @strikeentco/set   proto-pollution  True           confirmed
+CVE-2020-7638          confinit           proto-pollution  True           confirmed
+CVE-2020-7722          nodee-utils        proto-pollution  True           confirmed
+CVE-2020-7751          pathval            proto-pollution  True           confirmed
+CVE-2020-7772          doc-path           proto-pollution  True           confirmed
+CVE-2021-23624         dotty              proto-pollution  True           confirmed
+CVE-2021-25952         just-safe-set      proto-pollution  True           confirmed
+
+## Ablation L_dom_llm — per-class (repeat=1)
+- proto-pollution: success 7/7
+
+[written] results\eval\L_dom_llm.json

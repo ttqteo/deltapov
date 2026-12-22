@@ -1,0 +1,68 @@
+# FROZEN command-injection membership for the localization-oracle experiment.
+# Written BEFORE any loc-oracle run (no retro-edit after seeing results).
+# Derived from results/blind_cmdinj_baseline.json (the deterministic 0-LLM C3 control
+#   that produced tab:cmdinj-outcome) — the per-case `blind.reached` field + probe_threw.
+#
+# ============================================================================
+# STEP-0 MEMBERSHIP VERIFICATION (the plan said: do NOT assume "13")
+# ============================================================================
+# The "22 clean" cmd-inj set = every SecBench cmd-inj subject MINUS
+#   - 3 provenance-quarantine (advisory.package != fix_commit repo): diskstats, scp, samsung-remote
+#   - 1 CWE-94 mislabel (sink = eval, not a shell): hot-formula-parser
+#   - 1 pilot-only (outside the 63-dataset): im-metadata
+# (strider-git twin shares im-metadata's corpus -> represented once; 27 distinct sigs.)
+#
+# REACH partition under the GENERIC invocation (loadCmdTarget sole-function-export
+# heuristic), from blind_cmdinj_baseline.json:
+#   reached  (blind.reached is True, OR confirmed => implicitly reached): 9
+#   NOT reached (blind.reached is False): 13   <-- the "localization-censored" set
+#   9 + 13 = 22  (checks out)
+#
+# ---> The localization-censored set has 13 members, NOT 15.
+#
+# PAPER CONTRADICTION RESOLVED (Step-0 deliverable):
+#   * main.tex Limitations #2 (l.601)      : "13 localization-censored"   -> CORRECT
+#   * main.tex stratum scoring (l.734)      : "13 command-injection ... never reached" -> CORRECT
+#   * main.tex statistical detail (l.737)   : "9 sink-reached command-injection cases"  -> CORRECT (22-13)
+#   * tab:cmdinj-outcome table ROW (l.750)  : "no fail(localization) ... 13" -> CORRECT
+#   * tab:cmdinj-outcome CAPTION (l.740)    : "the 15 shared misses are censored by localization" -> WRONG.
+#       15 = total SHARED MISSES = 13 not-reached + 2 reached-but-no-witness (blamer, bestzip).
+#       Only 13 of those 15 are "censored by localization"; the 2 reached-no-witness are a
+#       DIFFERENT failure cell (they DO reach the sink but the payload lands in the wrong
+#       argument slot under the generic call). The caption conflates "shared misses" with
+#       "localization-censored". Fix at Mac paper session: caption -> "the 13 shared misses
+#       that never reach the sink are censored by localization; a further 2 reach it but the
+#       generic call places the payload in the wrong argument slot."
+#
+# ============================================================================
+# columns: cve <TAB> pkg <TAB> ver <TAB> mode <TAB> reach_generic <TAB> note
+#   reach_generic: reached | not_reached  (under the sole-function-export generic call)
+#   mode: A (sink rewrite/delete in patch) | B (value-guard, sink kept)
+# ============================================================================
+
+## --- REACHED under generic invocation (9): NOT localization-censored ---
+## (6 confirmed by base menu 0-LLM + get-npm(delta-only,budget) + 2 reached-no-witness)
+CVE-2020-7631	diskusage-ng	0.2.6	A	reached	confirmed base-menu (backtick), both arms
+CVE-2014-9682	dns-sync	0.1.0	B	reached	confirmed base-menu (;), both arms
+CVE-2017-16042	growl	1.9.0	A	reached	confirmed base-menu (backtick), both arms
+CVE-2018-3772	whereis	0.4.0	A	reached	confirmed base-menu (backtick), both arms
+CVE-2021-23360	killport	1.0.1	B	reached	confirmed base-menu (;), both arms
+CVE-2021-23363	kill-by-port	0.0.1	B	reached	blind confirmed (;); delta arm flaky-infra (1/5 reruns)
+CVE-2020-7795	get-npm-package-version	1.0.6	B	reached	delta confirmed (\n, 86s); blind timeout@90s -> budget effect
+CVE-2019-10807	blamer	0.1.13	A	reached	reached but wrong slot: payload in ctor arg[0]; PoC needs new Root("git",P).blameByFile
+CVE-2020-7730	bestzip	2.1.6	A	reached	reached but wrong slot: payload in arg[0]; PoC needs zip({destination:P})
+
+## --- NOT reached under generic invocation (13): the localization-censored set ---
+arpping_2.0.0	arpping	2.0.0	A	not_reached	ctor+method+array: new Arpping().ping([P]); generic call threw "Cannot set properties of undefined"
+CVE-2020-28490	async-git	1.13.1	A	not_reached	needs git-repo context; ambiguous export
+CVE-2020-7613	clamscan	1.2.0	A	not_reached	class ctor "NodeClam cannot be invoked without new" + needs clamd binary
+CVE-2020-15123	codecov	3.6.4	A	not_reached	needs git-repo/CI env; ambiguous export
+CVE-2019-10787	im-resize	2.3.2	B	not_reached	needs image + ImageMagick binary; "Cannot read properties of undefined"
+CVE-2018-16461	libnmap	0.4.11	A	not_reached	needs nmap binary; ambiguous export
+CVE-2018-13797	macaddress	0.2.8	A	not_reached	reads host network state; api .one()/.all()
+CVE-2020-7786	macfromip	1.1.1	B	not_reached	needs arp/system; ambiguous export
+CVE-2018-3757	pdf-image	1.0.5	A	not_reached	ctor new PDFImage(path) + needs ImageMagick; "setPdfFileBaseName is not a function"
+CVE-2017-16034	pidusage	1.0.0	B	not_reached	reads /proc; api pidusage(pid,cb)
+CVE-2021-23348	portprocesses	1.0.4	B	not_reached	needs lsof binary; ambiguous export
+CVE-2020-28494	total.js	3.4.6	B	not_reached	framework image pipeline + ImageMagick; ambiguous export
+CVE-2019-10783	vboxmanage.js	1.0.6	B	not_reached	needs VBoxManage binary; ambiguous export

@@ -1,0 +1,74 @@
+{
+  "k": 5,
+  "temp": 0.7,
+  "backend": "gemini-2.5-flash",
+  "n_cases": 8,
+  "verdict_flip": 1,
+  "all_distinct_payload": 3,
+  "rows": [
+    {
+      "cve": "CVE-2014-9682",
+      "k": 5,
+      "flip": false,
+      "distinct_payloads": 5,
+      "n_payloads": 5,
+      "seq": "TTTTT"
+    },
+    {
+      "cve": "CVE-2017-16042",
+      "k": 5,
+      "flip": false,
+      "distinct_payloads": 5,
+      "n_payloads": 5,
+      "seq": "FFFFF"
+    },
+    {
+      "cve": "CVE-2019-10807",
+      "k": 5,
+      "flip": true,
+      "distinct_payloads": 5,
+      "n_payloads": 5,
+      "seq": "FFFFT"
+    },
+    {
+      "cve": "CVE-2020-7631",
+      "k": 5,
+      "flip": false,
+      "distinct_payloads": 4,
+      "n_payloads": 5,
+      "seq": "FFFFF"
+    },
+    {
+      "cve": "CVE-2017-16034",
+      "k": 5,
+      "flip": false,
+      "distinct_payloads": 2,
+      "n_payloads": 5,
+      "seq": "FFFFF"
+    },
+    {
+      "cve": "CVE-2020-15123",
+      "k": 5,
+      "flip": false,
+      "distinct_payloads": 1,
+      "n_payloads": 5,
+      "seq": "FFFFF"
+    },
+    {
+      "cve": "CVE-2020-28490",
+      "k": 5,
+      "flip": false,
+      "distinct_payloads": 1,
+      "n_payloads": 5,
+      "seq": "FFFFF"
+    },
+    {
+      "cve": "CVE-2020-7730",
+      "k": 5,
+      "flip": false,
+      "distinct_payloads": 1,
+      "n_payloads": 5,
+      "seq": "FFFFF"
+    }
+  ]
+}

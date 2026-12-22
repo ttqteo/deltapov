@@ -1,0 +1,5 @@
+{
+  "sink": "setup.cfg",
+  "source": "GHSA-46h3-79wf-xr6c advisory",
+  "note": "auto-materialized; refine sink/oracle when witness is built"
+}

@@ -1,0 +1,90 @@
+{
+  "live_llm": false,
+  "n_cases": 2,
+  "identical_on": 2,
+  "note": "The agent selects exactly the sequence the script hard-codes, so the orchestration layer is mechanical on these subjects. This exercises tool sequencing on two cases, not a generator-repair agent.",
+  "cases": [
+    {
+      "cve": "CVE-2023-26145",
+      "package": "pydash",
+      "script": {
+        "mode": "script",
+        "sequence": "plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "       | POV_WITNESS: none",
+          "       | ORACLE: not triggered",
+          "       | POV_RESULT: FAIL",
+          "script fixed sequence   : plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "agent": {
+        "mode": "agent (mock)",
+        "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "       | POV_WITNESS: none",
+          "       | ORACLE: not triggered",
+          "       | POV_RESULT: FAIL",
+          "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "identical_verdict": true
+    },
+    {
+      "cve": "CVE-2025-58367",
+      "package": "deepdiff",
+      "script": {
+        "mode": "script",
+        "sequence": "plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+          "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+          "       | POV_RESULT: FAIL",
+          "script fixed sequence   : plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "agent": {
+        "mode": "agent (mock)",
+        "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+          "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+          "       | POV_RESULT: FAIL",
+          "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "identical_verdict": true
+    }
+  ]
+}

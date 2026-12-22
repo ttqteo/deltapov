@@ -1,0 +1,11 @@
+entry	pkg	class	sinks	paths	sinks_raw	paths_raw	err
+CVE-2017-16029	hostr	path	2	2	6	4	
+CVE-2017-16083	node-simple-router	path	21	7	67	10	
+CVE-2018-16485	m-server	path	3	2	3	2	
+CVE-2018-3715	glance	path					clone:error: unable to create file test/glance-test/test1/<img src
+CVE-2018-3733	crud-file-server	path	9	9	9	9	
+CVE-2019-5444	serve-here.js	path	1	1	1	1	
+CVE-2020-7712	hangersteak	path	2	2	2	2	
+GHSA-4rvg-955w-h68q	angular-http-server	path	4	2	4	2	
+GHSA-m4vv-p6fq-jhqp	@vivaxy/here	path	9	1	55	3	
+GHSA-rwv8-jvff-jq28	public	path	3	2	3	2	

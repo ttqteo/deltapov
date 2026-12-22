@@ -1,0 +1,48 @@
+{
+  "cve_id": "mithril_1.0.0",
+  "cwe": "CWE-1321",
+  "package": "mithril",
+  "sigma": [
+    "string",
+    "p1",
+    "p2",
+    "p3",
+    "p0"
+  ],
+  "pi": [],
+  "delta": [
+    "// Disallow direct prototype pollution",
+    "else if (level === \"__proto__\") break",
+    "// prototype pollution",
+    "if (value != null) value = value.value",
+    "if (value == null) value = cursor[level] = isNumber ? [] : {}",
+    "o(\"doesn't pollute prototype directly, censors `__proto__`\", function() {",
+    "var prev = Object.prototype.toString",
+    "var data = parseQueryString(\"a=b&__proto__%5BtoString%5D=123\")",
+    "o(Object.prototype.toString).equals(prev)",
+    "o(\"doesn't pollute prototype indirectly, retains `constructor`\", function() {",
+    "var prev = Object.prototype.toString",
+    "var data = parseQueryString(\"constructor%5Bprototype%5D%5BtoString%5D=123\")",
+    "o(Object.prototype.toString).equals(prev)"
+  ],
+  "not_san": [
+    "// Disallow direct prototype pollution",
+    "else if (level === \"__proto__\") break",
+    "// prototype pollution",
+    "if (value != null) value = value.value",
+    "if (value == null) value = cursor[level] = isNumber ? [] : {}",
+    "o(\"doesn't pollute prototype directly, censors `__proto__`\", function() {",
+    "var prev = Object.prototype.toString",
+    "var data = parseQueryString(\"a=b&__proto__%5BtoString%5D=123\")",
+    "o(Object.prototype.toString).equals(prev)",
+    "o(\"doesn't pollute prototype indirectly, retains `constructor`\", function() {",
+    "var prev = Object.prototype.toString",
+    "var data = parseQueryString(\"constructor%5Bprototype%5D%5BtoString%5D=123\")",
+    "o(Object.prototype.toString).equals(prev)"
+  ],
+  "function_hints": [],
+  "patch_functions": [
+    "module.exports = function(string) {"
+  ],
+  "diagnostics": {}
+}

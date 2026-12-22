@@ -1,0 +1,50 @@
+joern available: True
+pilot cases: 30
+========================================================================================================
+id                       cwe          Σ    Π    Δ  reason             note
+--------------------------------------------------------------------------------------------------------
+CVE-2018-3733            CWE-22      17    0    0  legit_guard        Π=∅
+CVE-2019-10744           CWE-1321     0    0    3  skipped(no_sigma)  Π=∅
+CVE-2018-3728            CWE-1321    48  182    4  has_pi             Π=≠∅  e.g. ('copy', 'copy', 'copy', 'return copy', 'RET', 'exports.clon
+CVE-2018-16492           CWE-1321     6    3   12  has_pi             Π=≠∅  e.g. ('arr', 'arr', 'copy', 'copy', 'copy', 'target[name]', 'targ
+CVE-2019-10745           CWE-1321     7    0    3  legit_guard        Π=∅
+CVE-2020-8116            CWE-1321     7    0   10  legit_guard        Π=∅
+CVE-2020-28490           CWE-77      11    0    1  vuln_extract_miss  Π=∅
+CVE-2021-23433           CWE-1321     7    6    8  has_pi             Π=≠∅  e.g. ('value', 'value', 'sourceVal', 'sourceVal', 'source', 'sour
+CVE-2021-23436           CWE-1321    19    0    2  legit_guard        Π=∅
+CVE-2021-25927           CWE-1321    15   19    7  has_pi             Π=≠∅  e.g. ('delimiter', 'delimiter || defaultDelimiter', 'seperator', 
+arpping_2.0.0            CWE-77      29   12    0  has_pi             Π=≠∅  e.g. ('ip', '<operator>.formatString("arp ", ip, "")', 'this', 't
+CVE-2014-9682            CWE-78       7    1    1  has_pi             Π=≠∅  e.g. ('hostname', 'scriptPath', 'nodeBinary', 'util.format(\'"%s"
+CVE-2017-16034           CWE-78      16    1    3  has_pi             Π=≠∅  e.g. ('pid', 'cmd + pid', 'this', 'err', 'err', 'this', 'done(err
+CVE-2019-10788           CWE-77      11    9    2  has_pi             Π=≠∅  e.g. ('e', 'this', 'cb(e)', 'return cb(e)', 'RET', '<lambda>1', '
+CVE-2017-16029           CWE-22      10    1    0  has_pi             Π=≠∅  e.g. ('err', 'this', 'next(err)', 'return next(err)', 'RET', '<la
+CVE-2018-3715            CWE-22      14    0    1  legit_guard        Π=∅
+CVE-2017-16083           CWE-22       0    0    1  skipped(no_sigma)  Π=∅
+CVE-2018-16485           CWE-22      14    0    1  legit_guard        Π=∅
+CVE-2019-5444            CWE-22       8    0    5  vuln_extract_miss  Π=∅
+GHSA-4rvg-955w-h68q      CWE-22      13    4    0  has_pi             Π=≠∅  e.g. ('filename', 'argv.path', 'argv.path', 'path', 'path.join(ar
+GHSA-rwv8-jvff-jq28      -            -    -    -  ERR                no _src/pre or _src/post
+GHSA-m4vv-p6fq-jhqp      CWE-22       8    0    1  vuln_extract_miss  Π=∅
+CVE-2020-7712            CWE-22      24    0    2  legit_guard        Π=∅
+CVE-2017-16042           CWE-77       9    0    5  legit_guard        Π=∅
+CVE-2019-10807           CWE-77       7    0    0  vuln_extract_miss  Π=∅
+CVE-2020-15123           CWE-77      19    0    2  legit_guard        Π=∅
+CVE-2020-6836            CWE-77      28    0    1  vuln_extract_miss  Π=∅
+CVE-2020-7631            CWE-77      10    0    0  legit_guard        Π=∅
+CVE-2020-7730            CWE-77      23    2    1  has_pi             Π=≠∅  e.g. ('options', 'options', 'Array', 'options.source', 'options.s
+CVE-2018-3750            CWE-1321    12    0    0  legit_guard        Π=∅
+
+========================================================================================================
+cases run: 30  ok: 29  errors: 1
+Π≠∅: 11/29   Π=∅: 18/29
+  CWE-1321: Π≠∅ 4/9
+  CWE-22: Π≠∅ 2/9
+  CWE-77: Π≠∅ 3/9
+  CWE-78: Π≠∅ 2/2
+
+Why Π=∅ (reason breakdown):
+  legit_guard: 11
+  vuln_extract_miss: 5
+  skipped(no_sigma): 2
+
+wrote results/pilot/pi_rerun_fixed.json

@@ -1,0 +1,5 @@
+[CVE-2024-11042] invokeai 5.2.0 -> 5.3.0rc1 (python:3.11) ...
+    vuln=timeout () fixed=None -> timeout
+
+Reproduced 0/1
+EXIT 0

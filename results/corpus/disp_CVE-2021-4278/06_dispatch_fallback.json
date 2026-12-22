@@ -1,0 +1,6 @@
+{
+  "from": "pbt",
+  "to": "z3",
+  "pbt_reason_code": "witness_oracle_mismatch",
+  "pbt_failure_class": "pbt_witness_oracle_mismatch"
+}

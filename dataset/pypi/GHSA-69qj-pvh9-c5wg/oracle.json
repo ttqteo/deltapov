@@ -1,0 +1,5 @@
+{
+  "sink": "README.md",
+  "source": "GHSA-69qj-pvh9-c5wg advisory",
+  "note": "auto-materialized; refine sink/oracle when witness is built"
+}

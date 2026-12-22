@@ -1,0 +1,8 @@
+{
+  "sat": true,
+  "status": "sat",
+  "model": {
+    "path": "../"
+  },
+  "model_size": 1
+}

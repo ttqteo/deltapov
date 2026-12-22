@@ -1,0 +1,6 @@
+{
+  "package": "i18next",
+  "version": "19.7.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:i18next-19.7.0"
+}

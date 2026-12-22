@@ -1,0 +1,19 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "attempts": 1,
+  "latency_ms": 4640,
+  "status": 200,
+  "usage": {
+    "queue_time": 0.280753108,
+    "prompt_tokens": 1214,
+    "prompt_time": 0.053821218,
+    "completion_tokens": 1921,
+    "completion_time": 4.024288431,
+    "total_tokens": 3135,
+    "total_time": 4.078109649,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1702
+    }
+  },
+  "resample_attempt": 1
+}

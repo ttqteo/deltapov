@@ -1,0 +1,5 @@
+{
+  "sink": ".gitignore",
+  "source": "GHSA-6r3c-8xf3-ggrr advisory",
+  "note": "auto-materialized; refine sink/oracle when witness is built"
+}

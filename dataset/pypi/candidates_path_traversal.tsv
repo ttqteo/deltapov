@@ -1,0 +1,424 @@
+feasible	have	ghsa	cve	package	patched	fixtype	commit	range
+1	0	GHSA-5gfj-64gh-mgmw	CVE-2026-39981	agixt	1.9.2	commit	https://github.com/Josh-XT/AGiXT/commit/2079ea5a88fa671a921bf0b5eba887a5a1b73d5f	<= 1.9.1
+1	0	GHSA-8phj-f9w2-cjcc	CVE-2021-43775	aim	3.1.0	commit	https://github.com/aimhubio/aim/commit/b9e53df5e32d14bbd3a2c738e2db7187fb531e93	< 3.1.0
+1	0	GHSA-54jq-c3m8-4m76	CVE-2025-69226	aiohttp	3.13.3	commit	https://github.com/aio-libs/aiohttp/commit/f2a86fd5ac0383000d1715afddfa704413f0711e	<= 3.13.2
+1	0	GHSA-5h86-8mv2-jq9f	CVE-2024-23334	aiohttp	3.9.2	commit	https://github.com/aio-libs/aiohttp/commit/1c335944d6a8b1298baf179b7c0b3069f10c514b	>= 1.0.5, < 3.9.2
+1	0	GHSA-qf38-jq28-3ccq	CVE-2026-50203	apache-airflow-providers-sftp	5.8.1	pull	https://github.com/apache/airflow/pull/67985	< 5.8.1
+1	0	GHSA-f63h-wc26-pmvc	CVE-2026-8754	astrbot	4.23.6	commit	https://github.com/AstrBotDevs/AstrBot/commit/aaec41e5054569ceaa1113593a34da7568e2d211	< 4.23.6
+1	0	GHSA-pp64-wj43-xqcr	CVE-2025-3048	aws-sam-cli	1.134.0	pull	https://github.com/aws/aws-sam-cli/pull/7890	< 1.134.0
+1	0	GHSA-px37-jpqx-97q9	CVE-2025-3047	aws-sam-cli	1.133.0	pull	https://github.com/aws/aws-sam-cli/pull/7865	< 1.133.0
+1	0	GHSA-h4m5-qpfp-3mpv	CVE-2021-42771	babel	2.9.1	commit	https://github.com/python-babel/babel/commit/412015ef642bfcc0d8ba8f4d05cdbb6aac98d9b3	< 2.9.1
+1	0	GHSA-m6w7-qv66-g3mf	CVE-2026-27905	bentoml	1.4.36	commit	https://github.com/bentoml/BentoML/commit/4e0eb007765ac04c7924220d643f264715cc9670	< 1.4.36
+1	0	GHSA-6r62-w2q3-48hf	CVE-2026-24123	bentoml	1.4.34	commit	https://github.com/bentoml/BentoML/commit/84d08cfeb40c5f2ce71b3d3444bbaa0fb16b5ca4	< 1.4.34
+1	0	GHSA-hf6p-4rv2-9qrp	CVE-2021-23423	bikeshed	3.0.0	commit	https://github.com/tabatkins/bikeshed/commit/b2f668fca204260b1cad28d5078e93471cb6b2dd	< 3.0.0
+1	0	GHSA-3936-cmfr-pm3m	CVE-2026-32274	black	26.3.1	commit	https://github.com/psf/black/commit/4937fe6cf241139ddbfc16b0bdbb5b422798909d	< 26.3.1
+1	0	GHSA-q78p-g86f-jg6q	CVE-2025-54433	bugsink	1.7.4	commit	https://github.com/bugsink/bugsink/commit/1001726f4389e982c486cdd5fa81941cb46cfc33	>= 1.7.0, < 1.7.4
+1	0	GHSA-25g8-2mcf-fcx9	CVE-2026-29065	changedetection.io	0.54.4	commit	https://github.com/dgtlmoon/changedetection.io/commit/1d7d812eb0faab37042246e2fbce04f29bb1b3aa	<= 0.54.3
+1	0	GHSA-j5vv-6wjg-cfr8	CVE-2024-56509	changedetection.io	0.48.05	commit	https://github.com/dgtlmoon/changedetection.io/commit/4419bc0e61d0b03c588bd573a3602bbcfd953671	< 0.48.05
+1	0	GHSA-6jrf-rcjf-245r	CVE-2024-51998	changedetection.io	0.47.6	commit	https://github.com/dgtlmoon/changedetection.io/commit/49bc982c697169c98b79698889fb9d26f6b3317f	<= 0.47.5
+1	0	GHSA-q624-9634-77gh	CVE-2015-8309	cherrymusic	0.36.0	commit	https://github.com/devsnd/cherrymusic/commit/62dec34a1ea0741400dd6b6c660d303dcd651e86	< 0.36.0
+1	0	GHSA-76x8-gg39-5jjg	CVE-2008-0252	cherrypy	2.1.1	commit	https://github.com/cherrypy/cherrypy/commit/37b856eba6f207231c691dae2e5b24e072f86664	>= 0, < 2.1.1
+1	0	GHSA-579p-qf78-fqm2	CVE-2025-8917	clearml	2.0.2	commit	https://github.com/clearml/clearml/commit/64fb2bcbdbb87a74af90dd723d5ef4a99fceeb73	< 2.0.2
+1	0	GHSA-xc7w-jvhx-p6q9	CVE-2014-3225	cobbler	2.6.4	commit	https://github.com/cobbler/cobbler/commit/8232c0e88ec7382d3f8d3bf48c81a4a91ac4325d	>= 2.6.0, < 2.6.4
+1	0	GHSA-h26w-r4m5-8rrf	CVE-2023-49793	codechecker	6.23.0	commit	https://github.com/Ericsson/codechecker/commit/46bada41e32f3ba0f6011d5c556b579f6dddf07a	< 6.23.0
+1	0	GHSA-h454-rq3m-89rc	CVE-2021-46897	coderedcms	0.22.3	commit	https://github.com/coderedcorp/coderedcms/commit/06006cec23a723bc7d76df75ce2c2d795a447902	>= 0, < 0.22.3
+1	0	GHSA-hgjq-p8cr-gg4h	CVE-2026-34730	copier	9.14.1	commit	https://github.com/copier-org/copier/commit/5413062eb17b73dc885f5e645cdc161e69ef641b	<= 9.14.0
+1	0	GHSA-85v3-4m8g-hrh6	CVE-2026-34726	copier	9.14.1	commit	https://github.com/copier-org/copier/commit/cb80a3ffc9c3787de3ed837e04ca29a0ff8ca3df	< 9.14.1
+1	0	GHSA-p7q8-grrj-3m8w	CVE-2025-55214	copier	9.9.1	commit	https://github.com/copier-org/copier/commit/fdbc0167cc22780b497e4db176feaf6f024757d6	>= 7.1.0, < 9.9.1
+1	0	GHSA-3xw7-v6cj-5q8h	CVE-2025-55201	copier	9.9.1	commit	https://github.com/copier-org/copier/commit/3feea3b3ff3c20d80cbb16a2f3b9567ffc5606d1	< 9.9.1
+1	0	GHSA-pxfv-7rr3-2qjg	CVE-2023-37474	copyparty	1.8.2	commit	https://github.com/9001/copyparty/commit/043e3c7dd683113e2b1c15cacb9c8e68f76513ff	< 1.8.2
+1	0	GHSA-7cx2-g3h9-382p		crawl4ai	0.8.8	pull	https://github.com/unclecode/crawl4ai/pull/3	<= 0.8.7
+1	0	GHSA-h7x8-jv97-fvvm	CVE-2025-51481	dagster	1.10.16	commit	https://github.com/dagster-io/dagster/commit/3a3cec2b51577c4970e6fc4c199cda6418c09a9d	< 1.10.16
+1	0	GHSA-q93c-p2mw-p23f	CVE-2023-51232	dagster	1.5.11	commit	https://github.com/dagster-io/dagster/commit/dbb064c2ddda74265b8174edd9775e1302ca6ba0	< 1.5.11
+1	0	GHSA-j9g7-mqhh-9hxf	CVE-2024-10833	dbgpt	0.6.2	commit	https://github.com/eosphoros-ai/DB-GPT/commit/780ce803e325b87f4ddfbe5824451e379aeee56c	< 0.6.2
+1	0	GHSA-w75w-9qv4-j5xj	CVE-2026-29790	dbt-common	1.34.2	commit	https://github.com/dbt-labs/dbt-common/commit/e547954a48bac9394ef6eb98432e429dce9a7709	< 1.34.2
+1	0	GHSA-8p5c-f328-9fvv	CVE-2017-0359	diffoscope	76	commit	https://github.com/anthraxx/diffoscope/commit/632a40828a54b399787c25e7fa243f732aef7e05	< 76
+1	0	GHSA-9jmf-237g-qf46	CVE-2024-39330	django	5.0.7	commit	https://github.com/django/django/commit/2b00edc0151a660d1eb86da4059904a0fc4e095e	>= 5.0, < 5.0.7
+1	0	GHSA-vjjp-9r83-22rc	CVE-2013-4315	django	1.4.7	commit	https://github.com/django/django/commit/87d2750b39f6f2d54b7047225521a44dcd37e896	>= 1.4, < 1.4.7
+1	0	GHSA-9xg7-gg9m-rmq9	CVE-2009-2659	django	0.96.4	commit	https://github.com/django/django/commit/da85d76fd6ca846f3b0ff414e042ddb5e62e2e69	>= 0.96.0, < 0.96.4
+1	0	GHSA-jrh2-hc4r-7jwx	CVE-2021-45452	django	2.2.26	commit	https://github.com/django/django/commit/4cb35b384ceef52123fc66411a73c36a706825e1	>= 2.2, < 2.2.26
+1	0	GHSA-68w8-qjq3-2gfm	CVE-2021-33203	django	2.2.24	commit	https://github.com/django/django/commit/053cc9534d174dc89daba36724ed2dcb36755b90	< 2.2.24
+1	0	GHSA-rxjp-mfm9-w4wr	CVE-2021-31542	django	2.2.21	commit	https://github.com/django/django/commit/04ac1624bdc2fa737188401757cf95ced122d26d	>= 2.2, < 2.2.21
+1	0	GHSA-fvgf-6h6h-3322	CVE-2021-3281	django	2.2.18	commit	https://github.com/django/django/commit/05413afa8c18cdb978fcdf470e09f7a12b234a23	>= 2.2, < 2.2.18
+1	0	GHSA-7g9h-c88w-r7h2	CVE-2011-0698	django	1.1.4	commit	https://github.com/django/django/commit/194566480b15cf4e294d3f03ff587019b74044b2	>= 1.1, < 1.1.4
+1	0	GHSA-4w8f-hjm9-xwgf	CVE-2022-24840	django-s3file	5.5.1	commit	https://github.com/codingjoe/django-s3file/commit/68ccd2c621a40eb66fdd6af2be9d5fcc9c373318	< 5.5.1
+1	0	GHSA-6r3c-8xf3-ggrr		django-sendfile2	0.6.0	commit	https://github.com/moggers87/django-sendfile2/commit/f870c52398a55b9b5189932dd8caa24efb4bc1e1	< 0.6.0
+1	0	GHSA-4vcx-3pj3-44m7	CVE-2025-64184	dosage	3.2	commit	https://github.com/webcomics/dosage/commit/336a9684191604bc49eed7296b74bd582151181e	< 3.2
+1	0	GHSA-389r-rccm-h3h5	CVE-2026-29780	eml-parser	2.0.1	commit	https://github.com/GOVCERT-LU/eml_parser/commit/99af03a09a90aaaaadd0ed2ffb5eea46d1ea2cc9	< 2.0.1
+1	0	GHSA-8p25-3q46-8q2p	CVE-2024-27081	esphome	2024.2.1	commit	https://github.com/esphome/esphome/commit/d814ed1d4adc71fde47c4df41215bee449884513	= 2023.12.9
+1	0	GHSA-r25m-cr6v-p9hq	CVE-2023-36827	ethyca-fides	2.15.1	commit	https://github.com/ethyca/fides/commit/f526d9ffb176006d701493c9d0eff6b4884e811f	< 2.15.1
+1	0	GHSA-j98m-w3xp-9f56	CVE-2026-40576	excel-mcp-server	0.1.8	commit	https://github.com/haris-musa/excel-mcp-server/commit/f51340ecd5778952405044b203d3a2d4c8a46833	<= 0.1.7
+1	0	GHSA-xc3p-ff3m-f46v	CVE-2020-25032	flask-cors	3.0.9	commit	https://github.com/corydolphin/flask-cors/commit/67c4b2cc98ae87cf1fa7df4f97fd81b40c79b895	< 3.0.9
+1	0	GHSA-65mp-fq8v-56jr	CVE-2026-27641	flask-reuploaded	1.5.0	commit	https://github.com/jugmac00/flask-reuploaded/commit/d64c6b2f71cb73734fc38baa0e3e156926361288	< 1.5.0
+1	0	GHSA-7488-6x3r-23w5	CVE-2022-31507	ganga	8.5.10	commit	https://github.com/ganga-devs/ganga/commit/730e7aba192407d35eb37dd7938d49071124be8c	< 8.5.10
+1	0	GHSA-pwrj-f53c-f89j	CVE-2015-1195	glance	11.0.0a0	commit	https://github.com/openstack/glance/commit/5191ed1879c5fd5b2694f922bcedec232f461088	< 11.0.0a0
+1	0	GHSA-39mp-8hj3-5c49	CVE-2026-28414	gradio	6.7.0	commit	https://github.com/gradio-app/gradio/commit/6011b00d0154b85532fa901dd73cf8fa7d86fd04	< 6.7.0
+1	0	GHSA-77xq-6g77-h274	CVE-2024-47164	gradio	5.0.0	commit	https://github.com/gradio-app/gradio/commit/08b51590163b306fd874f543f6fcaf23ac7d2646	< 5.0.0
+1	0	GHSA-m842-4qm8-7gpq	CVE-2024-1728	gradio	4.19.2	commit	https://github.com/gradio-app/gradio/commit/16fbe9cd0cffa9f2a824a0165beb43446114eec7	< 4.19.2
+1	0	GHSA-6v6g-j5fq-hpvw	CVE-2024-4941	gradio	4.31.3	commit	https://github.com/gradio-app/gradio/commit/ee1e2942e0a1ae84a08a05464e41c8108a03fa9c	< 4.31.3
+1	0	GHSA-3f95-mxq2-2f63		gradio	4.19.2	commit	https://github.com/gradio-app/gradio/commit/16fbe9cd0cffa9f2a824a0165beb43446114eec7	< 4.19.2
+1	0	GHSA-f3h9-8phc-6gvh	CVE-2024-0964	gradio	4.9.0	commit	https://github.com/gradio-app/gradio/commit/d76bcaaaf0734aaf49a680f94ea9d4d22a602e70	< 4.9.0
+1	0	GHSA-6qm2-wpxq-7qh2	CVE-2023-51449	gradio	4.11.0	commit	https://github.com/gradio-app/gradio/commit/1b9d4234d6c25ef250d882c7b90e1f4039ed2d76	< 4.11.0
+1	0	GHSA-rhq2-3vr9-6mcr	CVE-2021-43831	gradio	2.5.0	commit	https://github.com/gradio-app/gradio/commit/41bd3645bdb616e1248b2167ca83636a2653f781	< 2.5.0
+1	0	GHSA-m5gr-86j6-99jp	CVE-2026-40258	gramps-webapi	3.11.1	commit	https://github.com/gramps-project/gramps-web-api/commit/3ed4342711e3ec849552df09b1fe2fbf2ca5c29a	>= 1.6.0, <= 3.11.0
+1	0	GHSA-xg9w-vg3g-6m68	CVE-2026-22871	guarddog	2.7.1	commit	https://github.com/DataDog/guarddog/commit/9aa6a725b2c71d537d3c18d1c15621395ebb879c	< 2.7.1
+1	0	GHSA-78m5-jpmf-ch7v	CVE-2022-23530	guarddog	0.1.8	commit	https://github.com/DataDog/guarddog/commit/37c7d0767ba28f4df46117d478f97652594c491c	<= 0.1.7
+1	0	GHSA-rp2v-v467-q9vq	CVE-2022-23531	guarddog	0.1.5	commit	https://github.com/DataDog/guarddog/commit/98af5c8c1e9c15fa888c900252e76116b0ec25d1	< 0.1.5
+1	0	GHSA-pp3g-xmm4-5cw9	CVE-2025-65713	homeassistant	2025.8.0	pull	https://github.com/home-assistant/core/pull/150046	< 2025.8.0
+1	0	GHSA-xc27-f9q3-4448	CVE-2023-41057	hyper-bump-it	0.5.1	pull	https://github.com/plannigan/hyper-bump-it/pull/307	< 0.5.1
+1	0	GHSA-mj63-64x7-57xf	CVE-2021-31800	impacket	0.9.23	commit	https://github.com/SecureAuthCorp/impacket/commit/49c643bf66620646884ed141c94e5fdd85bcdd2f	< 0.9.23
+1	0	GHSA-rm2q-f7jv-3cfp	CVE-2026-33046	indico	3.3.12	commit	https://github.com/indico/indico/commit/0adb70f0ed66e129361d447868f5f3eb90dc5e96	< 3.3.12
+1	0	GHSA-wx3r-v6h7-frjp	CVE-2025-58438	internetarchive	5.5.1	commit	https://github.com/jjjake/internetarchive/commit/cba2d459e10a9489fb35caeba0b03e80f5f5d7c2	<= 5.5.0
+1	0	GHSA-vv9c-xxg7-wmv7	CVE-2025-6237	invokeai	6.7.0	pull	https://github.com/invoke-ai/InvokeAI/pull/8548	< 6.7.0
+1	0	GHSA-227r-w5j2-6243	CVE-2024-11042	invokeai	5.3.0rc1	commit	https://github.com/invoke-ai/invokeai/commit/5440c037674882b2ab7acd59087e9bb04b49657a	< 5.3.0rc1
+1	0	GHSA-q3m2-crgq-5p3q	CVE-2025-44021	ironic	24.1.3	commit	https://github.com/openstack/ironic/commit/10590b36f541130f6a5d7a49da0f095ff8390cce	< 24.1.3
+1	0	GHSA-58pv-8j8x-9vj2	CVE-2026-23949	jaraco.context	6.1.0	commit	https://github.com/jaraco/jaraco.context/commit/7b26a42b525735e4085d2e994e13802ea339d5f9	>= 5.2.0, < 6.1.0
+1	0	GHSA-7jrw-p8jc-v6qw	CVE-2022-4885	jefferson	0.4	commit	https://github.com/sviehb/jefferson/commit/53b3f2fc34af0bb32afbcee29d18213e61471d87	< 0.4
+1	0	GHSA-4qhp-652w-c22x	CVE-2024-22415	jupyter-lsp	2.2.2	commit	https://github.com/jupyter-lsp/jupyterlab-lsp/commit/4ad12f204ad0b85580fc32137c647baaff044e95	<= 2.2.1
+1	0	GHSA-6326-w46w-ppjw	CVE-2026-35167	kedro	1.3.0	pull	https://github.com/kedro-org/kedro/pull/5442	< 1.3.0
+1	0	GHSA-cjg8-h5qc-hrjv	CVE-2026-35492	kedro-datasets	9.3.0	commit	https://github.com/kedro-org/kedro-plugins/commit/65115f76b872217317734b6bde8927170c98fc4b	< 9.3.0
+1	0	GHSA-hjqc-jx6g-rwp9	CVE-2025-12060	keras	3.12.0	commit	https://github.com/keras-team/keras/commit/47fcb397ee4caffd5a75efd1fa3067559594e951	<= 3.11.3
+1	0	GHSA-9g7v-8wxv-mwxp	CVE-2025-12638	keras	3.12.0	commit	https://github.com/keras-team/keras/commit/47fcb397ee4caffd5a75efd1fa3067559594e951	< 3.12.0
+1	0	GHSA-28jp-44vh-q42h		keras	3.12.0	commit	https://github.com/keras-team/keras/commit/47fcb397ee4caffd5a75efd1fa3067559594e951	< 3.12.0
+1	0	GHSA-7498-c9fm-g64p	CVE-2019-17109	koji	1.14.3	commit	https://github.com/koji-project/koji/commit/91d6f0b607c7f5af666dfb56931f1db4e38c28a5	>= 1.14.0, < 1.14.3
+1	0	GHSA-rgv9-w7jp-m23g	CVE-2025-25295	label-studio-sdk	1.0.10	commit	https://github.com/HumanSignal/label-studio-sdk/commit/4a9715c6b0b619371e89c09ea8d1c86ce5c880df	< 1.0.10
+1	0	GHSA-qh6h-p6c9-ff54	CVE-2026-34070	langchain-core	1.2.22	commit	https://github.com/langchain-ai/langchain/commit/27add913474e01e33bededf4096151130ba0d47c	< 1.2.22
+1	0	GHSA-wv28-7fpw-fj49	CVE-2024-28335	lektor	3.3.11	commit	https://github.com/lektor/lektor/commit/7393d87bd354e43120937789956175064e4610a0	>= 0, < 3.3.11
+1	0	GHSA-mr7h-w2qc-ffc2	CVE-2024-5980	lightning	2.3.3	commit	https://github.com/lightning-ai/pytorch-lightning/commit/330af381de88cff17515418a341cbc1f9f127f9a	<= 2.3.1
+1	0	GHSA-v9w6-9hq9-33ch	CVE-2025-6773	lightrag-hku	1.3.8	commit	https://github.com/HKUDS/LightRAG/commit/60777d535b719631680bcf5d0969bdef79ca4eaf	< 1.3.8
+1	0	GHSA-83pv-qr33-2vcf	CVE-2024-32982	litestar	2.8.3	commit	https://github.com/litestar-org/litestar/commit/57e706e7effdc182fc9a2af5981bc88afb21851b	>= 2.8.0, < 2.8.3
+1	0	GHSA-3j8r-jf9w-5cmh	CVE-2025-6210	llama-index-readers-obsidian	0.5.2	commit	https://github.com/run-llama/llama_index/commit/a86c96ae0e662492eeb471b658ae849a93f628ff	< 0.5.2
+1	0	GHSA-fmrf-6jv9-qjc7	CVE-2025-3046	llama-index-readers-obsidian	0.5.1	commit	https://github.com/run-llama/llama_index/commit/0008041e8dde8e519621388e5d6f558bde6ef42e	< 0.5.1
+1	0	GHSA-8mrm-r7h3-c3hj	CVE-2024-6281	lollms	9.5.1	commit	https://github.com/parisneo/lollms/commit/26a3ff35acf152b49e1087d5698ad4864c7b6092	< 9.5.1
+1	0	GHSA-m45c-v46h-c788	CVE-2024-5824	lollms	9.5.0	commit	https://github.com/parisneo/lollms/commit/eda3af5f5c4ea9b2f3569f72f8d05989e29367fc	< 9.5.0
+1	0	GHSA-vqwr-q6cc-c242	CVE-2024-4315	lollms	9.5.0	commit	https://github.com/parisneo/lollms/commit/95ad36eeffc6a6be3e3f35ed35a384d768f0ecf6	< 9.5.0
+1	0	GHSA-3x47-w4rx-6pm7	CVE-2024-3429	lollms	9.5.0	commit	https://github.com/parisneo/lollms/commit/f4424cfc3d6dfb3ad5ac17dd46801efe784933e9	< 9.5.0
+1	0	GHSA-p8h7-c8gw-6x8c	CVE-2024-4881	lollms	9.5.0	commit	https://github.com/parisneo/lollms/commit/95ad36eeffc6a6be3e3f35ed35a384d768f0ecf6	< 9.5.0
+1	0	GHSA-8qch-vj6m-2694	CVE-2024-21542	luigi	3.6.0	commit	https://github.com/spotify/luigi/commit/b5d1b965ead7d9f777a3216369b5baf23ec08999	< 3.6.0
+1	0	GHSA-rmjr-87wv-gf87	CVE-2025-11849	mammoth	1.11.0	commit	https://github.com/mwilliamson/mammoth.js/commit/c54aaeb43a7941317c1f3c119ffa92090f988820	>= 0.3.25, < 1.11.0
+1	0	GHSA-3hfw-x7gx-437c	CVE-2021-41281	matrix-synapse	1.47.1	commit	https://github.com/matrix-org/synapse/commit/91f2bd090	< 1.47.1
+1	0	GHSA-xjgw-4wvw-rgm4	CVE-2026-27825	mcp-atlassian	0.17.0	commit	https://github.com/sooperset/mcp-atlassian/commit/52b9b0997681e87244b20d58034deae89c91631e	< 0.17.0
+1	0	GHSA-vjqx-cfc4-9h6v	CVE-2026-27735	mcp-server-git	2026.1.14	commit	https://github.com/modelcontextprotocol/servers/commit/862e717ff714987bd5577318df09858e14883863	< 2026.1.14
+1	0	GHSA-5cgr-j3jf-jw3v	CVE-2025-68143	mcp-server-git	2025.9.25	commit	https://github.com/modelcontextprotocol/servers/commit/eac56e7bcde48fb64d5a973924d05d69a7d876e6	< 2025.9.25
+1	0	GHSA-4894-xqv6-vrfq	CVE-2026-27483	mindsdb	25.9.1.1	commit	https://github.com/mindsdb/mindsdb/commit/87a44bdb2b97f963e18f10a068e1a1e2690505ef	< 25.9.1.1
+1	0	GHSA-2g5w-29q9-w6hx	CVE-2023-30620	mindsdb	23.2.1.0	commit	https://github.com/mindsdb/mindsdb/commit/4419b0f0019c000db390b54d8b9d06e1d3670039	< 23.2.1.0
+1	0	GHSA-qh9q-34h6-hcv9	CVE-2021-40978	mkdocs	1.2.3	commit	https://github.com/mkdocs/mkdocs/commit/57540911a0d632674dd23edec765189f96f84f6b	= 1.2.2
+1	0	GHSA-ccc3-fvfx-mw3v	CVE-2025-58161	mobsf	4.4.1	commit	https://github.com/MobSF/Mobile-Security-Framework-MobSF/commit/7f3bc086c028c1b50889cab8a15f7b59b7abdaf9	<= 4.4.0
+1	0	GHSA-9gh8-9r95-3fc3	CVE-2025-58162	mobsf	4.4.1	commit	https://github.com/MobSF/Mobile-Security-Framework-MobSF/commit/7f3bc086c028c1b50889cab8a15f7b59b7abdaf9	<= 4.4.0
+1	0	GHSA-4hh3-vj32-gr6j	CVE-2024-43399	mobsf	4.0.7	commit	https://github.com/MobSF/Mobile-Security-Framework-MobSF/commit/cc625fe8430f3437a473e82aa2966d100a4dc883	<= 4.0.6
+1	0	GHSA-52q8-877j-gghq	CVE-2020-25074	moin	1.9.11	commit	https://github.com/moinwiki/moin-1.9/commit/6b96a9060069302996b5af47fd4a388fc80172b7	< 1.9.11
+1	0	GHSA-9rg3-9pvr-6p27	CVE-2026-21851	monai	1.5.2	commit	https://github.com/Project-MONAI/MONAI/commit/4014c8475626f20f158921ae0cf98ed259ae4d59	<= 1.5.1
+1	0	GHSA-x6ww-pf9m-m73m	CVE-2025-58755	monai	1.5.1	commit	https://github.com/Project-MONAI/MONAI/commit/946cfdff096d8b1d289063f06a04cae3fa3559d9	<= 1.5.0
+1	0	GHSA-j945-c44v-97g6	CVE-2024-49771	net.sf.mpxj:mpxj	13.5.1	commit	https://github.com/joniles/mpxj/commit/8002802890dfdc8bc74259f37e053e15b827eea0	>= 8.3.5, < 13.5.1
+1	0	GHSA-w8wv-vfpc-hw2w	CVE-2026-39844	nicegui	3.10.0	commit	https://github.com/zauberzeug/nicegui/commit/d38a702e3af2da5b0708f689be8d71413fc77056	<= 3.9.0
+1	0	GHSA-hxp3-63hc-5366	CVE-2025-66645	nicegui	3.4.0	commit	https://github.com/zauberzeug/nicegui/commit/a1b89e2a24e1911a40389ace2153a37f4eea92a9	< 3.4.0
+1	0	GHSA-mwc7-64wg-pgvj	CVE-2024-32005	nicegui	1.4.21	commit	https://github.com/zauberzeug/nicegui/commit/ed12eb14f2a6c48b388a05c04b3c5a107ea9d330	>= 1.4.6, < 1.4.21
+1	0	GHSA-m454-cm7h-rqhh	CVE-2012-3360	nova	12.0.0a0	commit	https://github.com/openstack/nova/commit/2427d4a99bed35baefd8f17ba422cb7aae8dcca7	< 12.0.0a0
+1	0	GHSA-qr62-r9xc-r2gj	CVE-2011-4596	nova	12.0.0a0	commit	https://github.com/openstack/nova/commit/76363226bd8533256f7795bba358d7f4b8a6c9e6	< 12.0.0a0
+1	0	GHSA-vvxm-vxmr-624h	CVE-2026-28786	open-webui	0.8.6	commit	https://github.com/open-webui/open-webui/commit/387225eb8b3906909436004f84fff1b012e067d4	< 0.8.6
+1	0	GHSA-ff5c-56m7-vc75	CVE-2024-8060	open-webui	0.5.17	commit	https://github.com/open-webui/open-webui/commit/613a087387c094e71ee91d29c015195ef401e160	< 0.5.17
+1	0	GHSA-7wgr-7666-7pwj	CVE-2020-15141	openapi-python-client	0.5.3	commit	https://github.com/triaxtec/openapi-python-client/commit/3e7dfae5d0b3685abf1ede1bc6c086a116ac4746	< 0.5.3
+1	0	GHSA-8jxr-mccc-mwg8	CVE-2024-46977	openc3	5.19.0	commit	https://github.com/OpenC3/cosmos/commit/a34e61aea5a465f0ab3e57d833ae7ff4cafd710b	< 5.19.0
+1	0	GHSA-vmwq-8g8c-jm79	CVE-2026-28795	openchatbi	0.2.2	commit	https://github.com/zhongyu09/openchatbi/commit/372a7e861da5159c3106d64d6f6edf8284db8c75	<= 0.2.1
+1	0	GHSA-78v8-vpjp-cjqh	CVE-2026-47764	pdm	2.27.0	pull	https://github.com/pdm-project/pdm/pull/3787	<= 2.22.4
+1	0	GHSA-rj98-crf4-g69w	CVE-2024-2044	pgadmin4	8.4	commit	https://github.com/pgadmin-org/pgadmin4/commit/4e49d752fba72953acceeb7f4aa2e6e32d25853d	< 8.4
+1	0	GHSA-9crj-hpxh-f6qg	CVE-2023-0241	pgadmin4	6.19	commit	https://github.com/akshay-joshi/pgadmin4/commit/64d7289c5b3831137b17bb4c5022ef4f63d2ef42	<= 6.18
+1	0	GHSA-cr8c-972v-rmp3	CVE-2022-0959	pgadmin4	6.7	commit	https://github.com/pgadmin-org/pgadmin4/commit/dccd4f0bbaafa783d9f0360c7592b128d5cc3928	< 6.7
+1	0	GHSA-m9hc-vxjj-4x6q	CVE-2024-56142	pghoard	2.6.1-rc	commit	https://github.com/Aiven-Open/pghoard/commit/fe9947642cc73bcacf6d19b93eb98f442223fb47	< 2.6.1-rc
+1	0	GHSA-9726-w42j-3qjr	CVE-2026-53872	picklescan	0.0.35	commit	https://github.com/mmaitre314/picklescan/commit/a01c58d5dd7960db557b849817c0ab83ab111ef1	< 0.0.35
+1	0	GHSA-9j59-75qj-795w	CVE-2022-24303	pillow	9.0.1	commit	https://github.com/python-pillow/Pillow/commit/427221ef5f19157001bf8b1ad7cfe0b905ca8c26	< 9.0.1
+1	0	GHSA-6vgw-5pg2-w6jp	CVE-2026-1703	pip	26.0	commit	https://github.com/pypa/pip/commit/8e227a9be4faa9594e05d02ca05a413a2a4e7735	< 26.0
+1	0	GHSA-gpvv-69j7-gwj8	CVE-2019-20916	pip	19.2	commit	https://github.com/gzpan123/pip/commit/a4c735b14a62f9cb864533808ac63936704f2ace	< 19.2
+1	0	GHSA-3363-2ph6-35wh	CVE-2026-44716	pipecat-ai	1.2.0	commit	https://github.com/pipecat-ai/pipecat/commit/7519c26ac5508573c35fa3a9c4717b013993d129	>= 0.0.90, < 1.2.0
+1	0	GHSA-2599-h6xx-hpxp	CVE-2026-34591	poetry	2.3.3	commit	https://github.com/python-poetry/poetry/commit/ed59537ac3709cfbdbf95d957de801c13872991a	>= 1.4.0, <= 2.3.2
+1	0	GHSA-pxhg-7xr2-w7xg	CVE-2026-42080	pptagent	1.1.36	commit	https://github.com/icip-cas/PPTAgent/commit/418491a9a1c02d9d93194b5973bb58df35cf9d00	< 1.1.36
+1	0	GHSA-hrcw-xc63-g29m	CVE-2026-42078	pptagent	1.1.36	commit	https://github.com/icip-cas/PPTAgent/commit/418491a9a1c02d9d93194b5973bb58df35cf9d00	< 1.1.36
+1	0	GHSA-wh3w-jcc7-mhmf	CVE-2023-28459	pretalx	2.3.2	commit	https://github.com/pretalx/pretalx/commit/60722c43cf975f319e94102e6bff320723776890	< 2.3.2
+1	0	GHSA-23fx-92m6-4f2g	CVE-2023-28458	pretalx	2.3.2	commit	https://github.com/pretalx/pretalx/commit/60722c43cf975f319e94102e6bff320723776890	>= 2.3.1, < 2.3.2
+1	0	GHSA-m8xw-9x5x-6vh3	CVE-2022-44900	py7zr	0.20.1	commit	https://github.com/miurahr/py7zr/commit/1bb43f17515c7f69673a1c88ab9cc72a7bbef406	<= 0.20.0
+1	0	GHSA-v856-2rf8-9f28	CVE-2026-32711	pydicom	3.0.2	commit	https://github.com/pydicom/pydicom/commit/6414f01a053dff925578799f5a7208d2ae585e82	>= 3.0.0, <= 3.0.1
+1	0	GHSA-f6pr-83pg-ghh6	CVE-2026-42351	pygeoapi	0.23.3	commit	https://github.com/geopython/pygeoapi/commit/bf25b8695edbdd5476eeffc102b633d1d3e45f52	>= 0.23.0, < 0.23.3
+1	0	GHSA-48rp-jc79-2264	CVE-2025-54802	pyload-ng	0.5.0b3.dev90	commit	https://github.com/pyload/pyload/commit/70a44fe02c03bce92337b5d370d2a45caa4de3d4	<= 0.5.0b3.dev89
+1	0	GHSA-xqpg-92fq-grfg	CVE-2025-54140	pyload-ng	0.5.0b3.dev90	commit	https://github.com/pyload/pyload/commit/fc4b136e9c4e7dcbb8e467ae802cb2c3f70a71b0	= 0.5.0b3.dev89
+1	0	GHSA-h73m-pcfw-25h2	CVE-2023-47890	pyload-ng	0.5.0b3.dev75	commit	https://github.com/pyload/pyload/commit/695bb70cd88608dc4fee18a6a7ecb66722ebfd8f	< 0.5.0b3.dev75
+1	0	GHSA-62q4-447f-wv8h	CVE-2026-46338	pymdown-extensions	10.21.3	pull	https://github.com/facelessuser/pymdown-extensions/pull/2039	>= 10.0.1, <= 10.21.2
+1	0	GHSA-jh85-wwv9-24hv	CVE-2023-32309	pymdown-extensions	10.0	commit	https://github.com/facelessuser/pymdown-extensions/commit/b7bb4878d6017c03c8dc97c42d8d3bb6ee81db9d	>= 1.5, < 10.0
+1	0	GHSA-cxqh-p2w9-fmr7	CVE-2026-3029	pymupdf	1.26.7	commit	https://github.com/pymupdf/PyMuPDF/commit/603cafe38a183b8bab34f16d05043b4185d8d40a	>= 1.26.5, < 1.26.7
+1	0	GHSA-j8g2-6fc7-q8f8	CVE-2023-40587	pyramid	2.0.2	commit	https://github.com/Pylons/pyramid/commit/347d7750da6f45c7436dd0c31468885cc9343c85	>= 2.0.0, < 2.0.2
+1	0	GHSA-6h2f-wjhf-4wjx	CVE-2025-67720	pyrofork	2.3.69	commit	https://github.com/Mayuri-Chan/pyrofork/commit/2f2d515575cc9c360bd74340a61a1d2b1e1f1f95	<= 2.3.68
+1	0	GHSA-wp53-j4wj-2cfg	CVE-2026-24486	python-multipart	0.0.22	commit	https://github.com/Kludex/python-multipart/commit/9433f4bbc9652bdde82bbe380984e32f8cfc89c4	< 0.0.22
+1	0	GHSA-84cw-mxhv-qvv4	CVE-2016-1505	radicale	1.1	commit	https://github.com/Kozea/Radicale/commit/b4b3d51f33c7623d312f289252dd7bbb8f58bbe6	< 1.1
+1	0	GHSA-v2xr-wvrv-p969	CVE-2025-45691	ragas	0.3.0-rc1	commit	https://github.com/vibrantlabsai/ragas/commit/b28433709cbedbb531db79dadcfbdbd3aa6adcb0	>= 0.2.3, < 0.3.0-rc1
+1	0	GHSA-4365-fhm5-qcrx	CVE-2021-41127	rasa	2.8.10	commit	https://github.com/RasaHQ/rasa/commit/1b6b502f52d73b4f8cd1959ce724b8ad0eb33989	< 2.8.10
+1	0	GHSA-q53q-5r4j-5729	CVE-2026-47425	rattler	0.43.2	pull	https://github.com/conda/rattler/pull/2445	< 0.43.2
+1	0	GHSA-hrrm-895h-xh34	CVE-2022-3389	rdiffweb	2.4.10	commit	https://github.com/ikus060/rdiffweb/commit/323383d1db656f1b1291be529947bd943a6b0e99	< 2.4.10
+1	0	GHSA-3wqj-33cg-xc48	CVE-2026-40086	rembg	2.0.75	commit	https://github.com/danielgatis/rembg/commit/7c76d3cdc5757ffbda6a76664b24cfbecdb80273	< 2.0.75
+1	0	GHSA-qppg-v75c-r5ff	CVE-2021-32061	s3scanner	2.0.2	commit	https://github.com/sa7mon/S3Scanner/commit/fafa30a3bd35b496b3f7db9bfc35b75a8a06bcd1	< 2.0.2
+1	0	GHSA-8pcp-r83j-fc92	CVE-2024-38824	salt	3007.4	commit	https://github.com/saltstack/salt/commit/c4ad23f0f3132d8d8a88f19fa537dc42cf21b215	>= 3007.0rc1, < 3007.4
+1	0	GHSA-r546-h3ff-q585	CVE-2025-22238	salt	3006.12	commit	https://github.com/saltstack/salt/commit/4b30218edf1a979855ea191d72b30c89f4a5a582	>= 3006.0rc1, < 3006.12
+1	0	GHSA-7f3f-x5f5-79gw	CVE-2025-22241	salt	3007.4	commit	https://github.com/saltstack/salt/commit/9445f496fed61b15dc4364818007e5b765b0746f	>= 3007.0rc1, < 3007.4
+1	0	GHSA-xh32-3m67-qjgf	CVE-2025-22240	salt	3007.4	commit	https://github.com/saltstack/salt/commit/f7c28ffbf18dbf693a15b1ba9493918de3e88cf3	>= 3007.0rc1, < 3007.4
+1	0	GHSA-2qw3-2wv6-p64x	CVE-2024-22232	salt	3005.5	commit	https://github.com/saltstack/salt/commit/e0cdb80b55123f4a024759ffcf2b3f0e0788e7ab	< 3005.5
+1	0	GHSA-q27c-j6j9-53w3	CVE-2024-22231	salt	3005.5	commit	https://github.com/saltstack/salt/commit/e0cdb80b55123f4a024759ffcf2b3f0e0788e7ab	< 3005.5
+1	0	GHSA-xxvj-8g5m-4qgw	CVE-2017-12791	salt	2016.11.7	pull	https://github.com/saltstack/salt/pull/42944	< 2016.11.7
+1	0	GHSA-j6gj-pg62-x8j6	CVE-2017-14695	salt	2016.3.8	commit	https://github.com/saltstack/salt/commit/80d90307b07b3703428ecbb7c8bb468e28a9ae6d	< 2016.3.8
+1	0	GHSA-8cw9-5hmv-77w6	CVE-2022-35920	sanic	22.6.1	pull	https://github.com/sanic-org/sanic/pull/2495	>= 22.0.0, < 22.6.1
+1	0	GHSA-mpmf-hr8p-p49g	CVE-2017-16762	sanic	0.5.1	pull	https://github.com/sanic-org/sanic/pull/635	< 0.5.1
+1	0	GHSA-3x2w-63fp-3qvw	CVE-2026-32727	scitokens	1.9.7	commit	https://github.com/scitokens/scitokens/commit/2d1cc9e42bc944fe0bbc429b85d166e7156d53f9	< 1.9.7
+1	0	GHSA-694v-63fq-fmr4	CVE-2022-1554	scout-browser	4.52	commit	https://github.com/clinical-genomics/scout/commit/952a2e2319af2d95d22b017a561730feac086ff1	< 4.52
+1	0	GHSA-2ww3-72rp-wpp4	CVE-2026-25592	semantic-kernel	1.39.3	pull	https://github.com/microsoft/semantic-kernel/pull/13478	< 1.39.3
+1	0	GHSA-5rjg-fvgr-3xxf	CVE-2025-47273	setuptools	78.1.1	commit	https://github.com/pypa/setuptools/commit/250a6d17978f9f6ac3ac887091f2d32886fbbb0b	< 78.1.1
+1	0	GHSA-x6p3-76f2-xxvh	CVE-2026-47144	shamefile	0.1.7	commit	https://github.com/BKDDFS/shamefile/commit/77b0aeea318503582818c708518c601fedc43557	<= 0.1.6
+1	0	GHSA-9794-pc4r-438w	CVE-2024-39903	solara	1.35.1	commit	https://github.com/widgetti/solara/commit/df2fd66a7f4e8ffd36e8678697a8a4f76760dc54	< 1.35.1
+1	0	GHSA-qj8w-rv5x-2v9h		starlette	0.27.0	commit	https://github.com/encode/starlette/commit/1797de464124b090f10cf570441e8292936d63e3	>= 0.13.5, < 0.27.0
+1	0	GHSA-v5gw-mw7f-84px	CVE-2023-29159	starlette	0.27.0	commit	https://github.com/encode/starlette/commit/1797de464124b090f10cf570441e8292936d63e3	>= 0.13.5, < 0.27.0
+1	0	GHSA-rxff-vr5r-8cj5	CVE-2024-42474	streamlit	1.37.0	commit	https://github.com/streamlit/streamlit/commit/3a639859cfdfba2187c81897d44a3e33825eb0a3	< 1.37.0
+1	0	GHSA-8qw9-gf7w-42x5		streamlit	1.30.0	commit	https://github.com/streamlit/streamlit/commit/bd0a8996c4c7ec55b9c6557e7b168b0c13a25b90	>= 0.63.0, < 1.30.0
+1	0	GHSA-v4hr-4jpx-56gc	CVE-2022-35918	streamlit	1.11.1	commit	https://github.com/streamlit/streamlit/commit/80d9979d5f4a00217743d607078a1d867fad8acf	>= 0.63.0, < 1.11.1
+1	0	GHSA-8wwf-2644-f8x4	CVE-2021-34363	thefuck	3.31	commit	https://github.com/nvbn/thefuck/commit/e343c577cd7da4d304b837d4a07ab4df1e023092	< 3.31
+1	0	GHSA-wxcx-gg9c-fwp2	CVE-2024-35198	torchserve	0.11.0	commit	https://github.com/pytorch/serve/commit/cdba0fd449c2fd23dcf37c54c0784035541d5114	< 0.11.0
+1	0	GHSA-m2mj-pr4f-h9jp	CVE-2023-48299	torchserve	0.9.0	commit	https://github.com/pytorch/serve/commit/bfb3d42396727614aef625143b4381e64142f9bb	>= 0.1.0, < 0.9.0
+1	0	GHSA-wjw6-2cqr-j4qr	CVE-2021-41131	tuf	0.19.0	commit	https://github.com/theupdateframework/python-tuf/commit/4ad7ae48fda594b640139c3b7eae21ed5155a102	>= 0, < 0.19.0
+1	0	GHSA-vp2x-3mc3-3cj4	CVE-2023-0591	ubi-reader	0.8.5	commit	https://github.com/jrspruitt/ubi_reader/commit/d5d68e6b1b9f7070c29df5f67fc060f579ae9139	< 0.8.5
+1	0	GHSA-hc37-84v3-8gmq	CVE-2022-4572	ubi-reader	0.8.5	commit	https://github.com/jrspruitt/ubi_reader/commit/d5d68e6b1b9f7070c29df5f67fc060f579ae9139	< 0.8.5
+1	0	GHSA-gm8q-m8mv-jj5m	CVE-2025-64712	unstructured	0.18.18	commit	https://github.com/Unstructured-IO/unstructured/commit/b01d35b2373fd087d2e15162b9c021663c97155d	<= 0.18.17
+1	0	GHSA-8jf4-fcjr-68c2	CVE-2025-6278	upsonic	0.56.0	commit	https://github.com/Upsonic/Upsonic/commit/a54529acc6e4bfe28f4f5c80c058144348a306b7	< 0.56.0
+1	0	GHSA-pjjw-68hj-v9mw		uv	0.11.6	commit	https://github.com/astral-sh/uv/commit/7983c7a5bef236fd8a04580fcedae7bd5bde4cdb	<= 0.11.5
+1	0	GHSA-h2vm-c85r-5vh5	CVE-2018-7490	uwsgi	2.0.17	commit	https://github.com/unbit/uwsgi/commit/0a480f435ea6feb63deb410ad2bf376ed3f05f8a	< 2.0.17
+1	0	GHSA-r49h-6qxq-624f	CVE-2024-7340	weave	0.50.8	commit	https://github.com/wandb/weave/commit/f43d5fb75e0d52933a52ecd9a0ce2f9b082e6c9f	< 0.50.8
+1	0	GHSA-ffgh-3jrf-8wvh	CVE-2026-40256	weblate	5.17	commit	https://github.com/WeblateOrg/weblate/commit/e30dbcb33ae78e754ecef192d54f996b89cb4e15	< 5.17
+1	0	GHSA-hv99-mxm5-q397	CVE-2026-34242	weblate	5.17	commit	https://github.com/WeblateOrg/weblate/commit/5db3a2a2e047ecaab627a8731cd744a30b2f51d3	< 5.17
+1	0	GHSA-mqph-7h49-hqfm	CVE-2026-33220	weblate	5.17	pull	https://github.com/WeblateOrg/weblate/pull/18516	< 5.17
+1	0	GHSA-8vcg-cfxj-p5m3	CVE-2025-68398	weblate	5.15.1	commit	https://github.com/WeblateOrg/weblate/commit/4837a4154390f7c1d03c0e398aa6439dcfa361b4	< 5.15.1
+1	0	GHSA-g925-f788-4jh7	CVE-2025-68279	weblate	5.15.1	pull	https://github.com/WeblateOrg/weblate/pull/17331	< 5.15.1
+1	0	GHSA-f9vj-2wh5-fj8j	CVE-2024-49766	werkzeug	3.0.6	commit	https://github.com/pallets/werkzeug/commit/2767bcb10a7dd1c297d812cc5e6d11a474c1f092	<= 3.0.5
+1	0	GHSA-8rrh-rw8j-w5fx	CVE-2026-24049	wheel	0.46.2	commit	https://github.com/pypa/wheel/commit/7a7d2de96b22a9adf9208afcc9547e1001569fef	>= 0.40.0, <= 0.46.1
+1	0	GHSA-hh2q-qv66-jcqg	CVE-2024-22204	whoogle-search	0.8.4	commit	https://github.com/benbusby/whoogle-search/commit/3a2e0b262e4a076a20416b45e6b6f23fd265aeda	>= 0, < 0.8.4
+1	0	GHSA-mmwx-79f6-67jg	CVE-2026-23535	wlc	1.17.2	commit	https://github.com/WeblateOrg/wlc/commit/216e691c6e50abae97fe2e4e4f21501bf49a585f	< 1.17.2
+1	0	GHSA-5j8p-5rrj-8wjg	CVE-2026-10108	xiaomusic	0.5.8	commit	https://github.com/hanxi/xiaomusic/commit/88404da7a283f2c0a796a4cd16bbb6e6aa1f4722	< 0.5.8
+1	0	GHSA-9mv7-3c64-mmqw	CVE-2025-11059	xml2rfc	3.30.2	commit	https://github.com/ietf-tools/xml2rfc/commit/73fb1c91fc62ac540bb6bd24f982f2becf84c1b0	< 3.30.2
+1	0	GHSA-cfmv-h8fx-85m7	CVE-2025-11058	xml2rfc	3.30.1	commit	https://github.com/ietf-tools/xml2rfc/commit/f2b245bc0aeeac0667c8f74e976c466c5991f0e4	<= 3.30.0
+1	0	GHSA-432c-wxpg-m4q3		xml2rfc	3.27.0	commit	https://github.com/ietf-tools/xml2rfc/commit/ec98f9cb4b9a8658222117df037dda473ca3f4e4	>= 3.12.0, < 3.27.0
+1	0	GHSA-hwv5-w8gm-fq9f	CVE-2020-15239	xmpp-http-upload	0.4.0	commit	https://github.com/horazont/xmpp-http-upload/commit/82056540191e89f0cd697c81f57714c00962ed75	< 0.4.0
+1	0	GHSA-vj8v-p5vw-m6v5		xrootd	5.9.2	commit	https://github.com/xrootd/xrootd/commit/45efac7267a115ca4f2102214498e8cb011eb69b	< 5.9.2
+1	0	GHSA-q92x-2x5g-h365	CVE-2025-8406	zenml	0.84.2	commit	https://github.com/zenml-io/zenml/commit/5d22a48d7bf6c7f10b748577c2be79cc7969d398	>= 0.81.0, < 0.84.2
+1	0	GHSA-5pr9-v234-jw36	CVE-2021-32633	zope	4.6	commit	https://github.com/zopefoundation/Zope/commit/1f8456bf1f908ea46012537d52bd7e752a532c91	< 4.6
+1	0	GHSA-962m-m8jw-8wrr		zope	4.6	commit	https://github.com/zopefoundation/Zope/commit/1f8456bf1f908ea46012537d52bd7e752a532c91	< 4.6
+1	0	GHSA-5vq5-pg3r-9ph3		zope	4.6.1	commit	https://github.com/zopefoundation/Zope/commit/1d897910139e2c0b11984fc9b78c1da1365bec21	< 4.6.1
+1	0	GHSA-rpcg-f9q6-2mq6	CVE-2021-32674	zope	4.6.1	commit	https://github.com/zopefoundation/Zope/commit/1d897910139e2c0b11984fc9b78c1da1365bec21	< 4.6.1
+0	0	GHSA-c4cc-w454-4634	CVE-2024-8537	agentscope		commit	https://github.com/modelscope/agentscope/commit/7d285e862f86fa1d96ed04c4cd40a5f1b8f9189a	<= 0.1.1
+0	0	GHSA-p462-prxw-mjx4	CVE-2026-47731	ait-core	3.1.1	tag	https://github.com/NASA-AMMOS/AIT-Core/releases/tag/2.6.1	= 3.1.0
+0	1	GHSA-jpvw-p8pr-9g2x	CVE-2023-5115	ansible	8.5.0	commit	https://github.com/ansible/ansible/commit/1e930684bc0a76ec3d094cd326738ad26416541c	< 8.5.0
+0	1	GHSA-3c67-gc48-983w	CVE-2020-10691	ansible	2.9.7	commit	https://github.com/ansible/ansible/commit/b2551bb6943eec078066aa3a923e0bb3ed85abe8	>= 2.9.0a1, < 2.9.7
+0	1	GHSA-893h-35v4-mxqx	CVE-2020-1737	ansible	2.8.9	commit	https://github.com/samdoran/ansible/commit/1de638b4d38d6d916588e2ad48d01f90dab8c36d	>= 2.8.0a1, < 2.8.9
+0	1	GHSA-gfr2-qpxh-qj9m	CVE-2020-1735	ansible	2.7.18	commit	https://github.com/ansible/ansible/commit/18f91bbb88a84b1d3614ef41c3550da735592ac1	>= 2.7.0a1, < 2.7.18
+0	1	GHSA-74vq-h4q8-x6jv	CVE-2019-3828	ansible	2.5.15	commit	https://github.com/ansible/ansible/commit/396a2f74717477d80600450e2b7e45349d7b5110	< 2.5.15
+0	1	GHSA-ggwr-4vr8-g7wv	CVE-2023-22887	apache-airflow	2.6.3	commit	https://github.com/apache/airflow/commit/05bd90f563649f2e9c8f0c85cf5838315a665a02	< 2.6.3
+0	1	GHSA-mq5j-pw29-jcv3	CVE-2026-46383	apm-cli	0.13.0	commit	https://github.com/microsoft/apm/commit/77d1dda8303c8d7ccb6148788a6274fdece98499	<= 0.12.4
+0	1	GHSA-rvp7-w75q-9fv2	CVE-2026-12567	bbot	2.8.5	commit	https://github.com/blacklanternsecurity/bbot/commit/16d9c42b6	>= 2.0.0, <= 2.8.4
+0	1	GHSA-m54h-vhf9-3w3m	CVE-2026-12568	bbot	2.8.6	commit	https://github.com/blacklanternsecurity/bbot/commit/36bc20818	>= 2.1.0, <= 2.8.5
+0	1	GHSA-3vgw-585j-4m45	CVE-2026-12565	bbot	2.8.5	commit	https://github.com/blacklanternsecurity/bbot/commit/4fb38fd6e	>= 2.3.1, <= 2.8.4
+0	1	GHSA-h6m2-r6h9-4c44	CVE-2025-10283	bbot	2.7.0	commit	https://github.com/blacklanternsecurity/bbot/commit/0ede97fa887de33fcfd1378b4213a09c21dc6140	< 2.7.0
+0	1	GHSA-fhw8-8v9p-7jp7	CVE-2025-10284	bbot	2.7.0	commit	https://github.com/blacklanternsecurity/bbot/commit/6325f2f4f8f6f4545703e4c9b8004e69f71bec82	< 2.7.0
+0	0	GHSA-3cm8-v4mc-gppg	CVE-2022-4510	binwalk		pull	https://github.com/ReFirmLabs/binwalk/pull/617	>= 2.1.2b, <= 2.3.3
+0	0	GHSA-f396-4rp4-7v2j	CVE-2026-46703	boxlite	0.9.0	tag	https://github.com/boxlite-ai/boxlite/releases/tag/v0.9.0	< 0.9.0
+0	1	GHSA-4q5v-7g7x-j79w	CVE-2026-46345	compliance-trestle	4.0.3	commit	https://github.com/oscal-compass/compliance-trestle/commit/247fcce289f60103f3d8e28d8ec51a6986b94fb6	>= 4.0.0, < 4.0.3
+0	1	GHSA-mj4x-vf5c-5xg8	CVE-2026-45774	compliance-trestle	4.0.3	commit	https://github.com/oscal-compass/compliance-trestle/commit/5c65c5926fe7ca908b9c1d281f904e7d97ba8310	>= 4.0.0, <= 4.0.2
+0	0	GHSA-2j5p-7p5m-cvqr	CVE-2026-44022	docling	2.91.0	tag	https://github.com/docling-project/docling/releases/tag/v2.91.0	>= 2.73.0, < 2.91.0
+0	0	GHSA-cjqg-rq2h-2fvj	CVE-2026-44017	docling	2.91.0	tag	https://github.com/docling-project/docling/releases/tag/v2.91.0	< 2.91.0
+0	0	GHSA-jmmv-h3mp-59v8	CVE-2026-44023	docling-core	2.74.1	tag	https://github.com/docling-project/docling-core/releases/tag/v2.74.1	>= 1.5.0, < 2.74.1
+0	1	GHSA-gfhv-vqv2-4544	CVE-2026-52726	dulwich	1.2.5	tag	https://github.com/jelmer/dulwich/releases/tag/dulwich-1.2.5	>= 0.23.2, < 1.2.5
+0	1	GHSA-555p-6grf-mh7f	CVE-2026-47712	dulwich	1.2.5	commit	https://github.com/jelmer/dulwich/commit/c2446e51b	>= 0.24.0, < 1.2.5
+0	1	GHSA-897w-fcg9-f6xj	CVE-2026-42305	dulwich	1.2.5	commit	https://github.com/jelmer/dulwich/commit/49eb56e51aad637fc23d54bf2a08cb42739b8290	>= 0.10.0, < 1.2.5
+0	0	GHSA-c795-2g9c-j48m		everos	1.0.1	tag	https://github.com/EverMind-AI/EverOS/releases/tag/v1.0.1	<= 1.0.0
+0	1	GHSA-76hw-p97h-883f	CVE-2026-40491	gdown	5.2.2	commit	https://github.com/wkentaro/gdown/commit/af569fc6ed300b7974dee66dc51e9f01b57b4dff	<= 5.2.1
+0	1	GHSA-7545-fcxq-7j24	CVE-2026-44243	gitpython	3.1.48	tag	https://github.com/gitpython-developers/GitPython/releases/tag/3.1.48	<= 3.1.47
+0	1	GHSA-cwvm-v4w8-q58c	CVE-2023-41040	gitpython	3.1.37	commit	https://github.com/gitpython-developers/GitPython/commit/74e55ee4544867e1bd976b7df5a45869ee397b0b	< 3.1.37
+0	1	GHSA-3vwc-qwhc-3mj7	CVE-2026-53925	glances	4.5.5	tag	https://github.com/nicolargo/glances/releases/tag/v4.5.5	>= 4.0.8, < 4.5.5
+0	1	GHSA-rgp8-pm28-3759	CVE-2024-3571	langchain	0.0.353	commit	https://github.com/langchain-ai/langchain/commit/aad3d8bd47d7f5598156ff2bdcc8f736f24a7412	< 0.0.353
+0	1	GHSA-79ph-745m-6wxq	CVE-2026-42867	langflow	1.9.0	pull	https://github.com/langflow-ai/langflow/pull/12337	<= 1.8.4
+0	0	GHSA-w39p-vh2g-g8g5	CVE-2026-48776	langgraph-sdk	0.3.15	tag	https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.3.15	< 0.3.15
+0	1	GHSA-pmch-g965-grmr	CVE-2026-50180	langroid	0.64.0	commit	https://github.com/langroid/langroid/commit/00b7dd7b79c5d03c94be284cf3459d98195ebfba	<= 0.63.0
+0	1	GHSA-fg23-3346-88f5	CVE-2026-50181	langroid	0.64.0	commit	https://github.com/langroid/langroid/commit/56e2756ecab70a70a7e6edbee2f2187b8484683e	<= 0.63.0
+0	0	GHSA-3864-rp2m-2qfj	CVE-2024-52787	libre-chat		commit	https://github.com/vemonet/libre-chat/commit/dbb8e3400e5258112179783d74c9cc54310cb72b	<= 0.0.6
+0	1	GHSA-527m-2xhr-j27g	CVE-2025-61784	llamafactory	0.9.4	commit	https://github.com/hiyouga/LLaMAFactory/commit/95b7188090a1018935c9dc072bfc97f24f1c96e9	<= 0.9.3
+0	0	GHSA-7pgr-32fx-c6x9	CVE-2024-6971	lollms		commit	https://github.com/ParisNeo/lollms/commit/aeace796d861e922133b769710019608a6363264	<= 9.5.1
+0	1	GHSA-2h4p-vjrc-8xpq	CVE-2026-44307	mako	1.3.12	commit	https://github.com/sqlalchemy/mako/commit/72e10c573ca0fbcbddd4455abca8ce92a61780d7	<= 1.3.11
+0	1	GHSA-v92g-xgxw-vvmm	CVE-2026-41205	mako	1.3.11	commit	https://github.com/sqlalchemy/mako/commit/e05ac61989a7fb9dd7dcde6cfd72dc48328719a3	<= 1.3.10
+0	1	GHSA-8qvf-mr4w-9x2c	CVE-2026-33054	mesop	1.2.3	commit	https://github.com/mesop-dev/mesop/commit/c6b382f363b73ac32c402a2db3aadc7784f66a5b	<= 1.2.2
+0	1	GHSA-pmv9-3xqp-8w42	CVE-2024-45601	mesop	0.12.4	commit	https://github.com/google/mesop/commit/17fb769d6a91f0a8cbccfab18f64977b158a6a31	>= 0.9.0, < 0.12.4
+0	0	GHSA-qqhf-pm3j-96g7	CVE-2025-68472	mindsdb	25.11.1	tag	https://github.com/mindsdb/mindsdb/releases/tag/v25.11.1	< 25.11.1
+0	0	GHSA-7x45-phmr-9wqp	CVE-2022-23522	mindsdb	22.11.4.3	tag	https://github.com/mindsdb/mindsdb/releases/tag/v22.11.4.3	< 22.11.4.3
+0	1	GHSA-42h5-h8qh-vv9v	CVE-2026-2614	mlflow	3.10.0	commit	https://github.com/mlflow/mlflow/commit/6e801f4259d96804c73107315b24cef0f6aa115a	< 3.10.0
+0	1	GHSA-fhff-qmm8-h2fp	CVE-2025-15031	mlflow	3.9.0rc0	commit	https://github.com/mlflow/mlflow/commit/3bf6d81ac4d38654c8ff012dbd0c3e9f17e7e346	< 3.9.0rc0
+0	1	GHSA-q2r8-vmq7-fpx2	CVE-2026-2033	mlflow	3.8.0rc0	commit	https://github.com/mlflow/mlflow/commit/5bf2ec2bd4222a18d78631183ac7f6b752afe8a4	< 3.8.0rc0
+0	1	GHSA-5cvj-7rg6-jggj	CVE-2025-11201	mlflow	3.0.0	commit	https://github.com/B-Step62/mlflow/commit/2e02bc7bb70df243e6eb792689d9b8eba0013161	>= 3.0.0rc0, < 3.0.0
+0	1	GHSA-4rqf-8pfm-p36r	CVE-2024-8859	mlflow	2.17.0rc0	commit	https://github.com/mlflow/mlflow/commit/7791b8cdd595f21b5f179c7b17e4b5eb5cbbe654	< 2.17.0rc0
+0	1	GHSA-j46q-5pxx-8vmw	CVE-2024-2928	mlflow	2.11.3	commit	https://github.com/mlflow/mlflow/commit/96f0b573a73d8eedd6735a2ce26e08859527be07	< 2.11.3
+0	1	GHSA-5q6c-ffvg-xcm9	CVE-2024-0520	mlflow	2.9.0	commit	https://github.com/mlflow/mlflow/commit/400c226953b4568f4361bc0a0c223511652c2b9d	< 2.9.0
+0	1	GHSA-rfqq-wq6w-72jm	CVE-2024-3848	mlflow	2.12.1	commit	https://github.com/mlflow/mlflow/commit/f8d51e21523238280ebcfdb378612afd7844eca8	>= 2.9.2, < 2.12.1
+0	1	GHSA-554w-xh4j-8w64	CVE-2023-6831	mlflow	2.9.2	commit	https://github.com/mlflow/mlflow/commit/1da75dfcecd4d169e34809ade55748384e8af6c1	< 2.9.2
+0	1	GHSA-v945-r3rc-6fjm	CVE-2023-6753	mlflow	2.9.2	commit	https://github.com/mlflow/mlflow/commit/1c6309f884798fbf56017a3cc808016869ee8de4	< 2.9.2
+0	1	GHSA-f798-qm4r-23r5	CVE-2023-6015	mlflow	2.8.1	commit	https://github.com/mlflow/mlflow/commit/cf83dad4df26dd4a850622fe8a51ccab1471a5e7	< 2.8.1
+0	1	GHSA-wc6j-5g83-xfm6	CVE-2023-30172	mlflow	2.0.0rc0	commit	https://github.com/mlflow/mlflow/commit/ac4b697bb0bb8a331944dca63f4235b4bf602ab8	< 2.0.0rc0
+0	1	GHSA-xg73-94fp-g449	CVE-2023-1177	mlflow	2.2.1	commit	https://github.com/mlflow/mlflow/commit/7162a50c654792c21f3e4a160eb1a0e6a34f6e6e	<= 2.2.0
+0	0	GHSA-5h3g-px23-w6vw	CVE-2026-46486	mvt	2026.5.12	tag	https://github.com/mvt-project/mvt/releases/tag/v2026.5.12	<= 2026.4.28
+0	0	GHSA-7jqv-fw35-gmx9	CVE-2026-39378	nbconvert	7.17.1	tag	https://github.com/jupyter/nbconvert/releases/tag/v7.17.1	>= 6.5.0, < 7.17.1
+0	0	GHSA-4c99-qj7h-p3vg	CVE-2026-39377	nbconvert	7.17.1	tag	https://github.com/jupyter/nbconvert/releases/tag/v7.17.1	>= 6.5.0, < 7.17.1
+0	1	GHSA-469j-vmhf-r6v7	CVE-2026-33236	nltk		commit	https://github.com/nltk/nltk/commit/89fe2ec2c6bae6e2e7a46dad65cc34231976ed8a	<= 3.9.2
+0	1	GHSA-mr7p-25v2-35wr	CVE-2019-14751	nltk	3.4.5	commit	https://github.com/nltk/nltk/commit/f59d7ed8df2e0e957f7f247fe218032abdbe9a10	< 3.4.5
+0	0	GHSA-jgm9-xpfj-4fq6	CVE-2022-21693	onionshare-cli	2.5	tag	https://github.com/onionshare/onionshare/releases/tag/v2.5	>= 2.3, < 2.5
+0	1	GHSA-cmw6-hcpp-c6jp	CVE-2026-34446	onnx	1.21.0	commit	https://github.com/onnx/onnx/commit/4755f8053928dce18a61db8fec71b69c74f786cb	<= 1.20.1
+0	1	GHSA-h36j-8vv3-cj52	CVE-2024-7776	onnx	1.17.0	commit	https://github.com/onnx/onnx/commit/1b70f9b673259360b6a2339c4bd97db9ea6e552f	< 1.17.0
+0	1	GHSA-6rq9-53c3-f7vj	CVE-2024-5187	onnx	1.16.2	commit	https://github.com/onnx/onnx/commit/1b70f9b673259360b6a2339c4bd97db9ea6e552f	< 1.16.2
+0	1	GHSA-whh8-fjgc-qp73	CVE-2024-27318	onnx	1.16.0	commit	https://github.com/onnx/onnx/commit/66b7fb630903fdcf3e83b6b6d56d82e904264a20	<= 1.15.0
+0	1	GHSA-ffxj-547x-5j7c	CVE-2022-25882	onnx	1.13.0	commit	https://github.com/onnx/onnx/commit/f369b0e859024095d721f1d1612da5a8fa38988d	< 1.13.0
+0	0	GHSA-x2pc-fqrw-hc7f	CVE-2022-31506	opendiamond		commit	https://github.com/cmusatyalab/opendiamond/commit/398049c187ee644beabab44d6fece82251c1ea56	<= 10.1.1
+0	0	GHSA-rpqr-j937-6qr9	CVE-2026-28518	openviking		commit	https://github.com/volcengine/OpenViking/commit/46b3e76e28b9b3eee73693720c9ec48820228b72	<= 0.2.1
+0	0	GHSA-2rp8-hff9-c5wr	CVE-2024-0818	paddlepaddle		commit	https://github.com/PaddlePaddle/Paddle/commit/5c50d1a8b97b310cbc36560ec36d8377d6f29d7c	<= 2.6.0
+0	0	GHSA-73h3-mf4w-8647	CVE-2026-41140	poetry	2.3.4	tag	https://github.com/python-poetry/poetry/releases/tag/2.3.4	< 2.3.4
+0	0	GHSA-99g3-w8gr-x37c	CVE-2026-40157	praisonai	4.5.128	tag	https://github.com/MervinPraison/PraisonAI/releases/tag/v4.5.128	>= 2.7.2, < 4.5.128
+0	0	GHSA-693f-pf34-72c5	CVE-2026-35615	praisonai	1.5.113	tag	https://github.com/MervinPraison/PraisonAI/releases/tag/v4.5.113	<= 1.5.112
+0	0	GHSA-r9x3-wx45-2v7f	CVE-2026-39308	praisonai	4.5.113	tag	https://github.com/MervinPraison/PraisonAI/releases/tag/v4.5.113	<= 4.5.112
+0	0	GHSA-4rx4-4r3x-6534	CVE-2026-39306	praisonai	4.5.113	tag	https://github.com/MervinPraison/PraisonAI/releases/tag/v4.5.113	<= 4.5.112
+0	0	GHSA-jfxc-v5g9-38xr	CVE-2026-39305	praisonai	4.5.113	tag	https://github.com/MervinPraison/PraisonAI/releases/tag/v4.5.113	<= 4.5.112
+0	0	GHSA-4ph2-f6pf-79wv	CVE-2026-39307	praisonai	4.5.113	tag	https://github.com/MervinPraison/PraisonAI/releases/tag/v4.5.113	<= 4.5.112
+0	0	GHSA-wjp5-868j-wqv7	CVE-2026-25640	pydantic-ai	1.51.0	tag	https://github.com/pydantic/pydantic-ai/releases/tag/v1.51.0	>= 1.34.0, < 1.51.0
+0	0	GHSA-rp38-pj7h-r8q2	CVE-2025-6167	python-a2a	0.5.6	tag	https://github.com/themanojdesai/python-a2a/releases/tag/v0.5.6	< 0.5.6
+0	0	GHSA-75mx-hw5q-pvx3	CVE-2024-55587	python-libarchive		pull	https://github.com/smartfile/python-libarchive/pull/41	<= 4.2.1
+0	0	GHSA-3pww-qvr8-6mhp	CVE-2023-6021	ray	2.8.1	tag	https://github.com/ray-project/ray/releases/tag/ray-2.8.1	< 2.8.1
+0	0	GHSA-28gh-q3gw-pvx8	CVE-2026-48544	taipy		commit	https://github.com/Avaiga/taipy/commit/129fd407ffca49ee4ab853772c88d0c873e038dd	<= 4.1.1
+0	0	GHSA-rrgf-hcr9-jq6h	CVE-2025-55149	tiny-scientist		commit	https://github.com/ulab-uiuc/tiny-scientist/commit/7fd42873603012acb8c55a4fc3eaac9ab18e6559	<= 1.1.0
+0	1	GHSA-wxq4-cc2q-338q	CVE-2026-48099	wsgidav	4.3.4	commit	https://github.com/mar10/wsgidav/commit/f894ed8656d7bdd7438ab8148c5a02546cb15183	<= 4.3.3
+0	0	GHSA-j9rw-qm5f-r8xm	CVE-2024-8551	agentscope				<= 0.1.1
+0	0	GHSA-6v28-q95m-93qr	CVE-2024-8524	agentscope				<= 0.0.4
+0	0	GHSA-f4hc-q562-cc5r	CVE-2024-8438	agentscope				<= 0.0.4
+0	0	GHSA-4qcx-jx49-6qrh	CVE-2024-8769	aim				>= 3.15.0, <= 3.27.0
+0	0	GHSA-mrvr-7493-pfq3	CVE-2024-6851	aim				<= 3.22.0
+0	1	GHSA-xhrw-5qxx-jpwr	CVE-2026-44641	apm-cli	0.8.12			<= 0.8.11
+0	0	GHSA-869j-r97x-hx2g		aqt	25.9.3			<= 25.9.2
+0	0	GHSA-cw6h-ffmh-x6vh		aqt	25.9.4			<= 25.9.3
+0	0	GHSA-vm2f-46xc-5jc3	CVE-2025-57697	astrbot				<= 3.5.22
+0	0	GHSA-xrj9-mw57-j34v	CVE-2025-57698	astrbot				<= 3.5.22
+0	0	GHSA-g794-3fmp-753h	CVE-2026-45309	asyncssh	2.23.0			= 2.22.0
+0	0	GHSA-687h-86vc-5x59	CVE-2022-31573	chainerrl-visualizer				<= 0.1.1
+0	0	GHSA-cwgg-57xj-g77r	CVE-2024-51483	changedetection.io	0.47.5			<= 0.47.4
+0	0	GHSA-vx77-5pf4-c9wr	CVE-2006-0847	cherrypy	2.1.1			< 2.1.1
+0	0	GHSA-7h75-hwxx-qpgc	CVE-2022-47951	cinder	19.1.2			< 19.1.2
+0	0	GHSA-m95h-p4gg-wfw3	CVE-2024-24591	clearml				>= 0.17.0, <= 1.14.1
+0	0	GHSA-mf33-gv72-w2h5	CVE-2026-45727	cloakbrowser	0.3.28			<= 0.3.27
+0	0	GHSA-3mwv-j45g-vp3w	CVE-2025-56427	composio				<= 0.7.20
+0	0	GHSA-66r2-xm28-74w9	CVE-2024-8865	composio-core				<= 0.5.8
+0	0	GHSA-2jq4-q6vv-4cp3		crawl4ai	0.9.0			<= 0.8.9
+0	0	GHSA-365w-hqf6-vxfg	CVE-2026-56266	crawl4ai	0.8.7			<= 0.8.6
+0	0	GHSA-vx9w-5cx4-9796	CVE-2026-26217	crawl4ai	0.8.0			< 0.8.0
+0	0	GHSA-3rf6-x59v-5jfv	CVE-2026-38360	dash-uploader				>= 0.1.0, <= 0.7.0a2
+0	0	GHSA-8pwp-phcg-h36g	CVE-2024-10830	dbgpt				<= 0.6.0
+0	0	GHSA-3xq5-x4fj-rff7	CVE-2024-10902	dbgpt				<= 0.6.0
+0	0	GHSA-xgxc-v2qg-chmh	CVE-2021-28658	django	2.2.20			>= 2.2a1, < 2.2.20
+0	0	GHSA-67qg-7284-2277	CVE-2026-42196	django-s3file	7.0.2			<= 7.0.1
+0	0	GHSA-pr46-2v3c-5356	CVE-2026-39847	emmett	2.8.1			>= 2.5.0, < 2.8.1
+0	0	GHSA-rxw2-pc8j-vxwm	CVE-2026-52830	fast-mcp-telegram	0.19.1			<= 0.19.0
+0	0	GHSA-v3rg-qm46-xrg9	CVE-2023-52289	flaskcode				<= 0.0.8
+0	0	GHSA-6h4q-63c5-qfqf	CVE-2023-52288	flaskcode				<= 0.0.8
+0	0	GHSA-7cr9-rmqr-fpqp	CVE-2022-25511	freetakserver-ui				<= 1.9.8
+0	0	GHSA-xqrq-4mgf-ff32	CVE-2025-50817	future				>= 0.14.0
+0	0	GHSA-55g2-vm3q-7w52	CVE-2023-5189	galaxy-importer				<= 0.4.16
+0	0	GHSA-m724-hqmc-ggpx	CVE-2024-12216	gluoncv				<= 0.10.0
+0	0	GHSA-prpg-p95c-32fv	CVE-2024-12217	gradio				<= 5.0.1
+0	0	GHSA-rhm9-gp5p-5248	CVE-2024-51751	gradio	5.5.0			>= 5.0.0, < 5.5.0
+0	0	GHSA-4q3c-cj7g-jcwf	CVE-2024-47868	gradio	5.0.0			< 5.0.0
+0	0	GHSA-37qc-qgx6-9xjv	CVE-2024-47166	gradio	4.44.0			< 4.44.0
+0	0	GHSA-x234-r5fg-x52m	CVE-2024-5550	h2o				<= 3.40.0.4
+0	0	GHSA-pqmg-c2j8-fq92	CVE-2026-6855	instructlab				<= 0.26.1
+0	0	GHSA-5789-5fc7-67v3	CVE-2026-35397	jupyter-server	2.18.0			<= 2.17.0
+0	0	GHSA-q882-jc55-6343	CVE-2026-7149	kaggle-mcp				<= 0.1.0
+0	0	GHSA-cjgq-5qmw-rcj6	CVE-2024-55459	keras				<= 3.7.0
+0	1	GHSA-gr75-jv2w-4656		langchain	1.3.9			<= 1.3.8
+0	0	GHSA-f823-phmg-x5fr	CVE-2025-6855	langchain-chatchat				<= 0.3.1
+0	0	GHSA-8v8h-4pjx-rg73	CVE-2025-6854	langchain-chatchat				<= 0.3.1
+0	0	GHSA-qmgv-j263-qr33	CVE-2025-6853	langchain-chatchat				<= 0.3.1.3
+0	1	GHSA-9whx-c884-c68q	CVE-2026-42048	langflow	1.9.0			<= 1.8.4
+0	1	GHSA-ph9w-r52h-28p7	CVE-2026-33497	langflow	1.7.1			< 1.7.1
+0	1	GHSA-g2j9-7rj2-gm6c	CVE-2026-33309	langflow	1.9.0			>= 1.2.0, < 1.9.0
+0	1	GHSA-6xc5-4r68-67fc	CVE-2026-54760	langroid	0.65.1			<= 0.65.0
+0	0	GHSA-f4xh-w4cj-qxq8		langsmith	0.8.18			< 0.8.18
+0	0	GHSA-9chm-m6x2-6fvc	CVE-2024-6085	lollms				<= 9.5.1
+0	0	GHSA-v9wr-8wrm-h6p7	CVE-2024-45188	mage-ai				<= 0.9.73
+0	0	GHSA-cgxv-795x-3vqr	CVE-2024-45189	mage-ai				<= 0.9.73
+0	0	GHSA-cf92-gfcw-6v53	CVE-2026-42448	magic-wormhole	0.24.0			= 0.23.0
+0	0	GHSA-4g4c-mfqg-pj8r	CVE-2026-32116	magic-wormhole	0.23.0			>= 0.21.0, < 0.23.0
+0	0	GHSA-f33p-9287-h552	CVE-2022-35410	mat2	0.13.0			>= 0, < 0.13.0
+0	0	GHSA-j22h-9j4x-23w5	CVE-2025-68145	mcp-server-git	2025.12.18			< 2025.12.18
+0	0	GHSA-3jmq-qhg3-f58j	CVE-2026-7404	mcpo-simple-server				<= 0.2.0
+0	0	GHSA-v2gw-x5jf-pgwv	CVE-2008-2942	mercurial	1.0.2			< 1.0.2
+0	0	GHSA-mq66-vcfc-8246	CVE-2019-3902	mercurial	4.9			< 4.9
+0	0	GHSA-j8w6-2r9h-cxhj	CVE-2023-50731	mindsdb	23.11.4.1			< 23.7.4.1
+0	0	GHSA-wfr3-hf93-qgg3	CVE-2026-7159	mkdocs-mcp-plugin				<= 0.4.1
+0	0	GHSA-8x9j-2p8r-7xc6	CVE-2025-10951	ml-logger				<= 0.10.36
+0	1	GHSA-5mvj-wmgj-7q8c	CVE-2024-1560	mlflow				<= 2.9.2
+0	1	GHSA-m49c-5c52-6696	CVE-2024-1594	mlflow				<= 2.9.2
+0	1	GHSA-f42m-mvfv-cgw5	CVE-2024-1593	mlflow				<= 2.9.2
+0	1	GHSA-j62r-wxqq-f3gf	CVE-2024-1558	mlflow	2.12.1			<= 2.9.2
+0	1	GHSA-f82r-jj5r-6g97	CVE-2024-1483	mlflow	2.12.1			<= 2.9.2
+0	0	GHSA-v33q-2xcj-4f3m	CVE-2012-6080	moin	1.9.6			>= 1.9.3, < 1.9.6
+0	0	GHSA-6gx4-29v9-g9q5	CVE-2012-6495	moin	1.9.6			< 1.9.6
+0	0	GHSA-6766-r2rx-mfw9	CVE-2008-0782	moin				<= 1.5.8
+0	0	GHSA-qxvg-h7q2-hcxh		motioneye	0.44.0			< 0.44.0
+0	0	GHSA-rw9q-97r9-8gvh	CVE-2026-55488	motioneye	0.44.0			< 0.44.0
+0	0	GHSA-g9fx-5r4h-pcw3	CVE-2026-31978	motioneye	0.44.0			< 0.44.0
+0	0	GHSA-9hg3-hmmf-c3gr	CVE-2022-22821	nemo-toolkit	1.6.0			< 1.6.0
+0	0	GHSA-hxpf-9xvq-wph8		netlicensing-mcp	0.1.8			< 0.1.8
+0	0	GHSA-9ffm-fxg3-xrhh	CVE-2026-25732	nicegui	3.7.0			<= 3.6.1
+0	1	GHSA-p4gq-832x-fm9v	CVE-2026-54293	nltk				<= 3.9.4
+0	1	GHSA-68j8-pq59-fqgm	CVE-2026-0847	nltk				<= 3.9.2
+0	0	GHSA-vc5j-42hh-j3mr	CVE-2026-7212	notes-mcp				<= 0.1.4
+0	1	GHSA-q56x-g2fj-4rj6		onnx	1.21.0			<= 1.20.1
+0	1	GHSA-p433-9wv8-28xj	CVE-2026-34447	onnx	1.21.0			< 1.21.0
+0	0	GHSA-r2wg-2mcr-66rv	CVE-2026-54017	open-webui	0.9.6			<= 0.9.5
+0	0	GHSA-j2c8-v969-8r5c	CVE-2026-54014	open-webui	0.9.6			<= 0.9.5
+0	0	GHSA-j3fw-wc48-29g3	CVE-2026-44565	open-webui	0.6.10			<= 0.6.9
+0	0	GHSA-9pgh-j74g-qj6m	CVE-2026-44566	open-webui	0.1.124			<= 0.1.123
+0	0	GHSA-crh6-pj8c-xrhc	CVE-2024-7034	open-webui				<= 0.3.8
+0	0	GHSA-54f4-v6v9-9q82	CVE-2024-7037	open-webui				<= 0.3.8
+0	0	GHSA-9g3x-6x24-vf9f	CVE-2025-26240	pdfkit				<= 1.0.0
+0	0	GHSA-5v23-73v4-w2fp		picklescan	0.0.35			< 0.0.35
+0	0	GHSA-m7f9-65wr-pwch	CVE-2016-7135	plone	5.0.7			>= 5.0, < 5.0.7
+0	0	GHSA-q9m2-fhv9-3jcf		potato-annotation	2.4.5			>= 2.0.0, < 2.4.5
+0	0	GHSA-fwh2-95jw-g4j6		praisonai				<= 1.5.114
+0	0	GHSA-29w3-p9w9-wc47		praisonai	4.6.61			< 4.6.61
+0	0	GHSA-f44v-7qgw-9gh9		praisonai	4.6.59			>= 2.6.0, <= 4.6.57
+0	0	GHSA-gcq3-mfvh-3x25		praisonai	4.6.59			<= 4.6.57
+0	0	GHSA-p4pj-vh7h-6cqh		praisonai	4.6.59			< 4.6.59
+0	0	GHSA-j7qx-p75m-wp7g		praisonai	4.6.59			>= 3.8.1, <= 4.6.58
+0	0	GHSA-22cj-m4wf-fv2c		praisonai	4.6.59			>= 3.8.1, <= 4.6.58
+0	0	GHSA-hvhp-v2gc-268q	CVE-2026-47397	praisonai	4.6.40			<= 4.6.39
+0	0	GHSA-9cr9-25q5-8prj	CVE-2026-47394	praisonai	4.6.40			<= 4.6.39
+0	0	GHSA-9q28-ghcr-c4x3	CVE-2026-44340	praisonai	4.6.37			<= 4.6.36
+0	0	GHSA-9mqq-jqxf-grvw	CVE-2026-44336	praisonai	4.6.34			<= 4.6.33
+0	0	GHSA-2rcg-mm5h-xchx		praisonaiagents	1.6.59			< 1.6.59
+0	0	GHSA-7j2f-xc8p-fjmq	CVE-2026-40152	praisonaiagents	1.5.128			< 1.5.128
+0	0	GHSA-766v-q9x3-g744	CVE-2026-56078	praisonaiagents	1.5.115			<= 1.5.114
+0	0	GHSA-574p-6fw4-4hw8	CVE-2018-10917	pulpcore				<= 2.16
+0	0	GHSA-4xgf-cpjx-pc3j		pydantic-settings	2.14.2			>= 2.12.0, < 2.14.2
+0	0	GHSA-jw88-wxv5-7c4f	CVE-2008-7262	pyftpdlib	0.3.0			< 0.3.0
+0	0	GHSA-f8wg-36r9-7f4q	CVE-2007-6736	pyftpdlib	0.2.0			< 0.2.0
+0	0	GHSA-838g-gr43-qqg9	CVE-2026-42315	pyload-ng	0.5.0b3.dev100			<= 0.5.0b3.dev99
+0	0	GHSA-97r3-5w84-r4q8	CVE-2026-42314	pyload-ng	0.5.0b3.dev100			<= 0.5.0b3.dev79
+0	0	GHSA-mvwx-582f-56r7	CVE-2026-35592	pyload-ng	0.5.0b3.dev97			< 0.5.0b3.dev97
+0	0	GHSA-8p4x-wr7x-3788	CVE-2026-45017	python-liquid	2.2.0			< 2.2.0
+0	0	GHSA-j3mh-qmjj-xp83	CVE-2026-32981	ray	2.8.1			< 2.8.1
+0	0	GHSA-q7mf-hp9m-cx6f	CVE-2004-1444	roundup	0.7.3			<= 0.6.4
+0	0	GHSA-76x4-x3p6-rpr9	CVE-2021-25282	salt	2015.8.13			< 2015.8.13
+0	0	GHSA-vp49-2g4r-m3x3	CVE-2020-11652	salt	2019.2.4			< 2019.2.4
+0	0	GHSA-jx34-pppm-gjvr	CVE-2018-15750	salt	2017.7.8			>= 2017.7.0, < 2017.7.8
+0	0	GHSA-qp72-96p2-g644	CVE-2022-31558	shiva				<= 0.10.0
+0	0	GHSA-q764-g6fm-555v	CVE-2023-23608	spotipy	2.22.1			< 2.22.1
+0	0	GHSA-hgqw-6m45-hw5f	CVE-2026-44353	streamlink	8.4.0			<= 8.3.0
+0	0	GHSA-7x96-2w32-w3gw	CVE-2022-3101	tripleo-ansible				<= 6.0.0
+0	0	GHSA-w4x6-6w3r-9h2m	CVE-2022-3146	tripleo-ansible				<= 6.0.0
+0	0	GHSA-qjmc-wwmw-cq9r	CVE-2013-4510	trytond				= 3.0.0
+0	0	GHSA-4gg8-gxpx-9rph		uv	0.11.15			< 0.11.15
+0	0	GHSA-j544-7q9p-6xp8	CVE-2019-14322	werkzeug	0.15.5			< 0.15.5
+0	0	GHSA-3r68-x3xc-rxpg	CVE-2026-43901	wireshark-mcp				<= 1.1.5
+0	0	GHSA-jh67-hwqw-m5r7	CVE-2026-45568	zrok				>= 0.4.47, <= 1.1.11

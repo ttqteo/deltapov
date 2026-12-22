@@ -1,0 +1,12 @@
+# Excludes what we never want in /work. Joern is fetched inside the
+# joern-builder stage, so nothing extra needs to reach the build context.
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+.coverage
+results/
+workspace/
+.env
+

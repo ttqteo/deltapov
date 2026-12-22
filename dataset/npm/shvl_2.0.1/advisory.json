@@ -1,0 +1,16 @@
+{
+  "entry_id": "shvl_2.0.1",
+  "cve_id": "shvl_2.0.1",
+  "package": "shvl",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/robinvdvleuten/shvl/commit/4ed0edfa70f7778556f7b7e9ef1ee5d6d002fce2",
+  "version": "2.0.1",
+  "fixed_version": "2.0.3",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-SHVL-1085284",
+    ""
+  ]
+}

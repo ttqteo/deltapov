@@ -1,0 +1,17 @@
+{
+  "entry_id": "i18next_19.7.0",
+  "cve_id": "i18next_19.7.0",
+  "package": "i18next",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/i18next/i18next/commit/932f5f662893376254d826e9b01dc4e4c0cd91c0",
+  "version": "19.7.0",
+  "ghsa_id": "GHSA-cmh5-qc8w-xvcq",
+  "fixed_version": "19.8.5",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-I18NEXT-1065979",
+    "https://github.com/advisories/GHSA-cmh5-qc8w-xvcq"
+  ]
+}

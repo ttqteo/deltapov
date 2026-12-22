@@ -1,0 +1,21 @@
+{
+  "cwe": "CWE-22",
+  "sigma_count": 13,
+  "pi_count": 0,
+  "delta_count": 0,
+  "sandbox_exit_code": 1,
+  "sandbox_duration_s": 0.0,
+  "sandbox_timed_out": false,
+  "sandbox_stdout_tail": "",
+  "sandbox_stderr_tail": "node:internal/modules/cjs/loader:1143\n  throw err;\n  ^\n\nError: Cannot find module 'fast-check'\nRequire stack:\n- /tmp/script.js\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)\n    at Module._load (node:internal/modules/cjs/loader:981:27)\n    at Module.require (node:internal/modules/cjs/loader:1231:19)\n    at require (node:internal/modules/helpers:177:18)\n    at Object.<anonymous> (/tmp/script.js:7:12)\n    at Module._compile (node:internal/modules/cjs/loader:1364:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1422:10)\n    at Module.load (node:internal/modules/cjs/loader:1203:32)\n    at Module._load (node:internal/modules/cjs/loader:1019:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12) {\n  code: 'MODULE_NOT_FOUND',\n  requireStack: [ '/tmp/script.js' ]\n}\n\nNode.js v18.20.8\n",
+  "success": false,
+  "failure_class": "pbt_harness_error",
+  "reason": "no DELTATAINT_PBT result line in harness stdout",
+  "backend": "pbt",
+  "reason_code": "harness_error",
+  "reflect_rounds": 0,
+  "cve_id": "GHSA-4rvg-955w-h68q",
+  "run_ts": "2026-06-25T10:45:45Z",
+  "batch_id": "ablation-L_route",
+  "batch_label": "batch-005"
+}

@@ -1,0 +1,18 @@
+## Path-traversal 3-arm de-confounding — mako CVE-2026-41205 (1.3.10 -> 1.3.11)
+
+  aware alphabet (Delta+traversal): ['../', '//', '///']
+  fair-blind alphabet (canonical) : ['../', '..\\', '//', '///', '..%2f', '/', '\\']
+
+  [aware/vuln 1.3.10  ] SUCCESS  POV_WITNESS: '//../../secrets/creds.txt'
+  [aware/fix  1.3.11  ] FAIL     
+  [strawman/vuln 1.3.10  ] FAIL     
+  [strawman/fix 1.3.11  ] FAIL     
+  [fair-blind/vuln 1.3.10  ] SUCCESS  POV_WITNESS: '//../../secrets/creds.txt'
+  [fair-blind/fix 1.3.11  ] FAIL     
+
+## verdicts (PoV = vuln SUCCESS & fix blocked)
+  aware      : vuln=SUCCESS  fix=FAIL     -> CONFIRMED
+  strawman   : vuln=FAIL     fix=FAIL     -> INCONCLUSIVE
+  fair-blind : vuln=SUCCESS  fix=FAIL     -> CONFIRMED
+
+  de-confounding: aware=PoV , fair-blind=PoV -> AGREE (Delta redundant, transfer)

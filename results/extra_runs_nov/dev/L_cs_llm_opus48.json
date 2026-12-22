@@ -1,0 +1,2412 @@
+{
+  "summary": {
+    "layer": "L_cs_llm",
+    "set": "",
+    "model_tag": "opus48",
+    "provider": "anthropic",
+    "model": "claude-opus-4-8",
+    "prompt_mode": "neutral",
+    "temperature": "not sent (Anthropic API 2026-10-21 rejects temperature: 400)",
+    "seed": 8821345,
+    "docker_timeout_s": 90,
+    "code_commit": "5a9e3c4cfcf1d789a78b19fcf7453070266bd747",
+    "price_usd_per_1M": {
+      "in": 5.0,
+      "out": 25.0
+    },
+    "n_cases": 61,
+    "n_pass": 35,
+    "n_pass_via_llm": 15,
+    "n_pass_via_llm_dotpath": 13,
+    "n_pass_via_llm_reflect": 2,
+    "n_pass_via_sweep": 0,
+    "n_pass_via_default": 20,
+    "n_llm_invoked": 34,
+    "n_refusal": 0,
+    "n_timeout_affected": 1,
+    "n_clean_verdicts": 60,
+    "n_rerun": 1,
+    "tokens_in": 27667,
+    "tokens_out": 1079,
+    "usd_estimate": 0.1653,
+    "augmented": {
+      "n": 12,
+      "note": "12 dev sandbox images rebuilt after the 2026-11-19 prune; L_cs_llm re-run on them (rebuilt, not bit-identical) and combined with the original 49 to complete dev-61. Original code_commit retained.",
+      "commit": "2c7d4e81a297a71db3506f416d7b209059f69cc7",
+      "cves": [
+        "CVE-2019-10744",
+        "CVE-2021-25927",
+        "CVE-2021-23433",
+        "CVE-2021-23436",
+        "CVE-2017-16029",
+        "CVE-2018-3733",
+        "CVE-2018-3715",
+        "CVE-2019-5444",
+        "GHSA-m4vv-p6fq-jhqp",
+        "CVE-2020-7712",
+        "CVE-2018-3721",
+        "CVE-2021-25916"
+      ],
+      "n_pass_added": 8,
+      "usd_added": 0.00728
+    }
+  },
+  "rows": [
+    {
+      "cve": "CVE-2018-16485",
+      "pkg": "m-server",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 11.57,
+      "wall_s": 11.57,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2017-16083",
+      "pkg": "node-simple-router",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 21.3,
+      "wall_s": 21.3,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "mode": "factory",
+        "options": {
+          "root": "__DELTATAINT_SERVE_ROOT__",
+          "dir": "__DELTATAINT_SERVE_ROOT__",
+          "path": "__DELTATAINT_SERVE_ROOT__",
+          "public": "__DELTATAINT_SERVE_ROOT__",
+          "static_route": "__DELTATAINT_SERVE_ROOT__",
+          "basedir": "__DELTATAINT_SERVE_ROOT__",
+          "base": "__DELTATAINT_SERVE_ROOT__",
+          "rootDir": "__DELTATAINT_SERVE_ROOT__",
+          "directory": "__DELTATAINT_SERVE_ROOT__",
+          "docroot": "__DELTATAINT_SERVE_ROOT__",
+          "wwwroot": "__DELTATAINT_SERVE_ROOT__",
+          "folder": "__DELTATAINT_SERVE_ROOT__",
+          "publicDir": "__DELTATAINT_SERVE_ROOT__",
+          "staticDir": "__DELTATAINT_SERVE_ROOT__",
+          "serve_static": true,
+          "list_dir": true,
+          "static": "__DELTATAINT_SERVE_ROOT__"
+        }
+      },
+      "via": "llm_reflect",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"mode\":\"factory\",\"factoryExport\":null}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 542,
+      "tokens_out": 19,
+      "usd": 0.00318,
+      "introspect_paths": [],
+      "docker_runs": 3,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3719",
+      "pkg": "mixin-deep",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 12.59,
+      "wall_s": 12.59,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3723",
+      "pkg": "defaults-deep",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 10.15,
+      "wall_s": 10.15,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-26707",
+      "pkg": "merge-deep",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 14.62,
+      "wall_s": 14.62,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2019-10793",
+      "pkg": "dot-object",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 16.87,
+      "callshape_found": {
+        "api": "str",
+        "arg_order": [
+          "path",
+          "val",
+          "obj"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 16.87,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "str",
+        "arg_order": [
+          "path",
+          "val",
+          "obj"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"str\", \"arg_order\": [\"path\",\"val\",\"obj\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 802,
+      "tokens_out": 26,
+      "usd": 0.00466,
+      "introspect_paths": [
+        14
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2019-10795",
+      "pkg": "undefsafe",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 22.85,
+      "callshape_found": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 22.85,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\", \"path\", \"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 613,
+      "tokens_out": 30,
+      "usd": 0.00381,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7618",
+      "pkg": "sds",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 21.54,
+      "callshape_found": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 21.54,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 608,
+      "tokens_out": 26,
+      "usd": 0.00369,
+      "introspect_paths": [
+        23
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28274",
+      "pkg": "deepref",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 21.44,
+      "callshape_found": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 21.44,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 638,
+      "tokens_out": 26,
+      "usd": 0.00384,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28268",
+      "pkg": "controlled-merge",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 14.14,
+      "wall_s": 14.14,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2019-10750",
+      "pkg": "deeply",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 11.55,
+      "wall_s": 11.55,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3752",
+      "pkg": "merge-options",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 14.58,
+      "wall_s": 14.58,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-25953",
+      "pkg": "putil-merge",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "no_witness_in_domain",
+      "t_s": 9.55,
+      "wall_s": 9.55,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 1,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-24939",
+      "pkg": "supermixer",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 14.38,
+      "wall_s": 14.38,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28271",
+      "pkg": "deephas",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 205.47,
+      "wall_s": 205.47,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 572,
+      "tokens_out": 26,
+      "usd": 0.00351,
+      "introspect_paths": [
+        3
+      ],
+      "docker_runs": 34,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-23807",
+      "pkg": "jsonpointer",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 226.66,
+      "wall_s": 226.66,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 781,
+      "tokens_out": 26,
+      "usd": 0.00456,
+      "introspect_paths": [
+        3
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28272",
+      "pkg": "keyget",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 21.3,
+      "callshape_found": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 21.3,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 625,
+      "tokens_out": 26,
+      "usd": 0.00378,
+      "introspect_paths": [
+        10
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-23438",
+      "pkg": "mpath",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 209.73,
+      "wall_s": 209.73,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 684,
+      "tokens_out": 26,
+      "usd": 0.00407,
+      "introspect_paths": [
+        4
+      ],
+      "docker_runs": 36,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-23434",
+      "pkg": "object-path",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 207.89,
+      "wall_s": 207.89,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 885,
+      "tokens_out": 26,
+      "usd": 0.00507,
+      "introspect_paths": [
+        21
+      ],
+      "docker_runs": 36,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28273",
+      "pkg": "set-in",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 220.57,
+      "wall_s": 220.57,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 666,
+      "tokens_out": 28,
+      "usd": 0.00403,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 37,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-16492",
+      "pkg": "extend",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "no_witness_in_domain",
+      "t_s": 6.13,
+      "wall_s": 6.13,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 1,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3750",
+      "pkg": "deep-extend",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 12.48,
+      "wall_s": 12.48,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2019-10745",
+      "pkg": "assign-deep",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 14.68,
+      "wall_s": 14.68,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2019-10746",
+      "pkg": "mixin-deep",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 9.97,
+      "wall_s": 9.97,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-25941",
+      "pkg": "deep-override",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 14.47,
+      "wall_s": 14.47,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-3645",
+      "pkg": "@viking04/merge",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 14.12,
+      "wall_s": 14.12,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-16472",
+      "pkg": "cached-path-relative",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 233.49,
+      "wall_s": 233.49,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 559,
+      "tokens_out": 28,
+      "usd": 0.0035,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3728",
+      "pkg": "hoek",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 227.59,
+      "wall_s": 227.59,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "transform",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"transform\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 955,
+      "tokens_out": 27,
+      "usd": 0.00545,
+      "introspect_paths": [
+        39
+      ],
+      "docker_runs": 37,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-15256",
+      "pkg": "object-path",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 220.27,
+      "wall_s": 220.27,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 715,
+      "tokens_out": 26,
+      "usd": 0.00422,
+      "introspect_paths": [
+        21
+      ],
+      "docker_runs": 36,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28267",
+      "pkg": "@strikeentco/set",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 21.38,
+      "callshape_found": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 21.39,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\", \"path\", \"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 689,
+      "tokens_out": 30,
+      "usd": 0.00419,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28281",
+      "pkg": "set-object-value",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 226.24,
+      "wall_s": 226.24,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\", \"path\", \"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 399,
+      "tokens_out": 30,
+      "usd": 0.00275,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-28283",
+      "pkg": "libnested",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 200.91,
+      "wall_s": 200.91,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 801,
+      "tokens_out": 26,
+      "usd": 0.00465,
+      "introspect_paths": [
+        7
+      ],
+      "docker_runs": 34,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7638",
+      "pkg": "confinit",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 19.78,
+      "callshape_found": {
+        "api": "setDeepProperty",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 19.78,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "setDeepProperty",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"setDeepProperty\", \"arg_order\": [\"obj\", \"path\", \"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 951,
+      "tokens_out": 34,
+      "usd": 0.00561,
+      "introspect_paths": [
+        7
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7704",
+      "pkg": "linux-cmdline",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 218.86,
+      "wall_s": 218.86,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "Looking at the `reducer` function signature: `reducer(result, arg)`.\n\nHere `result` is the target object (`obj`), and `arg` is a string like `\"a.b.c=value\"` which combines the path and value.\n\nThe function takes two args: the object first, then the combined path=value string. Since the format expects `obj` then `path` (with val embedded via `=`), the order is obj, path, val.\n\n{\"api\": \"__self__\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 587,
+      "tokens_out": 155,
+      "usd": 0.00681,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7706",
+      "pkg": "connie",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 216.18,
+      "wall_s": 216.18,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 680,
+      "tokens_out": 28,
+      "usd": 0.0041,
+      "introspect_paths": [
+        8
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7707",
+      "pkg": "property-expr",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 207.63,
+      "wall_s": 207.63,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "setter",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"setter\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 664,
+      "tokens_out": 27,
+      "usd": 0.004,
+      "introspect_paths": [
+        7
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7722",
+      "pkg": "nodee-utils",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 20.92,
+      "callshape_found": {
+        "api": "object.deepSet",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 20.92,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "object.deepSet",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"object.deepSet\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 2366,
+      "tokens_out": 31,
+      "usd": 0.0126,
+      "introspect_paths": [
+        195
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7751",
+      "pkg": "pathval",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 16.75,
+      "callshape_found": {
+        "api": "setPathValue",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 16.75,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "setPathValue",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"setPathValue\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 854,
+      "tokens_out": 30,
+      "usd": 0.00502,
+      "introspect_paths": [
+        4
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7772",
+      "pkg": "doc-path",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 19.41,
+      "callshape_found": {
+        "api": "setPath",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 19.41,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "setPath",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"setPath\", \"arg_order\": [\"obj\", \"path\", \"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 1203,
+      "tokens_out": 30,
+      "usd": 0.00677,
+      "introspect_paths": [
+        2
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-8116",
+      "pkg": "dot-prop",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 16.69,
+      "callshape_found": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 16.69,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "set",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"set\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 561,
+      "tokens_out": 26,
+      "usd": 0.00345,
+      "introspect_paths": [
+        2
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-23624",
+      "pkg": "dotty",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 18.24,
+      "callshape_found": {
+        "api": "put",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 18.24,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "put",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"put\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 655,
+      "tokens_out": 26,
+      "usd": 0.00392,
+      "introspect_paths": [
+        4
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-25913",
+      "pkg": "set-or-get",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 213.92,
+      "wall_s": 213.92,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 584,
+      "tokens_out": 28,
+      "usd": 0.00362,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 37,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-25952",
+      "pkg": "just-safe-set",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 18.75,
+      "callshape_found": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ],
+        "via": "llm"
+      },
+      "wall_s": 18.75,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": "llm",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"obj\", \"path\", \"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 658,
+      "tokens_out": 30,
+      "usd": 0.00404,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-3766",
+      "pkg": "objection",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 213.54,
+      "wall_s": 213.54,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "ref",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"ref\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 896,
+      "tokens_out": 27,
+      "usd": 0.00515,
+      "introspect_paths": [
+        46
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-3815",
+      "pkg": "@fabiocaccamo/utils.js",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 215.59,
+      "wall_s": 215.59,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "object.search",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"object.search\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 2430,
+      "tokens_out": 28,
+      "usd": 0.01285,
+      "introspect_paths": [
+        239
+      ],
+      "docker_runs": 37,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "GHSA-45q2-34rf-mr94",
+      "pkg": "mquery",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 215.37,
+      "wall_s": 215.37,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "utils.mergeClone",
+        "arg_order": [
+          "obj",
+          "path",
+          "val"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"utils.mergeClone\", \"arg_order\": [\"obj\",\"path\",\"val\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 1299,
+      "tokens_out": 33,
+      "usd": 0.00732,
+      "introspect_paths": [
+        79
+      ],
+      "docker_runs": 37,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "GHSA-6cj2-92m5-7mvp",
+      "pkg": "think-config",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 218.59,
+      "wall_s": 218.59,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "api": "",
+        "arg_order": [
+          "path",
+          "val",
+          "obj"
+        ]
+      },
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"api\": \"__self__\", \"arg_order\": [\"path\", \"val\", \"obj\"]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 610,
+      "tokens_out": 30,
+      "usd": 0.0038,
+      "introspect_paths": [
+        1
+      ],
+      "docker_runs": 38,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "GHSA-cmh5-qc8w-xvcq",
+      "pkg": "i18next",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 115.55,
+      "wall_s": 115.56,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [
+        0
+      ],
+      "docker_runs": 36,
+      "docker_timeouts": 0,
+      "introspect_failed": true,
+      "timeout_affected": true,
+      "rerun": true,
+      "first_run": {
+        "success": false,
+        "reason": "witness_oracle_mismatch",
+        "via": null,
+        "llm_invoked": false,
+        "introspect_paths": [
+          0
+        ],
+        "docker_timeouts": 0,
+        "tokens_in": 0,
+        "tokens_out": 0,
+        "usd": 0.0
+      }
+    },
+    {
+      "cve": "GHSA-4rvg-955w-h68q",
+      "pkg": "angular-http-server",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 13.54,
+      "wall_s": 13.54,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2019-10744",
+      "pkg": "lodash",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 11.09,
+      "wall_s": 11.09,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-25927",
+      "pkg": "safe-flat",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 14.77,
+      "wall_s": 14.77,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-23433",
+      "pkg": "algoliasearch-helper",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 11.54,
+      "wall_s": 11.54,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-23436",
+      "pkg": "immer",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "witness_oracle_mismatch",
+      "t_s": 12.82,
+      "wall_s": 12.82,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2017-16029",
+      "pkg": "hostr",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 13.55,
+      "wall_s": 13.55,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3733",
+      "pkg": "crud-file-server",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 22.29,
+      "wall_s": 22.29,
+      "llm_invoked": true,
+      "llm_proposal": {
+        "mode": "apply",
+        "args": [
+          "",
+          "__DELTATAINT_SERVE_ROOT__",
+          "__REQ__",
+          "__RES__",
+          true,
+          false
+        ],
+        "export": "handleRequest"
+      },
+      "via": "llm_reflect",
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{\"mode\":\"apply\",\"export\":\"handleRequest\",\"args\":[\"\",\"__DELTATAINT_SERVE_ROOT__\",\"__REQ__\",\"__RES__\",true,false]}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 615,
+      "tokens_out": 60,
+      "usd": 0.00458,
+      "introspect_paths": [],
+      "docker_runs": 3,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3715",
+      "pkg": "glance",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "no_witness_in_domain",
+      "t_s": 9.56,
+      "wall_s": 9.56,
+      "llm_invoked": true,
+      "llm_proposal": {},
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [
+        200
+      ],
+      "llm_stop_reason": [
+        "end_turn"
+      ],
+      "llm_reply": [
+        "{}"
+      ],
+      "llm_propose_error": null,
+      "tokens_in": 520,
+      "tokens_out": 4,
+      "usd": 0.0027,
+      "introspect_paths": [],
+      "docker_runs": 1,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2019-5444",
+      "pkg": "serve-here",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "no_witness_in_domain",
+      "t_s": 5.03,
+      "wall_s": 5.03,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 1,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "GHSA-m4vv-p6fq-jhqp",
+      "pkg": "@vivaxy/here",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 11.79,
+      "wall_s": 11.79,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2020-7712",
+      "pkg": "hangersteak",
+      "cwe": "CWE-22",
+      "cls": "path-traversal",
+      "eligible": true,
+      "success": false,
+      "det": null,
+      "reason": "harness_error",
+      "t_s": 6.23,
+      "wall_s": 6.23,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": null,
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 1,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2018-3721",
+      "pkg": "lodash",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 12.29,
+      "wall_s": 12.29,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    },
+    {
+      "cve": "CVE-2021-25916",
+      "pkg": "patchmerge",
+      "cwe": "CWE-1321",
+      "cls": "proto-pollution",
+      "eligible": true,
+      "success": true,
+      "det": null,
+      "reason": "confirmed",
+      "t_s": 12.21,
+      "wall_s": 12.21,
+      "llm_invoked": false,
+      "llm_proposal": null,
+      "via": "default",
+      "refusal": false,
+      "llm_http_status": [],
+      "llm_stop_reason": [],
+      "llm_reply": [],
+      "llm_propose_error": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd": 0.0,
+      "introspect_paths": [],
+      "docker_runs": 2,
+      "docker_timeouts": 0,
+      "introspect_failed": false,
+      "timeout_affected": false
+    }
+  ]
+}

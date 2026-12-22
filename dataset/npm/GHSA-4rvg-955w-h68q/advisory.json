@@ -1,0 +1,17 @@
+{
+  "entry_id": "angular-http-server_1.0.0",
+  "cve_id": "angular-http-server_1.0.0",
+  "package": "angular-http-server",
+  "vuln_type": "path_traversal",
+  "cwe_ids": [
+    "CWE-22"
+  ],
+  "fix_commit": "https://github.com/simonh1000/angular-http-server/commit/8bafc9577161469f5dea01e0b98ea9c525d063e9",
+  "version": "1.0.0",
+  "ghsa_id": "GHSA-4rvg-955w-h68q",
+  "fixed_version": "1.4.4",
+  "references": [
+    "https://security.snyk.io/vuln/npm:angular-http-server:20180426",
+    "https://github.com/advisories/GHSA-4rvg-955w-h68q"
+  ]
+}

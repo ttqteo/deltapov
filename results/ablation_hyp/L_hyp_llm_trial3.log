@@ -1,0 +1,12 @@
+[hyp] arm B: model=openai/gpt-oss-120b temperature=0.7 k=5 seed=8821345 (fixed)
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2019-10744         lodash             proto-pollution  True           7.88     confirmed 1/5
+CVE-2020-28271         deephas            proto-pollution  False          24.25    no witness (5/5 runnable)
+CVE-2020-28272         keyget             proto-pollution  True           24.61    confirmed 2/5
+
+## Ablation L_hyp_llm — per-class (repeat=1)
+- proto-pollution: success 2/3
+
+[written] results\ablation_hyp\L_hyp_llm.json

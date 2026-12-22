@@ -1,0 +1,15 @@
+[fidelity] CVE-2018-16487 (a1_boundary) ...
+  frozen  = {'success': False, 'reason': 'no_witness_in_domain'}
+  rebuilt = {'success': False, 'reason': 'no_witness_in_domain'}
+  MATCH   = True
+[fidelity] CVE-2019-10792 (a1_boundary) ...
+  frozen  = {'success': False, 'reason': 'witness_oracle_mismatch'}
+  rebuilt = {'success': False, 'reason': 'witness_oracle_mismatch'}
+  MATCH   = True
+[fidelity] CVE-2020-28495 (a1_boundary) ...
+  frozen  = {'success': False, 'reason': 'witness_oracle_mismatch'}
+  rebuilt = {'success': False, 'reason': 'witness_oracle_mismatch'}
+  MATCH   = True
+
+[fidelity] 3/3 match -> FAITHFUL (proceed)
+[written] results\extra_runs_nov\_fidelity\fidelity.json

@@ -1,0 +1,5 @@
+{
+  "cve_id": "i18next_19.7.0",
+  "package": "i18next",
+  "vuln_type": "prototype_pollution"
+}

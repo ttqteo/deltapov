@@ -1,0 +1,5 @@
+{
+  "cve_id": "mquery_3.2.1",
+  "package": "mquery",
+  "vuln_type": "prototype_pollution"
+}

@@ -1,0 +1,280 @@
+=== FULL CENSUS (llm), 107 advisories in one pass -- Mon, Jul  6, 2026  7:18:20 PM ===
+[1/108] CVE-2014-9682          dns-sync             success=True via=z3
+[2/108] CVE-2017-16029         hostr                success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199685, Re — skipping sandbox
+[3/108] CVE-2017-16034         pidusage             success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199405, Re — skipping sandbox
+[4/108] CVE-2017-16042         growl                success=False via=z3
+[5/108] CVE-2017-16083         node-simple-router   success=True via=pbt
+[6/108] CVE-2018-16485         m-server             success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199679, Re — skipping sandbox
+[7/108] CVE-2018-16492         extend               success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199721, Re — skipping sandbox
+[8/108] CVE-2018-3715          glance               success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199425, Re — skipping sandbox
+[9/108] CVE-2018-3728          hoek                 success=False via=pbt_then_z3
+[10/108] CVE-2018-3733          crud-file-server     success=True via=pbt
+[11/108] CVE-2018-3750          deep-extend          success=True via=pbt
+[12/108] CVE-2019-10744         lodash               success=True via=pbt
+[13/108] CVE-2019-10745         assign-deep          success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199655, Re — skipping sandbox
+[14/108] CVE-2019-10788         im-metadata          success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199375, Re — skipping sandbox
+[15/108] CVE-2019-10807         blamer               success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199087, Re — skipping sandbox
+[16/108] CVE-2019-5444          serve-here           success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198808, Re — skipping sandbox
+[17/108] CVE-2020-15123         codecov              success=False via=z3
+[18/108] CVE-2020-28490         async-git            success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199713, Re — skipping sandbox
+[19/108] CVE-2020-6836          hot-formula-parser   success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199433, Re — skipping sandbox
+[20/108] CVE-2020-7631          diskusage-ng         success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199146, Re — skipping sandbox
+[21/108] CVE-2020-7712          hangersteak          success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198866, Re — skipping sandbox
+[22/108] CVE-2020-7730          bestzip              success=False via=z3
+[23/108] CVE-2020-8116          dot-prop             success=True via=pbt
+[24/108] CVE-2021-23433         algoliasearch-helper success=True via=pbt
+[25/108] CVE-2021-23436         immer                success=False via=pbt_then_z3
+[26/108] CVE-2021-25927         safe-flat            success=True via=pbt
+[27/108] GHSA-m4vv-p6fq-jhqp    @vivaxy/here         success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199674, Re — skipping sandbox
+[28/108] arpping_2.0.0          arpping              success=False via=z3
+[29/108] CVE-2018-3719          mixin-deep           success=True via=pbt
+[30/108] CVE-2018-3723          defaults-deep        success=True via=pbt
+[31/108] CVE-2021-26707         merge-deep           success=True via=pbt
+[32/108] CVE-2019-10793         dot-object           success=True via=pbt
+[33/108] CVE-2019-10795         undefsafe            success=True via=pbt
+[34/108] CVE-2020-7618          sds                  success=True via=pbt
+[35/108] CVE-2018-3721          lodash               success=True via=pbt
+[36/108] CVE-2020-28268         controlled-merge     success=True via=pbt
+[37/108] CVE-2019-10750         deeply               success=True via=pbt
+[38/108] CVE-2018-3752          merge-options        success=True via=pbt
+[39/108] CVE-2021-25916         patchmerge           success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199204, Re — skipping sandbox
+[40/108] CVE-2021-25953         putil-merge          success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198907, Re — skipping sandbox
+[41/108] CVE-2020-24939         supermixer           success=False via=pbt_then_z3
+[42/108] CVE-2020-28271         deephas              success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199697, Re — skipping sandbox
+[43/108] CVE-2021-23807         jsonpointer          success=False via=pbt_then_z3
+[44/108] CVE-2020-28272         keyget               success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199386, Re — skipping sandbox
+[45/108] CVE-2021-23438         mpath                success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199098, Re — skipping sandbox
+[46/108] CVE-2021-23434         object-path          success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198803, Re — skipping sandbox
+[47/108] CVE-2020-28273         set-in               success=False via=pbt_then_z3
+[48/108] CVE-2019-10746         mixin-deep           success=True via=pbt
+[49/108] CVE-2021-25941         deep-override        success=True via=pbt
+[50/108] CVE-2021-3645          @viking04/merge      success=True via=pbt
+[51/108] CVE-2018-16472         cached-path-relative success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199704, Re — skipping sandbox
+[52/108] CVE-2020-15256         object-path          success=False via=pbt_then_z3
+[53/108] CVE-2020-28267         @strikeentco/set     success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199393, Re — skipping sandbox
+[54/108] CVE-2020-28281         set-object-value     success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199106, Re — skipping sandbox
+[55/108] CVE-2020-28283         libnested            success=False via=pbt_then_z3
+[56/108] CVE-2020-28472         @aws-sdk/shared-ini-file-loader ERR no taint_signature.json / *_dte.json for CVE-2020-
+[57/108] CVE-2020-7638          confinit             success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198794, Re — skipping sandbox
+[58/108] CVE-2020-7704          linux-cmdline        success=False via=pbt_then_z3
+[59/108] CVE-2020-7706          connie               success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199697, Re — skipping sandbox
+[60/108] CVE-2020-7707          property-expr        success=False via=pbt_then_z3
+[61/108] CVE-2020-7722          nodee-utils          success=True via=pbt
+[62/108] CVE-2020-7751          pathval              success=True via=pbt
+[63/108] CVE-2020-7772          doc-path             success=True via=pbt
+[64/108] CVE-2021-23574         js-data              ERR no taint_signature.json / *_dte.json for CVE-2021-
+[65/108] CVE-2021-23624         dotty                success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199337, Re — skipping sandbox
+[66/108] CVE-2021-25913         set-or-get           success=False via=pbt_then_z3
+[67/108] CVE-2021-25952         just-safe-set        success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199026, Re — skipping sandbox
+[68/108] CVE-2021-3766          objection            success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198730, Re — skipping sandbox
+[69/108] CVE-2021-3815          @fabiocaccamo/utils.js success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198434, Re — skipping sandbox
+[70/108] GHSA-45q2-34rf-mr94    mquery               success=False via=pbt_then_z3
+[71/108] GHSA-6cj2-92m5-7mvp    think-config         success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199696, Re — skipping sandbox
+[72/108] GHSA-cmh5-qc8w-xvcq    i18next              success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199408, Re — skipping sandbox
+[73/108] GHSA-4rvg-955w-h68q    angular-http-server  success=False via=pbt_then_z3
+[74/108] GHSA-rwv8-jvff-jq28    public               ERR no taint_signature.json / *_dte.json for GHSA-rwv8
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199121, Re — skipping sandbox
+[75/108] CVE-2018-16487         lodash               success=False via=pbt_then_z3
+[76/108] CVE-2020-28274         deepref              success=True via=pbt
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198817, Re — skipping sandbox
+[77/108] CVE-2020-7639          eivindfjeldstad-dot  success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): empty completion content from openai/gpt-oss-120b — skipping sandbox
+[78/108] CVE-2021-25949         set-getter           success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199705, Re — skipping sandbox
+[79/108] CVE-2021-4278          tree-kit             success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199410, Re — skipping sandbox
+[80/108] CVE-2020-28471         properties-reader    success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199115, Re — skipping sandbox
+[81/108] GHSA-m7rg-8wvq-846v    nestie               success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198820, Re — skipping sandbox
+[82/108] CVE-2019-11358         jquery               success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198523, Re — skipping sandbox
+[83/108] CVE-2020-7743          mathjs               success=False via=pbt_then_z3
+[84/108] CVE-2021-23370         swiper               success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199735, Re — skipping sandbox
+[85/108] CVE-2019-10792         bodymen              success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199435, Re — skipping sandbox
+[86/108] CVE-2020-7600          querymen             success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199140, Re — skipping sandbox
+[87/108] CVE-2020-7720          node-forge           success=False via=pbt_then_z3
+[88/108] CVE-2021-25915         changeset            success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199704, Re — skipping sandbox
+[89/108] CVE-2021-3918          json-schema          success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199417, Re — skipping sandbox
+[90/108] GHSA-c3px-v9c7-m734    mithril              success=False via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199121, Re — skipping sandbox
+[91/108] CVE-2020-28495         total.js             success=False via=pbt_then_z3
+[92/108] CVE-2021-23444         jointjs              success=True via=pbt_then_z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199713, Re — skipping sandbox
+[93/108] CVE-2018-13797         macaddress           success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199433, Re — skipping sandbox
+[94/108] CVE-2018-16461         libnmap              success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199153, Re — skipping sandbox
+[95/108] CVE-2018-16462         diskstats            success=False via=z3
+[96/108] CVE-2018-3757          pdf-image            success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199713, Re — skipping sandbox
+[97/108] CVE-2018-3772          whereis              success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199433, Re — skipping sandbox
+[98/108] CVE-2019-10776         scp                  success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199154, Re — skipping sandbox
+[99/108] CVE-2019-10783         vboxmanage.js        success=False via=z3
+[100/108] CVE-2019-10787         im-resize            success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199713, Re — skipping sandbox
+[101/108] CVE-2020-28494         total.js             success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199433, Re — skipping sandbox
+[102/108] CVE-2020-7613          clamscan             success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199154, Re — skipping sandbox
+[103/108] CVE-2020-7786          macfromip            success=False via=z3
+[104/108] CVE-2020-7795          get-npm-package-version success=True via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199515, Re — skipping sandbox
+[105/108] CVE-2021-23348         portprocesses        success=False via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199236, Re — skipping sandbox
+[106/108] CVE-2021-23360         killport             success=False via=z3
+[107/108] CVE-2021-23363         kill-by-port         success=True via=z3
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kwbr5d7ce7vasd9qnxnkxgrm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199713, Re — skipping sandbox
+[108/108] CVE-2021-29300         samsung-remote       success=False via=z3
+
+CVE                    package            cwe       success  via           reason
+-----------------------------------------------------------------------------------------------
+CVE-2014-9682          dns-sync           CWE-78    True     z3            None
+CVE-2017-16029         hostr              CWE-22    True     pbt           confirmed
+CVE-2017-16034         pidusage           CWE-78    False    z3            synthesis_llm_error
+CVE-2017-16042         growl              CWE-77    False    z3            synthesis_llm_error
+CVE-2017-16083         node-simple-router CWE-22    True     pbt           confirmed
+CVE-2018-16485         m-server           CWE-22    True     pbt           confirmed
+CVE-2018-16492         extend             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2018-3715          glance             CWE-22    False    pbt_then_z3   synthesis_llm_error
+CVE-2018-3728          hoek               CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2018-3733          crud-file-server   CWE-22    True     pbt           confirmed
+CVE-2018-3750          deep-extend        CWE-1321  True     pbt           confirmed
+CVE-2019-10744         lodash             CWE-1321  True     pbt           confirmed
+CVE-2019-10745         assign-deep        CWE-1321  True     pbt           confirmed
+CVE-2019-10788         im-metadata        CWE-77    False    z3            synthesis_llm_error
+CVE-2019-10807         blamer             CWE-77    False    z3            synthesis_llm_error
+CVE-2019-5444          serve-here         CWE-22    False    pbt_then_z3   synthesis_llm_error
+CVE-2020-15123         codecov            CWE-77    False    z3            synthesis_llm_error
+CVE-2020-28490         async-git          CWE-77    False    z3            synthesis_no_trigger
+CVE-2020-6836          hot-formula-parser CWE-77    False    z3            synthesis_llm_error
+CVE-2020-7631          diskusage-ng       CWE-77    False    z3            synthesis_llm_error
+CVE-2020-7712          hangersteak        CWE-22    False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7730          bestzip            CWE-77    False    z3            synthesis_llm_error
+CVE-2020-8116          dot-prop           CWE-1321  True     pbt           confirmed
+CVE-2021-23433         algoliasearch-helper CWE-1321  True     pbt           confirmed
+CVE-2021-23436         immer              CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2021-25927         safe-flat          CWE-1321  True     pbt           confirmed
+GHSA-m4vv-p6fq-jhqp    @vivaxy/here       CWE-22    True     pbt           confirmed
+arpping_2.0.0          arpping            CWE-77    False    z3            synthesis_llm_error
+CVE-2018-3719          mixin-deep         CWE-1321  True     pbt           confirmed
+CVE-2018-3723          defaults-deep      CWE-1321  True     pbt           confirmed
+CVE-2021-26707         merge-deep         CWE-1321  True     pbt           confirmed
+CVE-2019-10793         dot-object         CWE-1321  True     pbt           confirmed
+CVE-2019-10795         undefsafe          CWE-1321  True     pbt           confirmed
+CVE-2020-7618          sds                CWE-1321  True     pbt           confirmed
+CVE-2018-3721          lodash             CWE-1321  True     pbt           confirmed
+CVE-2020-28268         controlled-merge   CWE-1321  True     pbt           confirmed
+CVE-2019-10750         deeply             CWE-1321  True     pbt           confirmed
+CVE-2018-3752          merge-options      CWE-1321  True     pbt           confirmed
+CVE-2021-25916         patchmerge         CWE-1321  True     pbt           confirmed
+CVE-2021-25953         putil-merge        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-24939         supermixer         CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28271         deephas            CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2021-23807         jsonpointer        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28272         keyget             CWE-1321  True     pbt           confirmed
+CVE-2021-23438         mpath              CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-23434         object-path        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28273         set-in             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2019-10746         mixin-deep         CWE-1321  True     pbt           confirmed
+CVE-2021-25941         deep-override      CWE-1321  True     pbt           confirmed
+CVE-2021-3645          @viking04/merge    CWE-1321  True     pbt           confirmed
+CVE-2018-16472         cached-path-relative CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2020-15256         object-path        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28267         @strikeentco/set   CWE-1321  True     pbt           confirmed
+CVE-2020-28281         set-object-value   CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28283         libnested          CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28472         @aws-sdk/shared-ini-file-loader ?         False    ERR           no taint_signature.json / *_dte.json for
+CVE-2020-7638          confinit           CWE-1321  True     pbt           confirmed
+CVE-2020-7704          linux-cmdline      CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7706          connie             CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2020-7707          property-expr      CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7722          nodee-utils        CWE-1321  True     pbt           confirmed
+CVE-2020-7751          pathval            CWE-1321  True     pbt           confirmed
+CVE-2020-7772          doc-path           CWE-1321  True     pbt           confirmed
+CVE-2021-23574         js-data            ?         False    ERR           no taint_signature.json / *_dte.json for
+CVE-2021-23624         dotty              CWE-1321  True     pbt           confirmed
+CVE-2021-25913         set-or-get         CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-25952         just-safe-set      CWE-1321  True     pbt           confirmed
+CVE-2021-3766          objection          CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-3815          @fabiocaccamo/utils.js CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-45q2-34rf-mr94    mquery             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-6cj2-92m5-7mvp    think-config       CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+GHSA-cmh5-qc8w-xvcq    i18next            CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-4rvg-955w-h68q    angular-http-server CWE-22    False    pbt_then_z3   synthesis_llm_error
+GHSA-rwv8-jvff-jq28    public             ?         False    ERR           no taint_signature.json / *_dte.json for
+CVE-2018-16487         lodash             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28274         deepref            CWE-1321  True     pbt           confirmed
+CVE-2020-7639          eivindfjeldstad-dot CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-25949         set-getter         CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-4278          tree-kit           CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28471         properties-reader  CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-m7rg-8wvq-846v    nestie             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2019-11358         jquery             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7743          mathjs             CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-23370         swiper             CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2019-10792         bodymen            CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7600          querymen           CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-7720          node-forge         CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-25915         changeset          CWE-1321  False    pbt_then_z3   synthesis_no_trigger
+CVE-2021-3918          json-schema        CWE-1321  False    pbt_then_z3   synthesis_llm_error
+GHSA-c3px-v9c7-m734    mithril            CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2020-28495         total.js           CWE-1321  False    pbt_then_z3   synthesis_llm_error
+CVE-2021-23444         jointjs            CWE-1321  True     pbt_then_z3   None
+CVE-2018-13797         macaddress         CWE-77    False    z3            synthesis_llm_error
+CVE-2018-16461         libnmap            CWE-77    False    z3            synthesis_llm_error
+CVE-2018-16462         diskstats          CWE-77    False    z3            synthesis_llm_error
+CVE-2018-3757          pdf-image          CWE-77    False    z3            synthesis_no_trigger
+CVE-2018-3772          whereis            CWE-77    False    z3            synthesis_llm_error
+CVE-2019-10776         scp                CWE-77    False    z3            synthesis_llm_error
+CVE-2019-10783         vboxmanage.js      CWE-77    False    z3            synthesis_llm_error
+CVE-2019-10787         im-resize          CWE-77    False    z3            synthesis_no_trigger
+CVE-2020-28494         total.js           CWE-77    False    z3            synthesis_llm_error
+CVE-2020-7613          clamscan           CWE-77    False    z3            synthesis_llm_error
+CVE-2020-7786          macfromip          CWE-77    False    z3            synthesis_llm_error
+CVE-2020-7795          get-npm-package-version CWE-77    True     z3            None
+CVE-2021-23348         portprocesses      CWE-77    False    z3            synthesis_llm_error
+CVE-2021-23360         killport           CWE-77    False    z3            synthesis_llm_error
+CVE-2021-23363         kill-by-port       CWE-77    True     z3            None
+CVE-2021-29300         samsung-remote     CWE-77    False    z3            synthesis_llm_error
+
+confirmed 38/108 (dispatched: PBT-first + REFLECT + Z3-fallback)
+=== FULL CENSUS (llm) done Mon, Jul  6, 2026  9:30:35 PM ===

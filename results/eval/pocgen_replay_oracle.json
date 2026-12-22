@@ -1,0 +1,542 @@
+{
+  "n": 58,
+  "our_oracle_confirms": 57,
+  "note": "PoCGen self-reported success on all (workingExploit present); our independent oracle confirms prototype pollution in a clean replay.",
+  "rows": [
+    {
+      "subject": "npm_deep-extend_20180409",
+      "pkg": "deep-extend",
+      "ver": "0.5.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "npm_defaults-deep_20180215",
+      "pkg": "defaults-deep",
+      "ver": "0.2.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "npm_extend_20180424",
+      "pkg": "extend",
+      "ver": "3.0.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "npm_hoek_20180212",
+      "pkg": "hoek",
+      "ver": "5.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "npm_merge-options_20180415",
+      "pkg": "merge-options",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-ALGOLIASEARCHHELPER-1570421",
+      "pkg": "algoliasearch-helper",
+      "ver": "3.6.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-CACHEDPATHRELATIVE-72573",
+      "pkg": "cached-path-relative",
+      "ver": "1.0.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-CHANGESET-1083989",
+      "pkg": "changeset",
+      "ver": "0.1.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-CONNIELANG-598853",
+      "pkg": "connie",
+      "ver": "0.1.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-CONTROLLEDMERGE-1040460",
+      "pkg": "controlled-merge",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DEEPLY-451026",
+      "pkg": "deeply",
+      "ver": "3.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DEEPOVERRIDE-1292344",
+      "pkg": "deep-override",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DEEPREF-1049536",
+      "pkg": "deepref",
+      "ver": "1.1.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DEFAULTSDEEP-173661",
+      "pkg": "defaults-deep",
+      "ver": "0.2.4",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DOCPATH-1011952",
+      "pkg": "doc-path",
+      "ver": "2.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DOTOBJECT-548905",
+      "pkg": "dot-object",
+      "ver": "2.1.2",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DOTPROP-543489",
+      "pkg": "dot-prop",
+      "ver": "2.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-DOTTY-1577292",
+      "pkg": "dotty",
+      "ver": "0.0.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-EIVINDFJELDSTADDOT-564434",
+      "pkg": "eivindfjeldstad-dot",
+      "ver": "0.0.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-EXTENDMERGE-609868",
+      "pkg": "extend-merge",
+      "ver": "1.0.5",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-IMMER-1540542",
+      "pkg": "immer",
+      "ver": "8.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-INIREADER-1054843",
+      "pkg": "inireader",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-JOINTJS-1579578",
+      "pkg": "jointjs",
+      "ver": "2.2.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-JSONPOINTER-1577288",
+      "pkg": "jsonpointer",
+      "ver": "4.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-JSONSCHEMA-1920922",
+      "pkg": "json-schema",
+      "ver": "0.3.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-JUSTSAFESET-1316267",
+      "pkg": "just-safe-set",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-KEYGET-1048048",
+      "pkg": "keyget",
+      "ver": "2.2.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-LIBNESTED-1054930",
+      "pkg": "libnested",
+      "ver": "1.5.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-LINUXCMDLINE-598674",
+      "pkg": "linux-cmdline",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-LODASH-1018905",
+      "pkg": "lodash",
+      "ver": "4.17.4",
+      "pocgen_selfreport": "success",
+      "our_oracle": "CLEAN",
+      "our_oracle_confirms": false,
+      "pocgen_vulntype": "redos"
+    },
+    {
+      "subject": "SNYK-JS-LODASH-450202",
+      "pkg": "lodash",
+      "ver": "4.17.10",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-LODASH-608086",
+      "pkg": "lodash",
+      "ver": "4.17.11",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-MITHRIL-460113",
+      "pkg": "mithril",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-MIXINDEEP-450212",
+      "pkg": "mixin-deep",
+      "ver": "2.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-MPATH-1577289",
+      "pkg": "mpath",
+      "ver": "0.4.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-MQUERY-1089718",
+      "pkg": "mquery",
+      "ver": "3.2.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-NESTEDPROPERTY-1022154",
+      "pkg": "nested-property",
+      "ver": "0.0.5",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-NESTIE-1300518",
+      "pkg": "nestie",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-NODEEUTILS-598679",
+      "pkg": "nodee-utils",
+      "ver": "1.2.2",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-NODEFORGE-598677",
+      "pkg": "node-forge",
+      "ver": "0.9.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-OBJECTION-1582910",
+      "pkg": "objection",
+      "ver": "2.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-OBJECTPATH-1017036",
+      "pkg": "object-path",
+      "ver": "0.11.4",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-OBJECTPATH-1569453",
+      "pkg": "object-path",
+      "ver": "0.11.4",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-PATCHMERGE-1086585",
+      "pkg": "patchmerge",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-PATHVAL-596926",
+      "pkg": "pathval",
+      "ver": "1.1.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-PROPERTIESREADER-1048968",
+      "pkg": "properties-reader",
+      "ver": "2.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-PROPERTYEXPR-598800",
+      "pkg": "property-expr",
+      "ver": "2.0.2",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-PUTILMERGE-1317077",
+      "pkg": "putil-merge",
+      "ver": "3.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-QUERYMEN-559867",
+      "pkg": "querymen",
+      "ver": "2.1.3",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-SAFEFLAT-1277112",
+      "pkg": "safe-flat",
+      "ver": "2.0.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-SDS-564123",
+      "pkg": "sds",
+      "ver": "3.2.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-SETGETTER-1303099",
+      "pkg": "set-getter",
+      "ver": "0.1.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-SETOBJECTVALUE-1054931",
+      "pkg": "set-object-value",
+      "ver": "0.0.5",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-SWIPER-1088062",
+      "pkg": "swiper",
+      "ver": "6.5.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-THINKCONFIG-1536566",
+      "pkg": "think-config",
+      "ver": "1.0.0",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-TOTALJS-1046671",
+      "pkg": "total.js",
+      "ver": "3.4.6",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-TREEKIT-1077068",
+      "pkg": "tree-kit",
+      "ver": "0.6.1",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    },
+    {
+      "subject": "SNYK-JS-UNDEFSAFE-548940",
+      "pkg": "undefsafe",
+      "ver": "2.0.2",
+      "pocgen_selfreport": "success",
+      "our_oracle": "POLLUTED",
+      "our_oracle_confirms": true,
+      "pocgen_vulntype": "prototype-pollution"
+    }
+  ],
+  "summary_proto": {
+    "n_proto": 57,
+    "our_oracle_confirms": 57,
+    "off_class_correctly_clean": [
+      {
+        "subject": "SNYK-JS-LODASH-1018905",
+        "pkg": "lodash",
+        "vulntype": "redos",
+        "our_oracle": "CLEAN"
+      }
+    ],
+    "reading": "PoCGen reported success on all; our independent oracle confirms proto pollution on 57/57; the 1 off-class (redos) subject our proto oracle correctly reports CLEAN, showing the oracle is specific not a rubber stamp."
+  }
+}

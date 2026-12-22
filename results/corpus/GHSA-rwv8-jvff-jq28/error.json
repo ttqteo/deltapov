@@ -1,0 +1,5 @@
+{
+  "cve_id": "GHSA-rwv8-jvff-jq28",
+  "success": false,
+  "reason": "orchestrator: /thesis/deltapov/dataset/GHSA-rwv8-jvff-jq28: no *.js source and fix_commit fetch failed \u2014 cannot build trees"
+}

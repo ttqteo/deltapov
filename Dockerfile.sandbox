@@ -1,0 +1,41 @@
+# Per-package sandbox image — bakes one npm dependency into a minimal Node
+# runtime so PoV witnesses can `require(<pkg>)` under network=none.
+#
+# Build (parameterised):
+#   docker build \
+#       --build-arg PACKAGE=lodash \
+#       --build-arg VERSION=4.17.20 \
+#       -t deltapov-sandbox:lodash-4.17.20 \
+#       -f Dockerfile.sandbox .
+#
+# Pattern adapted from NodeMedic-FINE: pull deps at image-build time (full
+# network), then runtime stays isolated. Image size ~150-250 MB / package.
+
+ARG NODE_VERSION=18-alpine
+FROM node:${NODE_VERSION}
+
+ARG PACKAGE
+ARG VERSION
+# fast-check is baked in so the PBT harness (deltapov/harness/pbt_harness.js) can `require('fast-check')` under network=none. Pinned to match
+# deltapov/harness/package.json. Harmless for the Z3+LLM path (unused there).
+ARG FASTCHECK_VERSION=3.23.2
+
+# Some packages (native bindings) need a small build toolchain. Best-effort —
+# `|| true` keeps the build alive if apk's index is briefly out-of-date.
+RUN apk add --no-cache --virtual .build-deps git python3 make g++ || true
+
+WORKDIR /app
+RUN test -n "${PACKAGE}" && test -n "${VERSION}" && \
+    npm init -y --silent >/dev/null && \
+    npm install --silent --no-audit --no-fund --save-exact \
+        "${PACKAGE}@${VERSION}" "fast-check@${FASTCHECK_VERSION}"
+
+# Make the installed module discoverable from /tmp (where the runner drops
+# the candidate JS via put_archive).
+ENV NODE_PATH=/app/node_modules
+
+# Default working dir is /tmp so script.js sits next to require()'s lookup.
+WORKDIR /tmp
+
+# Default CMD is overridden by DockerRunner._build_command at run time.
+CMD ["node", "--version"]

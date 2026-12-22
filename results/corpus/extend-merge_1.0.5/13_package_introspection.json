@@ -1,0 +1,12 @@
+{
+  "package": "extend-merge",
+  "version": "1.0.5",
+  "main": null,
+  "types": null,
+  "description": "Shallow extend and deep merge utility function.",
+  "keywords": null,
+  "exports": null,
+  "bin": null,
+  "readme_excerpt": "# extend-merge\n\n[![Build Status](https://travis-ci.org/crysalead-js/extend-merge.svg?branch=master)](https://travis-ci.org/crysalead-js/extend-merge)\n\nShallow extend and deep merge utility function.\n\n## API\n\nList of methods:\n\n### extend(target, object1, ...)\n\n**Arguments:**\n\n  * `target`  *Object* The target object.\n  * `object1` *Object* The object that will extend the target.\n  * `objectN` *Object* (optional) More objects.\n\n**Return value:** The extended target object.\n\n**Syntax:**\n\n```js\nextend({}, { a: \"foo\" }, { b: \"bar\" }));\n// => result: { a: \"foo\", b: \"bar\" }\n```\n\n### merge(target, source1, source2, ...)\n\n**Arguments:**\n\n  * `target`  *Object* The target object.\n  * `object1` *Object* The object that will be merged in target.\n  * `objectN` *Object* (optional) More objects.\n\n**Return value:** The merged target object.\n\n**Syntax:**\n\n```js\nmerge({}, { a: { foo: \"foo\" } }, { a: { bar: \"bar\" } }));\n// => result: { a: { foo: \"foo\", bar: \"bar\" } }\n```\n\n### blend(target, source1, source2, ...)\n\n**Arguments:**\n\n  * `target`  *Object* The target object.\n  * `object1` *Object* The object that will be merged in target.\n  * `objectN` *Object* (optional) More objects.\n\n**Return value:** The blended target object.\n\nSame behavior as `merge()` except that it also deeply merges non plain object.\n\n## Acknowledgement\n\nSorry I don't remember from where I copy pasted this code from. Don't hesitate to let me know.",
+  "shape": "library"
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "cve": "CVE-2020-7751",
+    "pkg": "pathval",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 9.02,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  }
+]

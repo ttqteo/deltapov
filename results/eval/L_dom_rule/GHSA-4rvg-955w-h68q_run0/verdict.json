@@ -1,0 +1,30 @@
+{
+  "cve_id": "abl_GHSA-4rvg-955w-h68q",
+  "cwe": "CWE-22",
+  "success": false,
+  "reason": "no DELTAPOV_PBT result line in harness stdout",
+  "duration_s": 0.002602699678391218,
+  "timed_out": false,
+  "exit_code": 1,
+  "stdout_tail": "",
+  "stderr_tail": "node:internal/modules/cjs/loader:1143\n  throw err;\n  ^\n\nError: Cannot find module 'fast-check'\nRequire stack:\n- /tmp/script.js\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)\n    at Module._load (node:internal/modules/cjs/loader:981:27)\n    at Module.require (node:internal/modules/cjs/loader:1231:19)\n    at require (node:internal/modules/helpers:177:18)\n    at Object.<anonymous> (/tmp/script.js:7:12)\n    at Module._compile (node:internal/modules/cjs/loader:1364:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1422:10)\n    at Module.load (node:internal/modules/cjs/loader:1203:32)\n    at Module._load (node:internal/modules/cjs/loader:1019:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12) {\n  code: 'MODULE_NOT_FOUND',\n  requireStack: [ '/tmp/script.js' ]\n}\n\nNode.js v18.20.8\n",
+  "failure_class": "pbt_harness_error",
+  "extra": {
+    "reason_code": "harness_error",
+    "witness": null,
+    "backend": "pbt",
+    "reflect_trace": [
+      {
+        "round": 1,
+        "reason_code": "harness_error",
+        "key_domain": null,
+        "segment_domain": [
+          "../",
+          "..\\"
+        ],
+        "value_domain": null
+      }
+    ],
+    "reflect_rounds": 1
+  }
+}

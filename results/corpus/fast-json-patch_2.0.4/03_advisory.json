@@ -1,0 +1,5 @@
+{
+  "cve_id": "fast-json-patch_2.0.4",
+  "package": "fast-json-patch",
+  "vuln_type": "prototype_pollution"
+}

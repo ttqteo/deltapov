@@ -1,0 +1,31 @@
+## PyPI Z3 SAT-census — class-pollution analog (mirror of npm bounded census)
+
+### pydash (CVE-2023-26145)
+    vulnerable : SAT=True  gateways=['__class__']
+    patched    : guard-blocks-dunder=True  SAT=False  (expect UNSAT)
+    differential closes the gadget class: True
+
+### mesop (CVE-2025-30358)
+    vulnerable : SAT=True  gateways=['__class__']
+    patched    : guard-blocks-dunder=True  SAT=False  (expect UNSAT)
+    differential closes the gadget class: True
+
+### deepdiff (CVE-2025-58367)
+    vulnerable : SAT=True  gateways=['__repr__', '__str__']
+    patched    : guard-blocks-dunder=True  SAT=False  (expect UNSAT)
+    differential closes the gadget class: True
+
+TOTAL: 3/3 vulnerable-SAT ; 3/3 patched-UNSAT (guard closes class)
+DISTINCT GATEWAY MODELS (pooled): 3
+    gateway='__class__'    x2
+    gateway='__repr__'     x1
+    gateway='__str__'      x1
+
+all 3 models are dunders (structural) -> bounded, universal at the
+language level; compare npm bounded = 4 distinct models. Small exploit space
+in both ecosystems == the guard-delta is extractable but redundant (transfer).
+
+[grounding] which dunder is reachable per package is empirical (witness/probe),
+not solved by Z3; this census corroborates the 3-arm result, it does not replace it.
+
+[written] <REPO>\deltapov\pypi_pipeline\results\pypi_sat_census.json

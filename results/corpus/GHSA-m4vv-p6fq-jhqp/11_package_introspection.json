@@ -1,0 +1,22 @@
+{
+  "package": "@vivaxy/here",
+  "version": "3.1.0",
+  "main": null,
+  "types": null,
+  "description": "local static server",
+  "keywords": [
+    "server",
+    "static server",
+    "local server",
+    "vivaxy",
+    "tool",
+    "web",
+    "reload"
+  ],
+  "exports": null,
+  "bin": {
+    "here": "./index.js"
+  },
+  "readme_excerpt": "# SERVE-*HERE*\n\n![here](./assets/images/here.jpg)\n\n[![Build Status][travis-image]][travis-url]\n[![NPM Version][npm-version-image]][npm-url]\n[![NPM Downloads][npm-downloads-image]][npm-url]\n[![MIT License][license-image]][license-url]\n[![Dependency Status][david-image]][david-url]\n\nlocal static server\n\neverything start from `here`\n\n## FEATURE\n\n- look up available port automatically, which means multiple instances without specifying port\n\n- custom routes by scripting `here.js`\n\n- live reload\n\n- support https\n\n- add ip address to your server, which makes your server available to other devices\n\n- resolve get, post... every method into local files, for ajax\n\n- respond files without extension as `application/json` for ajax\n\n- open default browser after server launched\n\n- when the server is on, press `enter` will open the browser\n\n## INSTALLATION\n\n`[sudo] npm install -g serve-here`\n\n## USAGE\n\nIn your local folder, type `here` and it goes\\!\n\n## ADVANCED USAGE\n\n#### specify port to 8888\n\n`here -p 8888`\n\nor\n\n`here --port 8888`\n\ndefault port is 3000\n\n#### switch protocol to https\n\n`here -S`\n\nor\n\n`here --ssl`\n\n#### specify server root directory\n\n`here -d test`\n\nor\n\n`here --directory test`\n\ndefault directory is `./`\n\n#### watch file changes, once files changed, reload pages\n\n`here -w 3`\n\nor\n\n`here --watch`\n\ndefault interval is 0 second\n\nrecommend to set reload interval to page reload time\n\n#### do not open the browser\n\n`here -s`\n\nor\n\n`here --silent`\n\n#### output log\n\n`here -l`\n\nor\n\n`here --log 0`\n\n#### middleware support\n\nwrite `here.js` in server base directory\n\n```\nlet db = {\n    tobi: {\n        name: 'tobi',\n        age: 21\n    },\n    loki: {\n        name: 'loki',\n        age: 26\n    },\n    jane: {\n        name: 'jane',\n        age: 18\n    }\n};\n\nmodule.exports = [\n    {\n        method: 'get',\n        path: '/pets',\n        data () {\n            let names = Object.keys(db);\n            return names.map((name) => {\n                return db[name];\n            });\n        }",
+  "shape": "cli"
+}

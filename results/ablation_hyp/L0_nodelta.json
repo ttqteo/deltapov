@@ -1,0 +1,222 @@
+[
+  {
+    "cve": "CVE-2018-16472",
+    "pkg": "cached-path-relative",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 6.91
+  },
+  {
+    "cve": "CVE-2018-16492",
+    "pkg": "extend",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 4.11
+  },
+  {
+    "cve": "CVE-2018-3719",
+    "pkg": "mixin-deep",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.5
+  },
+  {
+    "cve": "CVE-2018-3723",
+    "pkg": "defaults-deep",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.5
+  },
+  {
+    "cve": "CVE-2018-3728",
+    "pkg": "hoek",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 7.47
+  },
+  {
+    "cve": "CVE-2018-3750",
+    "pkg": "deep-extend",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.51
+  },
+  {
+    "cve": "CVE-2018-3752",
+    "pkg": "merge-options",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.44
+  },
+  {
+    "cve": "CVE-2019-10744",
+    "pkg": "lodash",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.25
+  },
+  {
+    "cve": "CVE-2019-10745",
+    "pkg": "assign-deep",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.59
+  },
+  {
+    "cve": "CVE-2019-10746",
+    "pkg": "mixin-deep",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.2
+  },
+  {
+    "cve": "CVE-2019-10750",
+    "pkg": "deeply",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.47
+  },
+  {
+    "cve": "CVE-2019-10793",
+    "pkg": "dot-object",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.39
+  },
+  {
+    "cve": "CVE-2020-15256",
+    "pkg": "object-path",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 4.06
+  },
+  {
+    "cve": "CVE-2020-24939",
+    "pkg": "supermixer",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 7.47
+  },
+  {
+    "cve": "CVE-2020-28267",
+    "pkg": "@strikeentco/set",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.5
+  },
+  {
+    "cve": "CVE-2020-28268",
+    "pkg": "controlled-merge",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.53
+  },
+  {
+    "cve": "CVE-2020-28271",
+    "pkg": "deephas",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 3.78
+  },
+  {
+    "cve": "CVE-2020-28272",
+    "pkg": "keyget",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 7.58
+  },
+  {
+    "cve": "CVE-2020-28273",
+    "pkg": "set-in",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain",
+    "t_s": 3.98
+  },
+  {
+    "cve": "CVE-2020-28281",
+    "pkg": "set-object-value",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch",
+    "t_s": 7.8
+  }
+]

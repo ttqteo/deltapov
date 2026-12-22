@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TaintSignature (enriched, manual fill)",
+  "description": "Manual extraction baseline for Milestone 1 — fill from patch.diff + advisory.json. Use null for fields that cannot be determined even by a human reader; use the string \"ambiguous\" if the patch hints at multiple possibilities.",
+  "type": "object",
+  "required": ["entry_id", "level_estimate", "sigma", "pi", "delta", "neg_san", "trigger_mode", "notes"],
+  "properties": {
+    "entry_id": {
+      "type": "string",
+      "description": "Match the dataset entry directory name (e.g. CVE-2019-10744)"
+    },
+    "level_estimate": {
+      "type": "string",
+      "enum": ["L1", "L2", "L3"],
+      "description": "Estimated completeness level after manual extraction. L1 = all 4 components filled with concrete values; L2 = pi is null; L3 = sigma is also null."
+    },
+    "sigma": {
+      "type": ["object", "null"],
+      "description": "Source set. null only if package surface itself ambiguous (L3 case).",
+      "properties": {
+        "export_path": {
+          "type": ["string", "null"],
+          "description": "Dotted path from package root to vulnerable function. e.g. \"lodash.defaultsDeep\" or \"algoliasearch.helper.merge\"."
+        },
+        "param_path": {
+          "type": ["string", "null"],
+          "description": "Access path inside the param that carries taint. e.g. \"args[0]\" for whole arg, \"args[0].__proto__.x\" for nested."
+        },
+        "param_index": {
+          "type": ["integer", "null"]
+        },
+        "param_type": {
+          "type": ["string", "null"],
+          "enum": ["string", "object", "array", "function", "buffer", null]
+        }
+      }
+    },
+    "pi": {
+      "type": ["array", "null"],
+      "description": "Taint path: ordered list of function names source -> sink. null if cannot reconstruct from patch + reading code in <30 min.",
+      "items": { "type": "string" }
+    },
+    "delta": {
+      "type": "object",
+      "description": "Differential signal extracted from patch hunk.",
+      "properties": {
+        "hunk_file": { "type": "string" },
+        "hunk_line_range": { "type": "string" },
+        "change_kind": {
+          "type": "string",
+          "enum": ["add_guard", "replace_unsafe_op", "remove_call", "rename_api", "other"]
+        },
+        "summary": { "type": "string", "description": "One-line description of what the patch does." }
+      }
+    },
+    "neg_san": {
+      "type": "object",
+      "description": "Missing sanitizer characterization.",
+      "properties": {
+        "check_desc": { "type": "string", "description": "What check the patch added, negated." },
+        "input_format": {
+          "type": "string",
+          "enum": ["literal", "json_parsed", "url_encoded", "form_data", "query_string", "unknown"]
+        },
+        "bypass_class": {
+          "type": "string",
+          "enum": ["string_eq", "structural", "regex", "type_check", "value_range", "unknown"]
+        }
+      }
+    },
+    "trigger_mode": {
+      "type": "string",
+      "enum": ["sync_call", "http_request", "event", "file_io", "cli"],
+      "description": "Execution context required to reach sink. Treat as Sigma metadata per method.md §2.1.3 (b)."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Free text: ambiguities encountered, fields that could not be filled and why, candidate ground-truth payload if known."
+    }
+  }
+}

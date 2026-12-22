@@ -1,0 +1,126 @@
+{
+  "predictor": "extractable closed package-independent trigger alphabet -> bounded",
+  "evaluable_n": 41,
+  "confusion": {
+    "tp": 32,
+    "fp": 0,
+    "tn": 2,
+    "fn": 7
+  },
+  "metrics": {
+    "precision_bounded": 1.0,
+    "recall_bounded": 0.821,
+    "specificity": 1.0,
+    "f1": 0.901,
+    "balanced_acc": 0.91
+  },
+  "cmdinj_reached": {
+    "bounded_exceptions": 7,
+    "unbounded_confirmed": 2,
+    "cases": [
+      {
+        "cve": "CVE-2018-3772",
+        "pkg": "whereis",
+        "gt": "bounded",
+        "blind": true,
+        "delta": true
+      },
+      {
+        "cve": "CVE-2019-10807",
+        "pkg": "blamer",
+        "gt": "unbounded",
+        "blind": false,
+        "delta": false
+      },
+      {
+        "cve": "CVE-2017-16042",
+        "pkg": "growl",
+        "gt": "bounded",
+        "blind": true,
+        "delta": true
+      },
+      {
+        "cve": "CVE-2020-7631",
+        "pkg": "diskusage-ng",
+        "gt": "bounded",
+        "blind": true,
+        "delta": true
+      },
+      {
+        "cve": "CVE-2020-7730",
+        "pkg": "bestzip",
+        "gt": "unbounded",
+        "blind": false,
+        "delta": false
+      },
+      {
+        "cve": "CVE-2020-7795",
+        "pkg": "get-npm-package-version",
+        "gt": "bounded",
+        "blind": false,
+        "delta": true
+      },
+      {
+        "cve": "CVE-2021-23360",
+        "pkg": "killport",
+        "gt": "bounded",
+        "blind": true,
+        "delta": true
+      },
+      {
+        "cve": "CVE-2014-9682",
+        "pkg": "dns-sync",
+        "gt": "bounded",
+        "blind": true,
+        "delta": true
+      },
+      {
+        "cve": "CVE-2021-23363",
+        "pkg": "kill-by-port",
+        "gt": "bounded",
+        "blind": true,
+        "delta": false
+      }
+    ]
+  },
+  "leave_one_class_out": [
+    {
+      "held_out_class": "proto-pollution",
+      "extractable": true,
+      "models": 3,
+      "predicted": "bounded",
+      "class_gt": "bounded",
+      "correct": true
+    },
+    {
+      "held_out_class": "path-traversal",
+      "extractable": true,
+      "models": 1,
+      "predicted": "bounded",
+      "class_gt": "bounded",
+      "correct": true
+    },
+    {
+      "held_out_class": "class-pollution",
+      "extractable": true,
+      "models": 13,
+      "predicted": "bounded",
+      "class_gt": "bounded",
+      "correct": true
+    },
+    {
+      "held_out_class": "command-injection",
+      "extractable": false,
+      "models": null,
+      "predicted": "unbounded",
+      "class_gt": "unbounded",
+      "correct": true
+    }
+  ],
+  "threshold_robustness": "boundary is a QUALITATIVE gap, not a numeric cut: bounded classes have 1..13 package-independent models; command injection has no extractable constraint (infinite/undefined). Any threshold in [3, inf) yields the same partition -> insensitive to theta.",
+  "censored_excluded": {
+    "proto_path_callshape": 29,
+    "cmdinj_localization": 13,
+    "note": "not payload-observable; cannot validate payload-boundedness"
+  }
+}

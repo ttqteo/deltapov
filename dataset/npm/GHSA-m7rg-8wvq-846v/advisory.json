@@ -1,0 +1,17 @@
+{
+  "entry_id": "nestie_1.0.0",
+  "cve_id": "nestie_1.0.0",
+  "package": "nestie",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/lukeed/nestie/commit/c571c77928ecd7f256a935c7c3860f33dac4653f",
+  "version": "1.0.0",
+  "ghsa_id": "GHSA-m7rg-8wvq-846v",
+  "fixed_version": "1.0.2",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-NESTIE-1300518",
+    "https://github.com/advisories/GHSA-m7rg-8wvq-846v"
+  ]
+}

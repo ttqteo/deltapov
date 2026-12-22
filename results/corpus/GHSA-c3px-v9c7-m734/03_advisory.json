@@ -1,0 +1,5 @@
+{
+  "cve_id": "mithril_1.0.0",
+  "package": "mithril",
+  "vuln_type": "prototype_pollution"
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "CVE-2019-10776",
+    "pkg": "scp",
+    "cwe": "CWE-77",
+    "sigma": 14,
+    "pi": 0,
+    "delta": 0,
+    "diag": "pre,post",
+    "reason": "vuln_extract_miss",
+    "pi_sample": null
+  },
+  {
+    "id": "CVE-2018-16461",
+    "pkg": "libnmap",
+    "cwe": "CWE-77",
+    "sigma": 28,
+    "pi": 0,
+    "delta": 0,
+    "diag": "pre,post",
+    "reason": "vuln_extract_miss",
+    "pi_sample": null
+  }
+]

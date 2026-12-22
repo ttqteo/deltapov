@@ -1,0 +1,9 @@
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2018-3733          crud-file-server   path-traversal   True     ok    confirmed
+
+## Ablation L_route_llm — per-class (repeat=2)
+- path-traversal: success 1/1  ·  deterministic 1/1
+
+[written] results\ablation\L_route_llm.json

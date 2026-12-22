@@ -1,0 +1,10 @@
+{
+  "exit_code": -1,
+  "duration_s": 0.0,
+  "timed_out": false,
+  "stdout_bytes": 0,
+  "stderr_bytes": 64,
+  "stdout_tail": "",
+  "stderr_tail": "llm_error: empty completion content from openai/gpt-oss-20b:free",
+  "attempt": 1
+}

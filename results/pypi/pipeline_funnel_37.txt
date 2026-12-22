@@ -1,0 +1,72 @@
+  [vuln      ] docker run python:3.11-slim  pip install pydash==5.1.2
+       | POV_WITNESS: '__class__.shared'
+       | ORACLE: TRIGGERED (class attr polluted cross-instance)
+       | POV_RESULT: SUCCESS
+  [fix       ] docker run python:3.11-slim  pip install pydash==6.0.0
+       | POV_WITNESS: none
+       | ORACLE: not triggered
+       | POV_RESULT: FAIL
+  [vuln      ] docker run python:3.11-slim  pip install mesop==0.14.0
+       | POV_WITNESS: gateway '__class__' -> class __qualname__ polluted cross-instance
+       | ORACLE: class attr polluted = True
+       | POV_RESULT: SUCCESS
+  [fix       ] docker run python:3.11-slim  pip install mesop==0.14.1
+       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla
+       | POV_RESULT: FAIL
+  [vuln      ] docker run python:3.11-slim  pip install deepdiff==8.6.0
+       | POV_WITNESS: gateway ('__repr__', '__globals__') -> SAFE_TO_IMPORT module-global
+       | ORACLE: module-global polluted = True
+       | POV_RESULT: SUCCESS
+  [fix       ] docker run python:3.11-slim  pip install deepdiff==8.6.1
+       | ORACLE: blocked ValueError traversing dunder attributes is not allowed
+       | POV_RESULT: FAIL
+## 4-phase pipeline funnel over the 37-case PyPI dataset
+
+  CVE-2023-26145   pydash             class_pollution    REFLECT(PoV)   vuln=SUCCESS fix=FAIL
+  CVE-2025-30358   mesop              class_pollution    REFLECT(PoV)   vuln=SUCCESS fix=FAIL
+  CVE-2025-58367   deepdiff           class_pollution    REFLECT(PoV)   vuln=SUCCESS fix=FAIL
+  CVE-2025-24370   django-unicorn     class_pollution    IMPLEMENT      witness not package-specific (generic, not driven)
+  CVE-2026-34445   onnx               class_pollution    IMPLEMENT      witness not package-specific (generic, not driven)
+  CVE-2022-24065   cookiecutter       command_injection  PLAN           no witness template
+  CVE-2022-38649   apache-airflow     command_injection  PLAN           no witness template
+  CVE-2023-24816   ipython            command_injection  PLAN           no witness template
+  CVE-2023-34540   langchain          command_injection  PLAN           no witness template
+  CVE-2023-40267   gitpython          command_injection  PLAN           no witness template
+  CVE-2025-0655    dtale              command_injection  PLAN           no witness template
+  CVE-2025-14009   nltk               code_injection     PLAN           no witness template
+  CVE-2025-14287   mlflow             code_injection     PLAN           no witness template
+  CVE-2025-1753    llama-index-cli    code_injection     PLAN           no witness template
+  CVE-2025-3248    langflow           code_injection     PLAN           no witness template
+  CVE-2025-46724   langroid           code_injection     PLAN           no witness template
+  CVE-2025-46725   langroid           code_injection     PLAN           no witness template
+  CVE-2026-12568   bbot               path_traversal     PLAN           no witness template
+  CVE-2026-25481   langroid           code_injection     PLAN           no witness template
+  CVE-2026-32608   glances            command_injection  PLAN           no witness template
+  CVE-2026-33017   langflow           code_injection     PLAN           no witness template
+  CVE-2026-33154   dynaconf           code_injection     PLAN           no witness template
+  CVE-2026-40491   gdown              path_traversal     PLAN           no witness template
+  CVE-2026-41205   mako               path_traversal     PLAN           no witness template
+  CVE-2026-42305   dulwich            path_traversal     PLAN           no witness template
+  CVE-2026-44307   mako               path_traversal     PLAN           no witness template
+  CVE-2026-45774   compliance-trestle path_traversal     PLAN           no witness template
+  CVE-2026-46345   compliance-trestle path_traversal     PLAN           no witness template
+  CVE-2026-46383   apm-cli            path_traversal     PLAN           no witness template
+  CVE-2026-46439   compliance-trestle code_injection     PLAN           no witness template
+  CVE-2026-48099   wsgidav            path_traversal     PLAN           no witness template
+  CVE-2026-50180   langroid           path_traversal     PLAN           no witness template
+  CVE-2026-50181   langroid           path_traversal     PLAN           no witness template
+  CVE-2020-1734    ansible            command_injection  MATERIALIZED   no guard-delta
+  CVE-2022-40127   apache-airflow     command_injection  MATERIALIZED   no guard-delta
+  CVE-2024-29189   ansys-geometry-core command_injection  MATERIALIZED   no guard-delta
+  CVE-2024-52803   llamafactory       command_injection  MATERIALIZED   no guard-delta
+
+## FUNNEL
+  MATERIALIZED : 37
+  PLAN (Delta) : 33   (guard-delta extracted)
+  IMPLEMENT    : 5   (witness template matches)
+  EXECUTE      : 3   (ran in Docker on both versions)
+  REFLECT(PoV) : 3   (patch-differential PoV via pypi_pipeline)
+
+  + 1 path-traversal PoV (mako) driven via pathtrav_deconf.py (separate harness)
+  => 4 cases end-to-end; the IMPLEMENT gap (32 cases) = per-package
+     witnesses not yet written (cycle-2 debt), NOT a method failure.

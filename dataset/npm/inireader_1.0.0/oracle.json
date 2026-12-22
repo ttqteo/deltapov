@@ -1,0 +1,4 @@
+{
+  "sink": "lib/inireadercore.js:310:60",
+  "source": "SecBench.js per-package package.json"
+}

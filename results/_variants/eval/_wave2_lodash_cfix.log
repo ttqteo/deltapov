@@ -1,0 +1,12 @@
+START lodash C-fix verify Mon Jul  6 11:08:07 SEAST 2026
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2018-16487         lodash             proto-pollution  False          no_witness_in_domain
+CVE-2018-3721          lodash             proto-pollution  True           confirmed
+
+## Ablation L0 — per-class (repeat=1)
+- proto-pollution: success 1/2
+
+[written] results\eval\L0.json
+=== done Mon Jul  6 11:08:18 SEAST 2026 ===

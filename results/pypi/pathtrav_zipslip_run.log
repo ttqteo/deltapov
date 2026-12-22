@@ -1,0 +1,19 @@
+CVE-2017-0359    diffoscope       vuln=no_callable   -> no_callable
+CVE-2021-3281    django           vuln=escape        -> escapes_both
+CVE-2022-23530   guarddog         vuln=import_error  -> import_error
+CVE-2022-23531   guarddog         vuln=import_error  -> import_error
+CVE-2025-8917    clearml          vuln=escape        -> escapes_both
+CVE-2026-22871   guarddog         vuln=no_callable   -> no_callable
+CVE-2026-23949   jaraco.context   vuln=no_escape     -> no_escape
+CVE-2026-27641   flask-reuploaded vuln=no_callable   -> no_callable
+CVE-2026-27905   bentoml          vuln=no_escape     -> no_escape
+CVE-2026-29780   eml-parser       vuln=no_callable   -> no_callable
+CVE-2026-29790   dbt-common       vuln=escape        -> escapes_both
+CVE-2026-40258   gramps-webapi    vuln=import_error  -> import_error
+CVE-2026-40491   gdown            vuln=escape        -> reproduced
+CVE-2026-46383   apm-cli          vuln=no_callable   -> no_callable
+CVE-2026-50180   langroid         -> no_entry_or_version
+
+Reproduced 1/15. Funnel: {'no_callable': 5, 'escapes_both': 3, 'import_error': 3, 'no_escape': 2, 'reproduced': 1, 'no_entry_or_version': 1}
+[written] <REPO>\deltapov\results\pypi\pathtrav_zipslip.md
+EXIT 0

@@ -1,0 +1,24 @@
+{
+  "package": "nestie",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "index.d.ts",
+  "description": "A tiny (211B) and fast utility to expand a flattened object",
+  "keywords": [
+    "keys",
+    "expand",
+    "unflatten",
+    "object",
+    "nested"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": null,
+  "readme_excerpt": "# nestie [![CI](https://github.com/lukeed/nestie/workflows/CI/badge.svg)](https://github.com/lukeed/nestie/actions) [![codecov](https://badgen.now.sh/codecov/c/github/lukeed/nestie)](https://codecov.io/gh/lukeed/nestie)\n\n> A tiny (211B) and [fast](#benchmarks) utility to expand a flattened object\n\nThis module expands an Object who's keys are delimited/condensed representatives of multiple levels.\n\nBy default, the `.` character is used as a delimiter. This is customizable. <br>Keys are split using the delimiter, each signifying a new level/depth.\n\n\n## Install\n\n```\n$ npm install --save nestie\n```\n\n\n## Usage\n\n> Please see [Keys](#keys) for pathing options\n\n```js\nimport { nestie } from 'nestie';\n\nnestie({\n  'a': 'hi',\n  'b.b.0': 'foo',\n  'b.b.1': '',\n  'b.b.3': 'bar',\n  'b.d': 'hello',\n  'b.e.a': 'yo',\n  'b.e.b': null,\n  'b.e.c': 'sup',\n  'b.e.d': 0,\n  'b.e.f.0.foo': 123,\n  'b.e.f.0.bar': 123,\n  'b.e.f.1.foo': 465,\n  'b.e.f.1.bar': 456,\n  'c': 'world'\n});\n//=> {\n//=>   a: 'hi',\n//=>   b: {\n//=>     b: ['foo', '', , 'bar'],\n//=>     d: 'hello',\n//=>     e: {\n//=>       a: 'yo',\n//=>       b: null,\n//=>       c: 'sup',\n//=>       d: 0,\n//=>       f: [\n//=>         { foo: 123, bar: 123 },\n//=>         { foo: 465, bar: 456 },\n//=>       ]\n//=>     }\n//=>   },\n//=>   c: 'world'\n//=> }\n```\n\n## Keys\n\nHere are additional examples using different key-notation combinations in order represent different Array/Object structures.\n\n```js\nnestie({\n  'hello.there': 123,\n  'hello.world': 456,\n});\n//=> {\n//=>   hello: {\n//=>     there: 123,\n//=>     world: 456\n//=>   }\n//=> }\n\nnestie({\n  'foo.0.bar': 1,\n  'foo.1': 'hello',\n  'foo.2.bar': 3,\n});\n//=> {\n//=>   foo: [\n//=>     { bar: 1 },\n//=>     'hello',\n//=>     { bar: 3 }\n//=>   ]\n//=> }\n\nnestie({\n  '0.0': 'foo',\n  '0.1': 'bar',\n  '1.foo.bar': 123,\n  '1.foo.baz.0': 4,\n  '1.foo.baz.1': 5,\n  '1.foo.baz.2': 6,\n  '1.hello': 'world',\n  '2': 'howdy'\n});\n//=> [\n//=>   ['foo', 'bar'],\n//=>   {\n//=>     foo: {\n//=>       bar: 123,\n//=>       baz:",
+  "shape": "library"
+}

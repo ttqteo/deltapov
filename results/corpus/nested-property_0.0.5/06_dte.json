@@ -1,0 +1,69 @@
+{
+  "cwe": "CWE-1321",
+  "sigma_count": 17,
+  "pi_count": 0,
+  "delta_count": 13,
+  "signature": {
+    "cve_id": "nested-property_0.0.5",
+    "cwe": "CWE-1321",
+    "package": "nested-property",
+    "sigma": [
+      "currentObject",
+      "currentProperty",
+      "object",
+      "property",
+      "segments",
+      "index",
+      "options",
+      "value",
+      "objectInPath",
+      "path",
+      "callback",
+      "p1",
+      "p2",
+      "p3",
+      "p0",
+      "p4",
+      "p5"
+    ],
+    "pi": [],
+    "delta": [
+      "constructor(params) {",
+      "if (currentObject === Reflect.getPrototypeOf({})) {",
+      "throw new ObjectPrototypeMutationError(\"Attempting to mutate Object.prototype\");",
+      "if (err instanceof ObjectPrototypeMutationError) {",
+      "// rethrow",
+      "throw err;",
+      "describe(\"When setting a property on an object's prototype\", () => {",
+      "sut.set(newObj, \"__proto__.a\", 1);",
+      "it(\"Then mutates the prototype\", function () {",
+      "expect(protoObj.hasOwnProperty(\"a\")).to.be.true;",
+      "describe(\"When setting a property on Object.prototype\", () => {",
+      "sut.set(newObj, \"__proto__.a\", 1);",
+      "}).to.throw(sut.ObjectPrototypeMutationError);"
+    ],
+    "not_san": [
+      "constructor(params) {",
+      "if (currentObject === Reflect.getPrototypeOf({})) {",
+      "throw new ObjectPrototypeMutationError(\"Attempting to mutate Object.prototype\");",
+      "if (err instanceof ObjectPrototypeMutationError) {",
+      "// rethrow",
+      "throw err;",
+      "describe(\"When setting a property on an object's prototype\", () => {",
+      "sut.set(newObj, \"__proto__.a\", 1);",
+      "it(\"Then mutates the prototype\", function () {",
+      "expect(protoObj.hasOwnProperty(\"a\")).to.be.true;",
+      "describe(\"When setting a property on Object.prototype\", () => {",
+      "sut.set(newObj, \"__proto__.a\", 1);",
+      "}).to.throw(sut.ObjectPrototypeMutationError);"
+    ],
+    "function_hints": [
+      "set"
+    ],
+    "patch_functions": [
+      "module.exports = {",
+      "function setNestedProperty(object, property, value) {"
+    ],
+    "diagnostics": {}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "package": "nestie",
+  "version": "1.0.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:nestie-1.0.0"
+}

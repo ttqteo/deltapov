@@ -1,0 +1,27 @@
+cve	package	vuln_type	cat	guard_delta_evidence
+CVE-2024-52803	llamafactory	command_injection	A	Popen arg-list replaces shell string (sink hardening, no value-guard)
+CVE-2025-14287	mlflow	code_injection	A	subprocess.run arg-list + check=True replaces shell (sink hardening)
+CVE-2022-24065	cookiecutter	command_injection	B	prepend "--" arg separator (blocks option injection; not a payload)
+CVE-2022-38649	apache-airflow	command_injection	B	raise RuntimeError on unvalidated executable param
+CVE-2022-40127	apache-airflow	command_injection	B	template-field exec restricted; guard rejects, not invertible
+CVE-2023-24816	ipython	command_injection	B	untrusted-directory startup-file guard (blocks, no trigger)
+CVE-2023-34540	langchain	command_injection	B	raise ImportError gate on jira tool exec
+CVE-2023-40267	gitpython	command_injection	B	allow_unsafe_options denylist (check_unsafe_options)
+CVE-2025-0655	dtale	command_injection	B	raise ValueError denylist of enable_custom_filters property
+CVE-2026-32608	glances	command_injection	B	sanitize Mustache values, block shell operators before exec
+CVE-2025-14009	nltk	code_injection	B	zip-slip absolute/traversal/symlink checks (blocks paths)
+CVE-2025-1753	llama-index-cli	code_injection	B	shlex.quote(path) sanitizer (escapes, not a trigger)
+CVE-2025-3248	langflow	code_injection	B	auth gate (CurrentActiveUser) on validate/code endpoint
+CVE-2026-25481	langroid	code_injection	B	AST sandbox: dunder/private denylist + WHITELISTED_DF_METHODS allowlist
+CVE-2026-33017	langflow	code_injection	B	access control: public flows execute stored def only
+CVE-2026-33154	dynaconf	code_injection	B	isinstance(result,(dict,list)) type guard on dotted-path
+CVE-2026-46439	compliance-trestle	code_injection	B	block recursive Jinja re-evaluation of untrusted data (SSTI)
+CVE-2020-1734	ansible	command_injection	N	doc-only: recommend quote filter; Popen shell=True kept intentional
+CVE-2024-29189	ansys-geometry-core	command_injection	N	nosec B404 suppression; input declared library-controlled
+CVE-2025-46724	langroid	code_injection	N	doc-only: "always sanitize user input" warning, no code guard
+CVE-2025-46725	langroid	code_injection	N	doc-only: sanitize/sandbox warning, no code guard
+# tally: A=2 (sink hardening) B=15 (value-guard, not invertible) C=0 (Delta usable as trigger) N=4 (doc-only/nosec, no code guard-delta)
+# C=0 mirrors npm command-injection (0/28 Delta-usable): the unbounded regime's guard-delta is
+# necessary but not extractable into a usable trigger -- the crossed boundary transfers to PyPI.
+# CAVEAT: patch-reading taxonomy (human judgment), not execution-grounded; N cases are weak dataset
+# entries (fix is documentation). Representable injection cases = 17 (A+B); 0 yield a usable trigger.

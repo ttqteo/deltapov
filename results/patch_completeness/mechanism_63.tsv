@@ -1,0 +1,64 @@
+entry	pkg	cls	mech	prior	fixed_version	version	files	evidence
+arpping_2.0.0	arpping	cmd	api-substitution	lean-COMPLETE	3.0.0	2.0.0	index.js	exec -> execFile('ping',[...]) (hand)
+CVE-2014-9682	dns-sync	cmd	guard-validate	CANDIDATE	0.1.3	0.1.0	lib/dns-sync.js	validation/guard touched: if (!isValidHostName(hostname)) { | return null;
+CVE-2017-16029	hostr	path	guard-sanitize	CANDIDATE	2.3.6	2.0.0	lib/routes/statics.js	path sanitizer inserted: resourcePathname = resourcePathname.replace(/\/\.\./, "").replace(/\.\.\//, "");
+CVE-2017-16034	pidusage	cmd	guard-validate	CANDIDATE	1.1.5	1.0.0	lib/stats.js	validation/guard touched: if(err) { | if(err) {
+CVE-2017-16042	growl	cmd	api-substitution	lean-COMPLETE	1.10.0	1.9.0	lib/growl.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+CVE-2017-16083	node-simple-router	path	guard-sanitize	CANDIDATE	0.10.1	0.10.0	lib/router.js	path sanitizer inserted: if (full_path.indexOf('..') !== -1) {
+CVE-2018-13797	macaddress	cmd	api-substitution	lean-COMPLETE	0.2.9	0.2.8	lib/linux.js;lib/unix.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+CVE-2018-16461	libnmap	cmd	api-substitution	lean-COMPLETE	0.4.16	0.4.11	lib/classes/tools.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+CVE-2018-16462	diskstats	cmd	guard-validate	CANDIDATE	2.0.1	0.0.2	index.js;test.js	validation/guard touched: if (getAllFiles(opts.directory).length === 0) {
+CVE-2018-16485	m-server	path	guard-validate	CANDIDATE	1.4.2	1.4.0	lib/index.js;lib/utils.js	validation/guard touched: if(!utils.allowPath(requestPath, rootPath)){
+CVE-2018-16492	extend	proto	guard-blocklist	CANDIDATE	1.0.1	3.0.1	index.js;test/index.js	key blocklist inserted: // If name is '__proto__', and Object.defineProperty is available, define __proto__ as an own property on target | if (defineProperty && options.name === '__proto__') {
+CVE-2018-3715	glance	path	guard-validate	CANDIDATE	3.0.4	3.0.0	index.js	validation guard inserted: if (request.fullPath.slice(0, self.dir.length) !== self.dir) {
+CVE-2018-3719	mixin-deep	proto	guard-blocklist	CANDIDATE	1.3.1	1.3.0	index.js	key blocklist inserted: if (key === '__proto__') {
+CVE-2018-3723	defaults-deep	proto	guard-blocklist	CANDIDATE	0.2.4	0.2.0	index.js	key blocklist inserted: if (key === '__proto__') {
+CVE-2018-3728	hoek	proto	guard-blocklist	CANDIDATE	5.0.3	5.0.0	lib/index.js;test/index.js	key blocklist inserted: if (key === '__proto__') { | it('skips __proto__', () => {
+CVE-2018-3733	crud-file-server	path	guard-sanitize	CANDIDATE	0.9.0	0.7.0	crud-file-server.js	path sanitizer inserted: while(url.indexOf('..') >= 0) { url = url.replace('..', ''); }
+CVE-2018-3750	deep-extend	proto	other	UNKNOWN	0.5.1	0.5.0	lib/deep-extend.js	only Buffer.alloc DoS fix, no proto guard in diff (hand)
+CVE-2018-3752	merge-options	proto	guard-validate	CANDIDATE	1.0.1	1.0.0	index.js;test/prototype-pollution.js	validation/guard touched: if (key in merged && merged[key] !== Object.getPrototypeOf(merged)) {
+CVE-2018-3757	pdf-image	cmd	api-substitution	lean-COMPLETE	2.0.1	1.0.5	index.js;tests/test-main.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+CVE-2018-3772	whereis	cmd	api-substitution	lean-COMPLETE	0.4.1	0.4.0	index.js;test.js	cp.exec -> cp.execFile (hand)
+CVE-2019-10744	lodash	proto	guard-blocklist	CANDIDATE	4.17.12	4.17.10	lodash.js	key blocklist inserted: * Gets the value at `key`, unless `key` is "__proto__" or "constructor". | if (key === 'constructor' && typeof object[key] === 'function') {
+CVE-2019-10745	assign-deep	proto	guard-blocklist	CANDIDATE	1.0.1	1.0.0	index.js	key blocklist inserted: return key !== '__proto__' && key !== 'constructor' && key !== 'prototype';
+CVE-2019-10750	deeply	proto	guard-validate	CANDIDATE	3.1.0	3.0.0	adapters/object.js;flags.js	validation/guard touched: if (context.allowDangerousObjectKeys !== behaviors.allowDangerousObjectKeys && isUnsafeKey(key)) | else if (pair.allowDangerousObjectKeys)
+CVE-2019-10776	scp	cmd	api-substitution	lean-COMPLETE	0.22.2	0.0.3	src/index.js	utils.run(`git clone ${url}`) -> runWithSpawn('git',[...]) (hand)
+CVE-2019-10783	vboxmanage.js	cmd	guard-validate	CANDIDATE	n/a	1.0.6	index.js	validation/guard touched: if (!isOptionSafe(option)) | throw new Error('An unsafe option was passed to VBoxManage.manage: ' + option);
+CVE-2019-10787	im-resize	cmd	guard-validate	CANDIDATE	n/a	2.3.2	index.js	validation guard inserted: if(/;|&|`|\$|\(|\)|\|\||\||!|>|<|\?|\${/g.test(JSON.stringify(image))) {
+CVE-2019-10788	strider-git	cmd	guard-validate	CANDIDATE	n/a	1.0.3	index.js	validation/guard touched: if(/;|&|`|\$|\(|\)|\|\||\||!|>|<|\?|\${/g.test(JSON.stringify(path))) { | if (e) { return cb(e); }
+CVE-2019-10793	dot-object	proto	guard-validate	CANDIDATE	2.1.3	2.1.2	index.js;src/dot-object.js	validation/guard touched: if (check.length !== parts.length) { | throw Error('Refusing to update blacklisted property ' + path)
+CVE-2019-10807	blamer	cmd	api-substitution	lean-COMPLETE	1.0.1	0.1.13		shell exec sink removed, none re-added
+CVE-2019-5444	serve-here.js	path	guard-validate	CANDIDATE	1.2.0	1.1.0	source/response.js;source/server.js	validation/guard touched: if (HasNullByte || HasPathTraversal) { | if (FilePath === "/") {
+CVE-2020-15123	codecov	cmd	guard-sanitize	CANDIDATE	3.7.1	3.6.4	lib/codecov.js	input rewrite inserted: bowerrc.toString().replace(/\/$/, '') + | bowerrc.toString().replace(/\/$/, '') +
+CVE-2020-24939	supermixer	proto	guard-blocklist	CANDIDATE	1.0.5	1.0.3	src/mixer.js;test/merge.js	key blocklist inserted: if (key === 'constructor' && typeof sourceValue === 'function') return; | if (key == '__proto__') return;
+CVE-2020-28268	controlled-merge	proto	guard-validate	CANDIDATE	1.3.0	1.0.0	index.js	validation guard inserted: if(!allowedAttrs.includes(attr)){
+CVE-2020-28271	deephas	proto	guard-blocklist	CANDIDATE	1.0.7	1.0.5	deepHas.js;poc.js	key blocklist inserted: if (str.indexOf('__proto__') != -1) { | throw "cannot modify prototype property";
+CVE-2020-28272	keyget	proto	guard-validate	CANDIDATE	2.3.0	2.2.0	index.js;test/keyget.spec.js	validation/guard touched: if (usafeProperties.includes(key)) { | throw new Error('Property "' + key + '" is not a valid key');
+CVE-2020-28273	set-in	proto	guard-blocklist	CANDIDATE	2.0.1	1.0.0	index.js;test/index.js	key blocklist inserted: path[index] !== '__proto__', | 'setIn: "__proto__" is disallowed in path due to possible prototype pollution attack.'
+CVE-2020-28490	async-git	cmd	api-substitution	lean-COMPLETE	1.13.2	1.13.1	helpers/spawn/index.js;index.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+CVE-2020-28494	total.js	cmd	guard-validate	CANDIDATE	3.4.7	3.4.6	image.js	validation/guard touched: if (!type || !SUPPORTEDIMAGES[type])
+CVE-2020-28495	total.js	proto	guard-validate	CANDIDATE	3.4.7	3.4.6	utils.js	validation guard inserted: if ((/__proto__|constructor|prototype/).test(a)) | throw new Error('Prototype pollution');
+CVE-2020-6836	hot-formula-parser	cmd	sink-deletion	lean-COMPLETE	3.0.1	3.0.0	src/grammar-parser/grammar-parser.js;test/integration/parsing/function.js	eval/Function sink removed, none re-added
+CVE-2020-7613	clamscan	cmd	api-substitution	lean-COMPLETE	1.3.0	1.2.0	index.js	cp_exec(cmd) -> cp_execfile(prog,[arg]) (hand)
+CVE-2020-7631	diskusage-ng	cmd	api-substitution	lean-COMPLETE	1.0.0	0.2.6	lib/posix.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+CVE-2020-7712	hangersteak	path	guard-sanitize	CANDIDATE	0.2.5	0.2.2	lib/hangersteak.js;test/Files.test.js	path sanitizer inserted: let fileName = decodeURIComponent(req.url) | if (filePath.startsWith(base)) {
+CVE-2020-7730	bestzip	cmd	api-substitution	lean-COMPLETE	2.1.7	2.1.6	lib/bestzip.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+CVE-2020-7786	macfromip	cmd	guard-validate	CANDIDATE	n/a	1.1.1	lib/constats.js;lib/example.js	validation/guard touched: if (err) { | if (!ipAddress || typeof ipAddress !== "string") {
+CVE-2020-7795	get-npm-package-version	cmd	guard-validate	CANDIDATE	1.0.7	1.0.6	index.js	validation guard inserted: if (/[`$&{}[;|]/g.test(packageName) || /[`$&{}[;|]/g.test(registry)) { | return null
+CVE-2020-8116	dot-prop	proto	guard-validate	CANDIDATE	5.1.1	2.0.0	index.js;test.js	validation guard inserted: if (!isValidPath(parts)) { | if (pathArray.length === 0) {
+CVE-2021-23348	portprocesses	cmd	guard-validate	CANDIDATE	1.0.5	1.0.4	cli.js;index.js	validation/guard touched: if (Number.isNaN(portNumber)) { | return;
+CVE-2021-23360	killport	cmd	guard-validate	CANDIDATE	1.0.2	1.0.1	index.js	validation guard inserted: if (!/^\d+$/.test(port)) throw new Error('port must be a number.');
+CVE-2021-23363	kill-by-port	cmd	guard-sanitize	CANDIDATE	0.0.2	0.0.1	index.js	exec kept; port coerced parseInt(port,10) (hand)
+CVE-2021-23433	algoliasearch-helper	proto	guard-blocklist	CANDIDATE	3.6.2	3.6.0	src/functions/merge.js;test/spec/functions/defaultsPure.js	key blocklist inserted: !Object.prototype.hasOwnProperty.call(source, key) || | key === '__proto__'
+CVE-2021-23434	object-path	proto	guard-validate	CANDIDATE	0.11.6	0.11.4	index.js;test.js	validation/guard touched: if (typeof currentPath !== 'string' && typeof currentPath !== 'number') { | }).to.throw('For security reasons')
+CVE-2021-23436	immer	proto	guard-blocklist	CANDIDATE	9.0.6	8.0.0	__tests__/patch.js	immer throws on reserved __proto__/prototype/constructor (hand)
+CVE-2021-23438	mpath	proto	guard-validate	CANDIDATE	0.8.4	0.4.1	lib/index.js	validation guard inserted: if (typeof parts[i] !== 'string' && typeof parts[i] !== 'number') { | throw new TypeError('Each segment of path to `get()` must be a string or number, got ' + typeof parts[i]);
+CVE-2021-23807	jsonpointer	proto	guard-blocklist	CANDIDATE	5.0.0	4.0.0	jsonpointer.js;test.js	key blocklist inserted: if (pointer[p] === 'constructor' || pointer[p] === 'prototype' || pointer[p] === '__proto__') return obj | jsonpointer.set({}, '/foo/__proto__/boo', 'polluted')
+CVE-2021-25916	patchmerge	proto	guard-validate	CANDIDATE	1.0.2	1.0.0	index.js;test2.js	validation guard inserted: if(original[name] === Object.prototype) {
+CVE-2021-25927	safe-flat	proto	guard-validate	CANDIDATE	2.0.2	2.0.0	src/index.js;test/unflatten.spec.js	validation guard inserted: if (proto.includes(newKeys[i])) return o
+CVE-2021-25953	putil-merge	proto	guard-blocklist	CANDIDATE	3.7.0	3.0.0	lib/merge.js;test/merge.js	key blocklist inserted: if (key === '__proto__') | const payload = JSON.parse('{"__proto__":{"polluted":"Yes! Its Polluted"}}');
+CVE-2021-26707	merge-deep	proto	guard-blocklist	CANDIDATE	3.0.3	3.0.0	index.js;test.js	key blocklist inserted: return key !== '__proto__' && key !== 'constructor' && key !== 'prototype'; | var obj2 = JSON.parse('{ "a": { "c": 2 }, "constructor": { "keys": 42 } }');
+CVE-2021-29300	samsung-remote	cmd	api-substitution	lean-COMPLETE	1.5.2	1.2.5	index.js;test-injection.js	safe-API added (spawn/execFile/cpp) + shell sink touched
+GHSA-4rvg-955w-h68q	angular-http-server	path	guard-sanitize	CANDIDATE	1.4.4	1.0.0	angular-http-server.js	path sanitizer inserted: var safeFileName = path.normalize(possibleFilename).replace(/^(\.\.[\/\\])+/, '');
+GHSA-m4vv-p6fq-jhqp	@vivaxy/here	path	guard-sanitize	CANDIDATE	3.2.2	3.1.0	lib/application.js;lib/build-file-list.js	path sanitizer inserted: const requestPath = decodeURIComponent(this.request.path); | if (!fullRequestPath.startsWith(directory)) {
+GHSA-rwv8-jvff-jq28	public	path	guard-sanitize	CANDIDATE	0.1.3	0.1.2	bin/public	path sanitizer inserted: var root = path.resolve(dir);

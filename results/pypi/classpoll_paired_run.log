@@ -1,0 +1,29 @@
+[CVE-2023-26145] pydash 5.1.2 -> 6.0.0 ...
+    aware diff=True  fair-blind diff=True  -> de-confounded=True
+[CVE-2025-30358] mesop 0.14.0 -> 0.14.1 ...
+    aware diff=True  fair-blind diff=True  -> de-confounded=True
+[CVE-2025-58367] deepdiff 8.6.0 -> 8.6.1 ...
+    aware diff=True  fair-blind diff=True  -> de-confounded=True
+[CVE-2025-24370] django-unicorn 0.9.4 -> 0.62.0 ...
+    aware diff=True  fair-blind diff=True  -> de-confounded=True
+[CVE-2026-34445] onnx 1.20.1 -> 1.21.0 ...
+    aware diff=True  fair-blind diff=True  -> de-confounded=True
+# PyPI class_pollution — paired de-confounding (delta-aware vs fair delta-blind)
+
+5 class_pollution cases run end-to-end, both arms under the same Docker oracle.
+
+| case | package | aware PoV | aware diff | fair-blind PoV | fair-blind diff | de-confounded |
+|------|---------|-----------|------------|----------------|-----------------|---------------|
+| CVE-2023-26145 | pydash | ✓ | ✓ | ✓ | ✓ | **yes** |
+| CVE-2025-30358 | mesop | ✓ | ✓ | ✓ | ✓ | **yes** |
+| CVE-2025-58367 | deepdiff | ✓ | ✓ | ✓ | ✓ | **yes** |
+| CVE-2025-24370 | django-unicorn | ✓ | ✓ | ✓ | ✓ | **yes** |
+| CVE-2026-34445 | onnx | ✓ | ✓ | ✓ | ✓ | **yes** |
+
+Differential PoV: **aware 5/5**, **fair delta-blind 5/5**. **De-confounded (both arms confirm): 5/5.**
+
+De-confounded means the patch was not needed for coverage — the canonical dunder gateway alphabet reaches the same differential PoV. This is the PyPI analog of the npm L0 == L0_nodelta result.
+
+
+[written] <REPO>\deltapov\results\pypi\classpoll_paired.md
+EXIT 0

@@ -1,0 +1,6 @@
+{
+  "package": "think-config",
+  "version": "1.0.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:think-config-1.0.0"
+}

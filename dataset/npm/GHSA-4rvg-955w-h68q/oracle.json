@@ -1,0 +1,4 @@
+{
+  "sink": "angular-http-server.js:16:29",
+  "source": "SecBench.js per-package package.json"
+}

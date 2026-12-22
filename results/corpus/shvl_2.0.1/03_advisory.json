@@ -1,0 +1,5 @@
+{
+  "cve_id": "shvl_2.0.1",
+  "package": "shvl",
+  "vuln_type": "prototype_pollution"
+}

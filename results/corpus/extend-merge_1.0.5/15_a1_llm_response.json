@@ -1,0 +1,30 @@
+{
+  "model": "openai/gpt-oss-20b:free",
+  "attempts": 1,
+  "latency_ms": 84239,
+  "status": 200,
+  "usage": {
+    "prompt_tokens": 1738,
+    "completion_tokens": 2854,
+    "total_tokens": 4592,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.000224981,
+      "upstream_inference_prompt_cost": 2.5201e-05,
+      "upstream_inference_completions_cost": 0.00019978
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2534,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "resample_attempt": 1
+}

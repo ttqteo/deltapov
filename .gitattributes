@@ -1,0 +1,17 @@
+# SHA256SUMS records the bytes of every shipped file, so every checkout must
+# produce those exact bytes. Git's end-of-line conversion breaks that promise: a
+# clone does not inherit this repo's core.autocrlf=false, so on a default Windows
+# install git rewrites text files to CRLF on checkout and 1137 of them stop
+# matching the manifest. `* -text` disables the conversion entirely, which ships
+# each file exactly as committed on every platform. It renormalises nothing --
+# the stored blobs, and therefore every hash in SHA256SUMS, are untouched.
+* -text
+
+# Two tools additionally treat a trailing CR as data, so these must be LF even if
+# a future commit introduces CRLF. GNU make passes the CR straight into the
+# recipe, running `python -m pytest -q<CR>` and failing on an unrecognised
+# argument. `sha256sum -c` reads everything after the digest as the filename, so
+# a CR turns all 20409 entries into paths that do not exist.
+Makefile    text eol=lf
+Dockerfile* text eol=lf
+SHA256SUMS  text eol=lf

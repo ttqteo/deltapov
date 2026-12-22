@@ -1,0 +1,33 @@
+codeql: <REPO>\deltapov\cache\codeql\codeql.exe
+entries: 27 (filtered to patched file)
+================================================================================================
+arpping_2.0.0          cmd   sink=  2(raw    2) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2014-9682          cmd   sink=  0(raw    0) path=  0(raw    0)  Pi=0 (no-sink)
+CVE-2017-16034         cmd   sink=  6(raw   10) path=  0(raw    1)  Pi=0 (sink,no-flow)
+CVE-2017-16042         cmd   sink=  1(raw    1) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2018-13797         cmd   sink=  3(raw    8) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2018-16461         cmd   sink=  2(raw    3) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2018-16462         cmd   sink=  3(raw    4) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2018-3757          cmd   sink=  7(raw    7) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2018-3772          cmd   sink=  4(raw    4) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2019-10776         cmd   sink=  0(raw   15) path=  0(raw    1)  Pi=0 (no-sink)
+CVE-2019-10783         cmd   sink=  3(raw    3) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2019-10787         cmd   sink=  1(raw    6) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2019-10788         cmd   sink=  4(raw    4) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2019-10807         cmd   sink=  7(raw    7) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2020-15123         cmd   sink=  9(raw   19) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2020-28490         cmd   sink=  6(raw    6) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2020-28494         cmd   sink=  9(raw 1151) path=  2(raw    3)  Pi!=0 (flow)
+CVE-2020-6836          cmd   sink=  3(raw  215) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2020-7613          cmd   sink= 49(raw   54) path=  3(raw    3)  Pi!=0 (flow)
+CVE-2020-7631          cmd   sink=  1(raw    3) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2020-7730          cmd   sink=  5(raw   14) path=  0(raw    4)  Pi=0 (sink,no-flow)
+CVE-2020-7786          cmd   sink=  8(raw    8) path=  4(raw    4)  Pi!=0 (flow)
+CVE-2020-7795          cmd   sink=  2(raw    3) path=  2(raw    2)  Pi!=0 (flow)
+CVE-2021-23348         cmd   sink=  2(raw    3) path=  0(raw    1)  Pi=0 (sink,no-flow)
+CVE-2021-23360         cmd   sink=  2(raw    2) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2021-23363         cmd   sink=  2(raw    7) path=  0(raw    0)  Pi=0 (sink,no-flow)
+CVE-2021-29300         cmd   sink= 14(raw   22) path=  0(raw    0)  Pi=0 (sink,no-flow)
+
+wrote <REPO>\deltapov\results\patch_completeness\oracle_postpatch.tsv
+FILTERED: flow(Π≠∅)=12/27  Π=0=15/27

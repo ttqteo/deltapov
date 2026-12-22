@@ -1,0 +1,4 @@
+{
+  "attempt": 1,
+  "error": "retries exhausted: server returned 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r"
+}

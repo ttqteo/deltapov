@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "failure_class": "pbt_witness_oracle_mismatch",
+  "reason": "in-process witness rejected by authoritative oracle (oracle drift \u2014 investigate, do not swallow)",
+  "backend": "pbt",
+  "reason_code": "witness_oracle_mismatch"
+}

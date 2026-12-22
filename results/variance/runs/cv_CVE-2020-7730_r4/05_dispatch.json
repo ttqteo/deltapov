@@ -1,0 +1,7 @@
+{
+  "backend": "z3",
+  "mode": "auto",
+  "pi_count": 0,
+  "pbt_primary": false,
+  "reason": "transformational \u03a0\u2260\u2205 / no PBT backend"
+}

@@ -1,0 +1,113 @@
+{
+  "n_cases": 5,
+  "aware_differential": 5,
+  "fair_blind_differential": 5,
+  "de_confounded": 5,
+  "rows": [
+    {
+      "cve": "CVE-2023-26145",
+      "package": "pydash",
+      "vuln_version": "5.1.2",
+      "fixed_version": "6.0.0",
+      "aware": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 15
+      },
+      "fair_blind": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "de_confounded": true
+    },
+    {
+      "cve": "CVE-2025-30358",
+      "package": "mesop",
+      "vuln_version": "0.14.0",
+      "fixed_version": "0.14.1",
+      "aware": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "fair_blind": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "de_confounded": true
+    },
+    {
+      "cve": "CVE-2025-58367",
+      "package": "deepdiff",
+      "vuln_version": "8.6.0",
+      "fixed_version": "8.6.1",
+      "aware": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "fair_blind": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "de_confounded": true
+    },
+    {
+      "cve": "CVE-2025-24370",
+      "package": "django-unicorn",
+      "vuln_version": "0.9.4",
+      "fixed_version": "0.62.0",
+      "aware": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "fair_blind": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "de_confounded": true
+    },
+    {
+      "cve": "CVE-2026-34445",
+      "package": "onnx",
+      "vuln_version": "1.20.1",
+      "fixed_version": "1.21.0",
+      "aware": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 14
+      },
+      "fair_blind": {
+        "vuln": "SUCCESS",
+        "fix": "FAIL",
+        "pov": true,
+        "differential": true,
+        "alphabet_size": 13
+      },
+      "de_confounded": true
+    }
+  ]
+}

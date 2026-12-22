@@ -1,0 +1,38 @@
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2014-9682          dns-sync           command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2017-16034         pidusage           command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2017-16042         growl              command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2019-10788         im-metadata        command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2019-10807         blamer             command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2020-15123         codecov            command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2020-28490         async-git          command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2020-6836          hot-formula-parser command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2020-7631          diskusage-ng       command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2020-7730          bestzip            command-injection n/a            transformational (C4 boundary, no PBT backend)
+arpping_2.0.0          arpping            command-injection n/a            transformational (C4 boundary, no PBT backend)
+CVE-2017-16029         hostr              path-traversal   True     ok    confirmed
+CVE-2017-16083         node-simple-router path-traversal   True     ok    confirmed
+CVE-2018-16485         m-server           path-traversal   True     ok    confirmed
+CVE-2018-3715          glance             path-traversal   False    ok    no_witness_in_domain
+CVE-2018-3733          crud-file-server   path-traversal   False    ok    no_witness_in_domain
+CVE-2019-5444          serve-here         path-traversal   False    ok    no_witness_in_domain
+CVE-2020-7712          hangersteak        path-traversal   False    ok    harness_error
+GHSA-m4vv-p6fq-jhqp    @vivaxy/here       path-traversal   True     ok    confirmed
+CVE-2018-16492         extend             proto-pollution  True     ok    confirmed
+CVE-2018-3728          hoek               proto-pollution  True     ok    confirmed
+CVE-2018-3750          deep-extend        proto-pollution  True     ok    confirmed
+CVE-2019-10744         lodash             proto-pollution  True     ok    confirmed
+CVE-2019-10745         assign-deep        proto-pollution  True     ok    confirmed
+CVE-2020-8116          dot-prop           proto-pollution  True     ok    confirmed
+CVE-2021-23433         algoliasearch-helper proto-pollution  True     ok    confirmed
+CVE-2021-23436         immer              proto-pollution  False    ok    witness_oracle_mismatch
+CVE-2021-25927         safe-flat          proto-pollution  True     ok    confirmed
+
+## Ablation L_route — per-class (repeat=2)
+- command-injection: 11 cases, none PBT-eligible (C4 boundary)
+- path-traversal: success 4/8  ·  deterministic 8/8
+- proto-pollution: success 8/9  ·  deterministic 9/9
+
+[written] results\ablation\L_route.json

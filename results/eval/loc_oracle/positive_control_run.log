@@ -1,0 +1,7 @@
+[positive-control] blamer (empty base menu, LLM must supply the metachar)
+    p_recover=1.0 (0.566, 1.0) in_menu=['\\n', '&', ';', 'backtick', '|'] out_of_menu=['||']
+[positive-control] killport (empty base menu, LLM must supply the metachar)
+    p_recover=1.0 (0.566, 1.0) in_menu=['\\n', '$(', ';', 'backtick', '|'] out_of_menu=['&&']
+[positive-control] arpping (empty base menu, LLM must supply the metachar)
+    p_recover=1.0 (0.566, 1.0) in_menu=['&', 'backtick', '|'] out_of_menu=['$()']
+[written] results\eval\loc_oracle\positive_control_cmdinj.json

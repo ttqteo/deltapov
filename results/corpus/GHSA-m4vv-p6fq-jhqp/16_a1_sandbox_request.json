@@ -1,0 +1,6 @@
+{
+  "image": "deltapov-sandbox:vivaxy-here-3.1.0",
+  "package": null,
+  "timeout_s": 10,
+  "attempt": 1
+}

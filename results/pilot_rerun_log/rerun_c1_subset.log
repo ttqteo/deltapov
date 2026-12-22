@@ -1,0 +1,7 @@
+joern available: True
+subset ids: ['CVE-2019-10776', 'CVE-2018-16461']
+====================================================================================================
+CVE-2019-10776           cwe=CWE-77 Σ(sink)=14 Π=0 Δ=0 reason=vuln_extract_miss Π=∅
+CVE-2018-16461           cwe=CWE-77 Σ(sink)=28 Π=0 Δ=0 reason=vuln_extract_miss Π=∅
+
+wrote results/pilot/pi_rerun_subset_c1.json

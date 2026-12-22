@@ -1,0 +1,9 @@
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2020-7751          pathval            proto-pollution  True           9.02     confirmed
+
+## Ablation L_cs_rule_keep — per-class (repeat=1)
+- proto-pollution: success 1/1
+
+[written] results\extra_runs_nov\dev_pathval\L_cs_rule_keep.json

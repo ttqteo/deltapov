@@ -1,0 +1,81 @@
+{
+  "cwe": "CWE-22",
+  "sigma_count": 13,
+  "pi_count": 0,
+  "delta_count": 0,
+  "signature": {
+    "cve_id": "abl_GHSA-4rvg-955w-h68q",
+    "cwe": "CWE-22",
+    "package": "angular-http-server",
+    "sigma": [
+      "err",
+      "stats",
+      "req",
+      "res",
+      "displayFileMessages",
+      "filename",
+      "keys",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p0"
+    ],
+    "pi": [],
+    "delta": [],
+    "not_san": [],
+    "function_hints": [],
+    "patch_functions": [],
+    "diagnostics": {
+      "pre": {
+        "sources_in_cpg": {
+          "err": 1,
+          "stats": 2,
+          "req": 2,
+          "res": 20,
+          "displayFileMessages": 6,
+          "filename": 5,
+          "keys": 2,
+          "p1": 0,
+          "p2": 0,
+          "p3": 0,
+          "p4": 0,
+          "p5": 0,
+          "p0": 0
+        },
+        "sinks_in_cpg": {
+          "readFile": 0,
+          "readFileSync": 3,
+          "createReadStream": 0,
+          "open": 0,
+          "unlink": 0
+        }
+      },
+      "post": {
+        "sources_in_cpg": {
+          "err": 1,
+          "stats": 2,
+          "req": 2,
+          "res": 20,
+          "displayFileMessages": 6,
+          "filename": 5,
+          "keys": 2,
+          "p1": 0,
+          "p2": 0,
+          "p3": 0,
+          "p4": 0,
+          "p5": 0,
+          "p0": 0
+        },
+        "sinks_in_cpg": {
+          "readFile": 0,
+          "readFileSync": 3,
+          "createReadStream": 0,
+          "open": 0,
+          "unlink": 0
+        }
+      }
+    }
+  }
+}

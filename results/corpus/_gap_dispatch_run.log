@@ -1,0 +1,189 @@
+START gap dispatch (Pi-capped, 120b) Mon Jul  6 16:09:31 SEAST 2026
+
+=== CVE-2018-16487 (lodash@4.17.9, proto) — residual: canonical no_witness at vuln version ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-28274 (deepref@1.1.1, proto) — guess dotpath ===
+  materialize: True — sig present
+  dispatch: success=True via=pbt reason=confirmed
+  => CONFIRM
+
+=== CVE-2020-7639 (eivindfjeldstad-dot@0.0.1, proto) — guess dotpath (dot pkg) ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-25949 (set-getter@0.1.0, proto) — guess dotpath ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-4278 (tree-kit@0.6.1, proto) — guess dotpath ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-28471 (properties-reader@2.0.0, proto) — TIER-3 instance .set(key,val) ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== GHSA-m7rg-8wvq-846v (nestie@1.0.0, proto) — TIER-3 nestie(flat,glue) ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2019-11358 (jquery@1.11.0, proto) — TIER-2 $.extend(true,t,s) ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-7743 (mathjs@7.4.0, proto) — TIER-2 deepExtend internal ===
+  materialize: True — sig present
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-23370 (swiper@6.5.0, proto) — TIER-2 new Swiper(opts) ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2019-10792 (bodymen@1.0.0, proto) — TIER-3 query-schema ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-7600 (querymen@2.1.3, proto) — TIER-3 query-schema ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-7720 (node-forge@0.9.0, proto) — TIER-3 crypto util ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-25915 (changeset@0.1.0, proto) — TIER-3 apply(changes,target) ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-3918 (json-schema@0.3.0, proto) — TIER-3 validate(instance,schema) ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== GHSA-c3px-v9c7-m734 (mithril@1.0.0, proto) — TIER-3 parseQueryString(str) ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=validation_runtime_error
+  => residual-run
+
+=== CVE-2020-28495 (total.js@3.4.6, proto) — attrition: Joern CPG death ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-23444 (jointjs@3.4.0, proto) — attrition: minified bundle ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=pbt_then_z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2018-13797 (macaddress@0.2.8, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2018-16461 (libnmap@0.4.11, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2018-16462 (diskstats@0.0.2, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2018-3757 (pdf-image@1.0.5, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2018-3772 (whereis@0.4.0, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2019-10776 (scp@0.0.3, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2019-10783 (vboxmanage.js@1.0.6, cmd) —  ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2019-10787 (im-resize@2.3.2, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-28494 (total.js@3.4.6, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-7613 (clamscan@1.2.0, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=validation_runtime_error
+  => residual-run
+
+=== CVE-2020-7786 (macfromip@1.1.1, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2020-7795 (get-npm-package-version@1.0.6, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=True via=z3 reason=None
+  => CONFIRM
+
+=== CVE-2021-23348 (portprocesses@1.0.4, cmd) —  ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-23360 (killport@1.0.1, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+=== CVE-2021-23363 (kill-by-port@0.0.1, cmd) —  ===
+  materialize: True — sig present
+  dispatch: success=True via=z3 reason=None
+  => CONFIRM
+
+=== CVE-2021-29300 (samsung-remote@1.2.5, cmd) —  ===
+  materializing…
+  materialize: True — materialized
+  dispatch: success=False via=z3 reason=synthesis_no_trigger
+  => residual-run
+
+===== GAP DISPATCH SUMMARY =====
+  CONFIRM: 3  ['CVE-2020-28274', 'CVE-2020-7795', 'CVE-2021-23363']
+  residual-run: 31  ['CVE-2018-16487', 'CVE-2020-7639', 'CVE-2021-25949', 'CVE-2021-4278', 'CVE-2020-28471', 'GHSA-m7rg-8wvq-846v', 'CVE-2019-11358', 'CVE-2020-7743', 'CVE-2021-23370', 'CVE-2019-10792', 'CVE-2020-7600', 'CVE-2020-7720', 'CVE-2021-25915', 'CVE-2021-3918', 'GHSA-c3px-v9c7-m734', 'CVE-2020-28495', 'CVE-2021-23444', 'CVE-2018-13797', 'CVE-2018-16461', 'CVE-2018-16462', 'CVE-2018-3757', 'CVE-2018-3772', 'CVE-2019-10776', 'CVE-2019-10783', 'CVE-2019-10787', 'CVE-2020-28494', 'CVE-2020-7613', 'CVE-2020-7786', 'CVE-2021-23348', 'CVE-2021-23360', 'CVE-2021-29300']
+  (results\corpus\gap_dispatch.json)
+GAP DONE Mon Jul  6 17:19:23 SEAST 2026

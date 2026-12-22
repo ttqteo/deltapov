@@ -1,0 +1,17 @@
+{
+  "cve_id": "shvl_2.0.1",
+  "cwe": "CWE-1321",
+  "success": false,
+  "reason": "strategy oracle found no marker in output",
+  "duration_s": 0.0,
+  "timed_out": false,
+  "exit_code": -1,
+  "stdout_tail": "",
+  "stderr_tail": "llm_error: empty completion content from openai/gpt-oss-20b:free",
+  "failure_class": "synthesis_llm_error",
+  "extra": {
+    "dispatched_via": "pbt_then_z3",
+    "pbt_reason_code": "witness_oracle_mismatch",
+    "backend": "z3_fallback"
+  }
+}

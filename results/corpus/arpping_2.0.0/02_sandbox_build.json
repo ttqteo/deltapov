@@ -1,0 +1,6 @@
+{
+  "package": "arpping",
+  "version": "2.0.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:arpping-2.0.0"
+}

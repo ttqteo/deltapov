@@ -1,0 +1,5 @@
+{
+  "cve_id": "disp_GHSA-m4vv-p6fq-jhqp",
+  "package": "@vivaxy/here",
+  "vuln_type": "http_server"
+}

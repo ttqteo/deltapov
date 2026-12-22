@@ -1,0 +1,38 @@
+{
+  "cross_tab_pocgen_successes": 43,
+  "genuine_differential": 23,
+  "non_differential_spurious": 15,
+  "undetermined": 5,
+  "blind_reproduces_genuine": 15,
+  "oracle_normalized_rate": 0.652,
+  "raw_headline_rate": 0.581,
+  "matched_by": {
+    "advisory-names-subject": 34,
+    "no-workingExploit-in-replay-run": 3,
+    "only-subject-of-package": 1,
+    "package-and-vulnerable-version": 5
+  },
+  "undetermined_detail": [
+    [
+      "extend",
+      "no-usable-fixed-version"
+    ],
+    [
+      "safe-flat",
+      "no-usable-fixed-version"
+    ],
+    [
+      "@viking04/merge",
+      "no-workingExploit-in-replay-run"
+    ],
+    [
+      "@strikeentco/set",
+      "no-workingExploit-in-replay-run"
+    ],
+    [
+      "@fabiocaccamo/utils.js",
+      "no-workingExploit-in-replay-run"
+    ]
+  ],
+  "note": "Of PoCGen's 43 advisory-identity cross-tab proto successes, only the genuine differentials count; the blind floor reproduces 15/23 (65%) of them, comparable to the raw 25/43 (58%), so the headline is not inflated by PoCGen's non-differential self-reports."
+}

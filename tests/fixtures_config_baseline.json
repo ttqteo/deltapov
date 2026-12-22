@@ -1,0 +1,135 @@
+{
+  "CVE-2014-9682": {
+    "pkg": "dns-sync",
+    "ver": "0.1.0"
+  },
+  "CVE-2017-16029": {
+    "call_shape": "http_server",
+    "pkg": "hostr",
+    "ver": "2.0.0"
+  },
+  "CVE-2017-16034": {
+    "pkg": "pidusage",
+    "ver": "1.0.0"
+  },
+  "CVE-2017-16042": {
+    "pkg": "growl",
+    "ver": "1.9.0"
+  },
+  "CVE-2017-16083": {
+    "call_shape": "http_server",
+    "pkg": "node-simple-router",
+    "ver": "0.10.0"
+  },
+  "CVE-2018-16485": {
+    "call_shape": "http_server",
+    "pkg": "m-server",
+    "ver": "1.4.0"
+  },
+  "CVE-2018-16492": {
+    "invocation": "merge_deep",
+    "pkg": "extend",
+    "ver": "3.0.1"
+  },
+  "CVE-2018-3715": {
+    "call_shape": "http_server",
+    "pkg": "glance",
+    "ver": "3.0.0"
+  },
+  "CVE-2018-3728": {
+    "api": "merge",
+    "invocation": "merge",
+    "pkg": "hoek",
+    "ver": "5.0.0"
+  },
+  "CVE-2018-3733": {
+    "call_shape": "http_server",
+    "pkg": "crud-file-server",
+    "ver": "0.7.0"
+  },
+  "CVE-2018-3750": {
+    "invocation": "merge",
+    "pkg": "deep-extend",
+    "ver": "0.5.0"
+  },
+  "CVE-2019-10744": {
+    "api": "defaultsDeep",
+    "invocation": "merge",
+    "pkg": "lodash",
+    "ver": "4.17.4"
+  },
+  "CVE-2019-10745": {
+    "invocation": "merge",
+    "pkg": "assign-deep",
+    "ver": "1.0.0"
+  },
+  "CVE-2019-10788": {
+    "pkg": "im-metadata",
+    "ver": "3.0.1"
+  },
+  "CVE-2019-10807": {
+    "pkg": "blamer",
+    "ver": "0.1.13"
+  },
+  "CVE-2019-5444": {
+    "api": "ConfigureFilePath",
+    "call_shape": "configure_filepath",
+    "pkg": "serve-here",
+    "ver": "1.1.0"
+  },
+  "CVE-2020-15123": {
+    "pkg": "codecov",
+    "ver": "3.6.4"
+  },
+  "CVE-2020-28490": {
+    "pkg": "async-git",
+    "ver": "1.13.1"
+  },
+  "CVE-2020-6836": {
+    "pkg": "hot-formula-parser",
+    "ver": "3.0.0"
+  },
+  "CVE-2020-7631": {
+    "pkg": "diskusage-ng",
+    "ver": "0.2.6"
+  },
+  "CVE-2020-7712": {
+    "call_shape": "http_server",
+    "pkg": "hangersteak",
+    "ver": "0.2.2"
+  },
+  "CVE-2020-7730": {
+    "pkg": "bestzip",
+    "ver": "2.1.6"
+  },
+  "CVE-2020-8116": {
+    "api": "set",
+    "invocation": "dotpath_set",
+    "pkg": "dot-prop",
+    "ver": "2.0.0"
+  },
+  "CVE-2021-23433": {
+    "pkg": "algoliasearch-helper",
+    "ver": "3.6.0"
+  },
+  "CVE-2021-23436": {
+    "api": "produce",
+    "pkg": "immer",
+    "ver": "8.0.0"
+  },
+  "CVE-2021-25927": {
+    "api": "unflatten",
+    "invocation": "unflatten",
+    "pkg": "safe-flat",
+    "ver": "2.0.0"
+  },
+  "GHSA-m4vv-p6fq-jhqp": {
+    "call_shape": "http_server",
+    "pkg": "@vivaxy/here",
+    "ver": "3.1.0"
+  },
+  "arpping_2.0.0": {
+    "pkg": "arpping",
+    "ver": "2.0.0"
+  }
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "cve": "CVE-2014-9682",
+    "pkg": "dns-sync",
+    "success": true,
+    "reason": "confirmed",
+    "reached": true,
+    "marker": true,
+    "class": "confirmed",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2019-10788",
+    "pkg": "im-metadata",
+    "success": true,
+    "reason": "confirmed",
+    "reached": true,
+    "marker": true,
+    "class": "confirmed",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2019-10807",
+    "pkg": "blamer",
+    "success": false,
+    "reason": "no_witness_in_domain",
+    "reached": true,
+    "marker": false,
+    "class": "reached_no_witness",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2020-7631",
+    "pkg": "diskusage-ng",
+    "success": true,
+    "reason": "confirmed",
+    "reached": true,
+    "marker": false,
+    "class": "confirmed",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2017-16034",
+    "pkg": "pidusage",
+    "success": false,
+    "reason": "no_witness_in_domain",
+    "reached": false,
+    "marker": false,
+    "class": "unreachable",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2017-16042",
+    "pkg": "growl",
+    "success": false,
+    "reason": "witness_oracle_mismatch",
+    "reached": true,
+    "marker": false,
+    "class": "witness_oracle_mismatch",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2020-15123",
+    "pkg": "codecov",
+    "success": false,
+    "reason": "no_witness_in_domain",
+    "reached": false,
+    "marker": false,
+    "class": "unreachable",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2020-28490",
+    "pkg": "async-git",
+    "success": false,
+    "reason": "no_witness_in_domain",
+    "reached": false,
+    "marker": false,
+    "class": "unreachable",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2020-6836",
+    "pkg": "hot-formula-parser",
+    "success": false,
+    "reason": "no_witness_in_domain",
+    "reached": false,
+    "marker": false,
+    "class": "unreachable",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "CVE-2020-7730",
+    "pkg": "bestzip",
+    "success": false,
+    "reason": "no_witness_in_domain",
+    "reached": true,
+    "marker": false,
+    "class": "reached_no_witness",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  },
+  {
+    "cve": "arpping_2.0.0",
+    "pkg": "arpping",
+    "success": false,
+    "reason": "no_witness_in_domain",
+    "reached": true,
+    "marker": false,
+    "class": "reached_no_witness",
+    "blocked_metachars": [],
+    "n_metachars": 6
+  }
+]

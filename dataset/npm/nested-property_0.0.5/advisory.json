@@ -1,0 +1,16 @@
+{
+  "entry_id": "nested-property_0.0.5",
+  "cve_id": "nested-property_0.0.5",
+  "package": "nested-property",
+  "vuln_type": "prototype_pollution",
+  "cwe_ids": [
+    "CWE-1321"
+  ],
+  "fix_commit": "https://github.com/cosmosio/nested-property/commit/881cf37eb956641fc26011ff66a436eb603c89d1",
+  "version": "0.0.5",
+  "fixed_version": "3.0.0",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-NESTEDPROPERTY-1022154",
+    ""
+  ]
+}

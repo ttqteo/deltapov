@@ -1,0 +1,52 @@
+[
+  {
+    "cve": "CVE-2021-23433",
+    "pkg": "algoliasearch-helper",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed"
+  },
+  {
+    "cve": "CVE-2019-10795",
+    "pkg": "undefsafe",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed"
+  },
+  {
+    "cve": "CVE-2020-7618",
+    "pkg": "sds",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed"
+  },
+  {
+    "cve": "CVE-2018-3721",
+    "pkg": "lodash",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "CVE-2018-16487",
+    "pkg": "lodash",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  }
+]

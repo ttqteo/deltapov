@@ -1,0 +1,70 @@
+{
+  "cwe": "CWE-1321",
+  "sigma_count": 7,
+  "pi_count": 0,
+  "delta_count": 20,
+  "signature": {
+    "cve_id": "abl_GHSA-m7rg-8wvq-846v",
+    "cwe": "CWE-1321",
+    "package": "nestie",
+    "sigma": [
+      "key",
+      "input",
+      "glue",
+      "p1",
+      "p2",
+      "p3",
+      "p0"
+    ],
+    "pi": [],
+    "delta": [
+      "if (key == '__proto__' || key == 'constructor' || key == 'prototype') break;",
+      "test('proto pollution :: __proto__ :: toplevel', () => {",
+      "test('proto pollution :: __proto__ :: midlevel', () => {",
+      "test('proto pollution :: __proto__ :: sibling', () => {",
+      "test('proto pollution :: prototype', () => {",
+      "'a.prototype.hello': 'world',",
+      "test('proto pollution :: constructor :: direct', () => {",
+      "'a.constructor': Custom,",
+      "assert.is.not(output.a.constructor, Custom);",
+      "assert.instance(output.a.constructor, Object, '~> 123 -> {}');",
+      "assert.is(output.a.hasOwnProperty('constructor'), false);",
+      "assert.is.not(tmp.constructor, Custom);",
+      "assert.instance(tmp.constructor, Object, '~> 123 -> {}');",
+      "assert.is(tmp.hasOwnProperty('constructor'), false);",
+      "test('proto pollution :: constructor :: nested', () => {",
+      "'constructor.prototype.hello': 'world',",
+      "assert.is(output.hasOwnProperty('constructor'), false);",
+      "assert.is(output.hasOwnProperty('hello'), false);",
+      "assert.is(tmp.hasOwnProperty('constructor'), false);",
+      "assert.is(tmp.hasOwnProperty('hello'), false);"
+    ],
+    "not_san": [
+      "if (key == '__proto__' || key == 'constructor' || key == 'prototype') break;",
+      "test('proto pollution :: __proto__ :: toplevel', () => {",
+      "test('proto pollution :: __proto__ :: midlevel', () => {",
+      "test('proto pollution :: __proto__ :: sibling', () => {",
+      "test('proto pollution :: prototype', () => {",
+      "'a.prototype.hello': 'world',",
+      "test('proto pollution :: constructor :: direct', () => {",
+      "'a.constructor': Custom,",
+      "assert.is.not(output.a.constructor, Custom);",
+      "assert.instance(output.a.constructor, Object, '~> 123 -> {}');",
+      "assert.is(output.a.hasOwnProperty('constructor'), false);",
+      "assert.is.not(tmp.constructor, Custom);",
+      "assert.instance(tmp.constructor, Object, '~> 123 -> {}');",
+      "assert.is(tmp.hasOwnProperty('constructor'), false);",
+      "test('proto pollution :: constructor :: nested', () => {",
+      "'constructor.prototype.hello': 'world',",
+      "assert.is(output.hasOwnProperty('constructor'), false);",
+      "assert.is(output.hasOwnProperty('hello'), false);",
+      "assert.is(tmp.hasOwnProperty('constructor'), false);",
+      "assert.is(tmp.hasOwnProperty('hello'), false);"
+    ],
+    "function_hints": [],
+    "patch_functions": [
+      "export function nestie(input, glue) {"
+    ],
+    "diagnostics": {}
+  }
+}

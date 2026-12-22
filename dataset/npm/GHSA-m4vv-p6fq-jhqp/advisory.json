@@ -1,0 +1,16 @@
+{
+  "entry_id": "GHSA-m4vv-p6fq-jhqp",
+  "cve_id": "GHSA-m4vv-p6fq-jhqp",
+  "package": "@vivaxy/here",
+  "vuln_type": "path_traversal",
+  "cwe_ids": [
+    "CWE-22"
+  ],
+  "fix_commit": "https://github.com/vivaxy/here/commit/298dbab41344dfb7f95f66b1fa7b5cfb436bd4a2",
+  "version": "3.1.0",
+  "fixed_version": "3.2.2",
+  "references": [
+    "https://github.com/advisories/GHSA-m4vv-p6fq-jhqp",
+    "https://security.snyk.io/vuln/SNYK-JS-VIVAXYHERE-455285"
+  ]
+}

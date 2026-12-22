@@ -1,0 +1,22 @@
+{
+  "layer": "L_cs_llm",
+  "k": 20,
+  "temperature": 0,
+  "fresh_cache": true,
+  "n_cases": 1,
+  "verdict_flip_cases": 1,
+  "rows": [
+    {
+      "cve": "CVE-2018-3733",
+      "k": 20,
+      "successes": 19,
+      "p_hat": 0.95,
+      "ci95": [
+        0.764,
+        0.991
+      ],
+      "flip": true,
+      "seq": "TTTTTFTTTTTTTTTTTTTT"
+    }
+  ]
+}

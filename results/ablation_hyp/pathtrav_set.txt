@@ -1,0 +1,14 @@
+# Frozen path-traversal (CWE-22) set for the constraint-source comparison, arm B.
+# The materialized path-traversal flow census = 9 cases; this is the 8 pilot cases
+# with a built sandbox image + pre-fix source. Frozen 2026-08-10 before arm B path.
+# The traversal alphabet is the constraint; server-start + HTTP leak oracle are fixed.
+#
+# id                     package
+CVE-2017-16029         # hostr@2.0.0
+CVE-2018-16485         # m-server@1.4.0
+GHSA-m4vv-p6fq-jhqp    # @vivaxy/here@3.1.0
+CVE-2018-3733          # crud-file-server@0.7.0
+CVE-2017-16083         # node-simple-router@0.10.0
+CVE-2018-3715          # glance@3.0.0
+CVE-2019-5444          # serve-here.js@1.1.0
+CVE-2020-7712          # hangersteak@0.2.2

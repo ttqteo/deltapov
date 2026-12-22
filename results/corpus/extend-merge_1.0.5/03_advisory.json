@@ -1,0 +1,5 @@
+{
+  "cve_id": "extend-merge_1.0.5",
+  "package": "extend-merge",
+  "vuln_type": "prototype_pollution"
+}

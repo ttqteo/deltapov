@@ -1,0 +1,6 @@
+{
+  "package": "public",
+  "version": "0.1.2",
+  "status": "ready",
+  "image": "deltapov-sandbox:public-0.1.2"
+}

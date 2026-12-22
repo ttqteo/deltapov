@@ -1,0 +1,310 @@
+[
+  {
+    "cve": "CVE-2014-9682",
+    "advisory_class": "command-injection",
+    "inferred_class": "path-traversal",
+    "match": false,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 2,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2017-16029",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 2,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2017-16034",
+    "advisory_class": "command-injection",
+    "inferred_class": "unknown",
+    "match": false,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2017-16042",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 8,
+      "path-traversal": 0,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2017-16083",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 2,
+      "path-traversal": 5,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2018-16485",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 2,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2018-16492",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 8
+    }
+  },
+  {
+    "cve": "CVE-2018-3715",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 1,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2018-3728",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 4
+    }
+  },
+  {
+    "cve": "CVE-2018-3733",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 6,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2018-3750",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "unknown",
+    "match": false,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2019-10744",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 5
+    }
+  },
+  {
+    "cve": "CVE-2019-10745",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 9
+    }
+  },
+  {
+    "cve": "CVE-2019-10788",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 4,
+      "path-traversal": 0,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2019-10807",
+    "advisory_class": "command-injection",
+    "inferred_class": "proto-pollution",
+    "match": false,
+    "scores": {
+      "command-injection": 5,
+      "path-traversal": 2,
+      "proto-pollution": 6
+    }
+  },
+  {
+    "cve": "CVE-2019-5444",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 2,
+      "path-traversal": 4,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2020-15123",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 8,
+      "path-traversal": 2,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2020-28490",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 7,
+      "path-traversal": 2,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2020-6836",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 2,
+      "path-traversal": 0,
+      "proto-pollution": 2
+    }
+  },
+  {
+    "cve": "CVE-2020-7631",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 5,
+      "path-traversal": 0,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2020-7712",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 5,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2020-7730",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 4,
+      "path-traversal": 0,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "CVE-2020-8116",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 7
+    }
+  },
+  {
+    "cve": "CVE-2021-23433",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 8
+    }
+  },
+  {
+    "cve": "CVE-2021-23436",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 7
+    }
+  },
+  {
+    "cve": "CVE-2021-25927",
+    "advisory_class": "proto-pollution",
+    "inferred_class": "proto-pollution",
+    "match": true,
+    "scores": {
+      "command-injection": 0,
+      "path-traversal": 0,
+      "proto-pollution": 7
+    }
+  },
+  {
+    "cve": "GHSA-m4vv-p6fq-jhqp",
+    "advisory_class": "path-traversal",
+    "inferred_class": "path-traversal",
+    "match": true,
+    "scores": {
+      "command-injection": 2,
+      "path-traversal": 8,
+      "proto-pollution": 0
+    }
+  },
+  {
+    "cve": "arpping_2.0.0",
+    "advisory_class": "command-injection",
+    "inferred_class": "command-injection",
+    "match": true,
+    "scores": {
+      "command-injection": 5,
+      "path-traversal": 0,
+      "proto-pollution": 2
+    }
+  }
+]

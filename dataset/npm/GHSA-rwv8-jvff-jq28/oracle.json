@@ -1,0 +1,4 @@
+{
+  "sink": "bin/public:78:8",
+  "source": "SecBench.js per-package package.json"
+}

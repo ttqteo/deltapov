@@ -1,0 +1,25 @@
+# Minimal ignore for the reproduction artifact: build noise, plus the two
+# regenerated groups below. The frozen results/ evidence tree ships in full.
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+.hypothesis/
+
+# Per-run reviewer output; rebuild with `make reproduce CASE=...`.
+results/reproduce/
+
+# Rebuilt from the frozen evidence by the table/report builders.
+results/ablation_hyp/comparison.md
+results/ablation_hyp/pathtrav/comparison.md
+results/alphabet_cardinality.md
+results/batch_full_census.html
+results/census_ac_membership.md
+results/corpus/dte_signature_table.md
+results/llm_variance.md
+results/report.html
+results/efficiency_measurement.md
+results/eval/loc_oracle/reading.md
+results/eval/loc_oracle/reading_cmdinj.md

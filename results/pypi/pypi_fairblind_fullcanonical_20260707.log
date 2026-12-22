@@ -1,0 +1,24 @@
+########## CVE-2023-26145 [fair-blind FULL canonical] ##########
+  package      : pydash  (vuln 5.1.2 / fixed 6.0.0)
+  K_Delta      : *** FAIR delta-blind: canonical dunder alphabet, NO patch ['__class__', '__init__', '__globals__', '__base__', '__bases__', '__mro__', '__builtins__', '__subclasses__', '__dict__', '__repr__', '__str__', '__call__', '__reduce__']
+  [patched   ] docker run python:3.11-slim  pip install pydash==6.0.0
+  vulnerable 5.1.2    : SUCCESS   '__class__.shared'
+  patched    6.0.0    : FAIL
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+########## CVE-2025-30358 [fair-blind FULL canonical] ##########
+  package      : mesop  (vuln 0.14.0 / fixed 0.14.1)
+  K_Delta      : *** FAIR delta-blind: canonical dunder alphabet, NO patch ['__class__', '__init__', '__globals__', '__base__', '__bases__', '__mro__', '__builtins__', '__subclasses__', '__dict__', '__repr__', '__str__', '__call__', '__reduce__']
+       | POV_WITNESS: gateway '__class__' -> class __qualname__ polluted cross-instance
+  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1
+  vulnerable 0.14.0   : SUCCESS   gateway '__class__' -> class __qualname__ polluted cross-instance
+  patched    0.14.1   : FAIL
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+########## CVE-2025-58367 [fair-blind FULL canonical] ##########
+  package      : deepdiff  (vuln 8.6.0 / fixed 8.6.1)
+  K_Delta      : *** FAIR delta-blind: canonical dunder alphabet, NO patch ['__class__', '__init__', '__globals__', '__base__', '__bases__', '__mro__', '__builtins__', '__subclasses__', '__dict__', '__repr__', '__str__', '__call__', '__reduce__']
+       | POV_WITNESS: gateway ('__repr__', '__globals__') -> SAFE_TO_IMPORT module-global
+  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1
+  vulnerable 8.6.0    : SUCCESS   gateway ('__repr__', '__globals__') -> SAFE_TO_IMPORT module-global
+  patched    8.6.1    : FAIL
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+=== DONE ===

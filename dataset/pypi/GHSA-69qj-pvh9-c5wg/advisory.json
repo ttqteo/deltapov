@@ -1,0 +1,18 @@
+{
+  "entry_id": "yt-dlp_2026.3.17",
+  "cve_id": "",
+  "package": "yt-dlp",
+  "ecosystem": "PyPI",
+  "vuln_type": "command_injection",
+  "cwe_ids": [
+    "CWE-78"
+  ],
+  "fix_commit": "https://github.com/yt-dlp/yt-dlp/commit/5faffa999fd33b373d47773e8ee639d072accec2",
+  "version": "2026.3.17",
+  "ghsa_id": "GHSA-69qj-pvh9-c5wg",
+  "fixed_version": "2026.6.9",
+  "references": [
+    "https://github.com/yt-dlp/yt-dlp/commit/5faffa999fd33b373d47773e8ee639d072accec2",
+    "https://github.com/advisories/GHSA-69qj-pvh9-c5wg"
+  ]
+}

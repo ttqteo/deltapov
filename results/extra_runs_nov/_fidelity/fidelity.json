@@ -1,0 +1,47 @@
+[
+  {
+    "cve": "CVE-2018-16487",
+    "pkg": "lodash",
+    "ver": "4.17.9",
+    "tag": "deltapov-sandbox:lodash-4.17.9",
+    "match": true,
+    "frozen": {
+      "success": false,
+      "reason": "no_witness_in_domain"
+    },
+    "rebuilt": {
+      "success": false,
+      "reason": "no_witness_in_domain"
+    }
+  },
+  {
+    "cve": "CVE-2019-10792",
+    "pkg": "bodymen",
+    "ver": "1.0.0",
+    "tag": "deltapov-sandbox:bodymen-1.0.0",
+    "match": true,
+    "frozen": {
+      "success": false,
+      "reason": "witness_oracle_mismatch"
+    },
+    "rebuilt": {
+      "success": false,
+      "reason": "witness_oracle_mismatch"
+    }
+  },
+  {
+    "cve": "CVE-2020-28495",
+    "pkg": "total.js",
+    "ver": "3.4.6",
+    "tag": "deltapov-sandbox:total.js-3.4.6",
+    "match": true,
+    "frozen": {
+      "success": false,
+      "reason": "witness_oracle_mismatch"
+    },
+    "rebuilt": {
+      "success": false,
+      "reason": "witness_oracle_mismatch"
+    }
+  }
+]

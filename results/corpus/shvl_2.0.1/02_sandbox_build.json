@@ -1,0 +1,6 @@
+{
+  "package": "shvl",
+  "version": "2.0.1",
+  "status": "ready",
+  "image": "deltapov-sandbox:shvl-2.0.1"
+}

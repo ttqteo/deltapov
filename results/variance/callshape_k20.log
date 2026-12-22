@@ -1,0 +1,27 @@
+[CVE-2018-3733 r0] success=True
+[CVE-2018-3733 r1] success=True
+[CVE-2018-3733 r2] success=True
+[CVE-2018-3733 r3] success=True
+[CVE-2018-3733 r4] success=True
+[CVE-2018-3733 r5] success=False
+[CVE-2018-3733 r6] success=True
+[CVE-2018-3733 r7] success=True
+[CVE-2018-3733 r8] success=True
+[CVE-2018-3733 r9] success=True
+[CVE-2018-3733 r10] success=True
+[CVE-2018-3733 r11] success=True
+[CVE-2018-3733 r12] success=True
+[CVE-2018-3733 r13] success=True
+[CVE-2018-3733 r14] success=True
+[CVE-2018-3733 r15] success=True
+[CVE-2018-3733 r16] success=True
+[CVE-2018-3733 r17] success=True
+[CVE-2018-3733 r18] success=True
+[CVE-2018-3733 r19] success=True
+
+CVE                k    success p (95% CI) verdict-flip seq
+-----------------------------------------------------------
+CVE-2018-3733      20   0.95 [0.76,0.99]   YES          TTTTTFTTTTTTTTTTTTTT
+
+verdict-flip 1/1 cases  (k=20, L_cs_llm, temp=0)
+[written] results\variance\controlled_callshape_variance.json

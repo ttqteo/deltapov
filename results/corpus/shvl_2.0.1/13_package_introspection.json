@@ -1,0 +1,16 @@
+{
+  "package": "shvl",
+  "version": "2.0.1",
+  "main": "dist/shvl.js",
+  "types": "index.d.ts",
+  "description": "Get and set dot-notated properties within an object",
+  "keywords": [
+    "path",
+    "dot notation",
+    "dot"
+  ],
+  "exports": null,
+  "bin": null,
+  "readme_excerpt": "# shvl\n\nGet and set dot-notated properties within an object.\n\n<img src=\"https://media.giphy.com/media/3o85xLDQLoZD1rk07u/giphy-downsized.gif\" width=\"350\" />\n\n<hr />\n\n[![Build Status](https://img.shields.io/github/workflow/status/robinvdvleuten/shvl/test.svg)](https://github.com/robinvdvleuten/shvl/actions?query=workflow%3Atest)\n[![NPM version](https://img.shields.io/npm/v/shvl.svg)](https://www.npmjs.com/package/shvl)\n[![NPM downloads](https://img.shields.io/npm/dm/shvl.svg)](https://www.npmjs.com/package/shvl)\n[![MIT license](https://img.shields.io/github/license/robinvdvleuten/shvl.svg)](https://github.com/robinvdvleuten/shvl/blob/master/LICENSE)\n\n[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)\n\n<a href=\"https://webstronauts.com/\">\n\t<img src=\"https://webstronauts.com/badges/sponsored-by-webstronauts.svg\" alt=\"Sponsored by The Webstronauts\" width=\"200\" height=\"65\">\n</a>\n\n## Installation\n\n```\nnpm install --save shvl\n```\n\nThe [UMD](https://github.com/umdjs/umd) build is also available on [unpkg](https://unpkg.com/shvl/dist/shvl.umd.js):\n\n```\n<script src=\"//unpkg.com/shvl/dist/shvl.umd.js\"></script>\n```\n\nThis exposes the shlv object as a global.\n\n## Usage\n\n```js\nimport * as shvl from 'shvl';\n\nlet obj = {\n\ta: {\n\t\tb: {\n\t\t\tc: 1\n\t\t\td: undefined\n\t\t\te: null\n\t\t}\n\t}\n};\n\n// Use dot notation for keys\nshvl.set(obj, 'a.b.c', 2);\nshvl.get(obj, 'a.b.c') === 2;\n\n// Or use an array as key\nshvl.get(obj, ['a', 'b', 'c']) === 1;\n\n// Returns undefined if the path does not exist and no default is specified\nshvl.get(obj, 'a.b.c.f') === undefined;\n```\n\n## Changelog\n\nPlease see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.\n\n## Contributors \u2728\n\nThanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):\n\n<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->\n<!-- prettier-ignore-start -->\n<!-- markdownlint-disable -->\n<table>\n  <tr>\n    <td align",
+  "shape": "library"
+}

@@ -1,0 +1,303 @@
+[
+  {
+    "cve": "CVE-2014-9682",
+    "pkg": "dns-sync",
+    "cwe": "CWE-78",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2017-16029",
+    "pkg": "hostr",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2017-16034",
+    "pkg": "pidusage",
+    "cwe": "CWE-78",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2017-16042",
+    "pkg": "growl",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2017-16083",
+    "pkg": "node-simple-router",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 26.08,
+    "callshape_found": "reflect",
+    "callshape_docker_runs": 2
+  },
+  {
+    "cve": "CVE-2018-16485",
+    "pkg": "m-server",
+    "cwe": "CWE-22",
+    "cls": "path-traversal",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 18.71,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  },
+  {
+    "cve": "CVE-2018-16492",
+    "pkg": "extend",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 15.31,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  },
+  {
+    "cve": "CVE-2018-3715",
+    "pkg": "glance",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2018-3728",
+    "pkg": "hoek",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 17.66,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  },
+  {
+    "cve": "CVE-2018-3733",
+    "pkg": "crud-file-server",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2018-3750",
+    "pkg": "deep-extend",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 18.97,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  },
+  {
+    "cve": "CVE-2019-10744",
+    "pkg": "lodash",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2019-10745",
+    "pkg": "assign-deep",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 28.79,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  },
+  {
+    "cve": "CVE-2019-10788",
+    "pkg": "im-metadata",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2019-10807",
+    "pkg": "blamer",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2019-5444",
+    "pkg": "serve-here",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2020-15123",
+    "pkg": "codecov",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2020-28490",
+    "pkg": "async-git",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2020-6836",
+    "pkg": "hot-formula-parser",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2020-7631",
+    "pkg": "diskusage-ng",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2020-7712",
+    "pkg": "hangersteak",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2020-7730",
+    "pkg": "bestzip",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  },
+  {
+    "cve": "CVE-2020-8116",
+    "pkg": "dot-prop",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": true,
+    "det": null,
+    "reason": "confirmed",
+    "t_s": 43.82,
+    "callshape_found": "default",
+    "callshape_docker_runs": 1
+  },
+  {
+    "cve": "CVE-2021-23433",
+    "pkg": "algoliasearch-helper",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2021-23436",
+    "pkg": "immer",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "CVE-2021-25927",
+    "pkg": "safe-flat",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "GHSA-m4vv-p6fq-jhqp",
+    "pkg": "@vivaxy/here",
+    "cwe": "?",
+    "cls": "?",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "404 Client Error for http+docker://localnpipe/v1.56/containers/create:"
+  },
+  {
+    "cve": "arpping_2.0.0",
+    "pkg": "arpping",
+    "cwe": "CWE-77",
+    "cls": "command-injection",
+    "eligible": false,
+    "success": null,
+    "det": null,
+    "reason": "transformational (C4 boundary, no PBT backend)"
+  }
+]

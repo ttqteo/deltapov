@@ -1,0 +1,18 @@
+[hyp] arm B: model=openai/gpt-oss-120b temperature=0.7 k=5 seed=8821345 (fixed)
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2017-16029         hostr              path-traversal   True           8.16     confirmed 2/5
+CVE-2017-16083         node-simple-router path-traversal   False          15.07    no witness (0/5 runnable)
+CVE-2018-16485         m-server           path-traversal   True           16.78    confirmed 3/5
+CVE-2018-3715          glance             path-traversal   False          13.63    no witness (0/5 runnable)
+CVE-2018-3733          crud-file-server   path-traversal   False          13.32    no witness (0/5 runnable)
+CVE-2019-5444          serve-here         path-traversal   True           19.93    confirmed 2/5
+CVE-2020-7712          hangersteak        path-traversal   False          56.6     no witness (0/5 runnable)
+GHSA-m4vv-p6fq-jhqp    @vivaxy/here       path-traversal   True           17.81    confirmed 5/5
+
+## Ablation L_hyp_llm — per-class (repeat=1)
+- path-traversal: success 4/8
+
+[written] results\ablation_hyp\pathtrav\L_hyp_llm.json
+EXIT 0

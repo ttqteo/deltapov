@@ -1,0 +1,86 @@
+{
+  "cwe": "CWE-22",
+  "sigma_count": 8,
+  "pi_count": 0,
+  "delta_count": 1,
+  "signature": {
+    "cve_id": "disp_GHSA-m4vv-p6fq-jhqp",
+    "cwe": "CWE-22",
+    "package": "@vivaxy/here",
+    "sigma": [
+      "value",
+      "e",
+      "nativeServer",
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ],
+    "pi": [],
+    "delta": [
+      "if (!fullRequestPath.startsWith(directory)) {"
+    ],
+    "not_san": [
+      "if (!fullRequestPath.startsWith(directory)) {"
+    ],
+    "function_hints": [],
+    "patch_functions": [
+      "const EMPTY_STRING = '';",
+      "const prepare = () => {",
+      "module.exports = () => {",
+      "const HTML_EXTENSION = '.html';",
+      "const compare = (_a, _b) => {",
+      "module.exports = (files, pathname, absoluteWorkingDirectory) => {",
+      "const logPrefix = require('../constant/log-prefix');",
+      "module.exports = (callback) => {",
+      "const NOT_FOUNT_INDEX = -1;",
+      "module.exports = (server) => {",
+      "const readFile = require('../lib/read-file');",
+      "const config = require('../lib/config');",
+      "const loadRoutes = () => {",
+      "const log = require('log-util');",
+      "module.exports = function* (next) {"
+    ],
+    "diagnostics": {
+      "pre": {
+        "sources_in_cpg": {
+          "value": 6,
+          "e": 2,
+          "nativeServer": 1,
+          "p0": 0,
+          "p1": 0,
+          "p2": 0,
+          "p3": 0,
+          "p4": 0
+        },
+        "sinks_in_cpg": {
+          "readFile": 0,
+          "readFileSync": 0,
+          "createReadStream": 0,
+          "open": 0,
+          "unlink": 0
+        }
+      },
+      "post": {
+        "sources_in_cpg": {
+          "value": 6,
+          "e": 2,
+          "nativeServer": 1,
+          "p0": 0,
+          "p1": 0,
+          "p2": 0,
+          "p3": 0,
+          "p4": 0
+        },
+        "sinks_in_cpg": {
+          "readFile": 0,
+          "readFileSync": 0,
+          "createReadStream": 0,
+          "open": 0,
+          "unlink": 0
+        }
+      }
+    }
+  }
+}

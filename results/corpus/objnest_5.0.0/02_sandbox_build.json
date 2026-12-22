@@ -1,0 +1,6 @@
+{
+  "package": "objnest",
+  "version": "5.0.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:objnest-5.0.0"
+}

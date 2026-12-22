@@ -1,0 +1,30 @@
+[hyp] arm B: model=openai/gpt-oss-120b temperature=0.7 k=5 seed=8821345 (fixed)
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2018-16472         cached-path-relative proto-pollution  True           9.91     confirmed 2/5
+CVE-2018-16492         extend             proto-pollution  False          14.68    no witness (5/5 runnable)
+CVE-2018-3719          mixin-deep         proto-pollution  False          15.81    no witness (5/5 runnable)
+CVE-2018-3723          defaults-deep      proto-pollution  False          20.67    no witness (5/5 runnable)
+CVE-2018-3728          hoek               proto-pollution  False          14.84    no witness (5/5 runnable)
+CVE-2018-3750          deep-extend        proto-pollution  False          18.36    no witness (5/5 runnable)
+CVE-2018-3752          merge-options      proto-pollution  False          29.33    no witness (5/5 runnable)
+CVE-2019-10744         lodash             proto-pollution  True           15.93    confirmed 2/5
+CVE-2019-10745         assign-deep        proto-pollution  True           22.8     confirmed 1/5
+CVE-2019-10746         mixin-deep         proto-pollution  True           20.8     confirmed 5/5
+CVE-2019-10750         deeply             proto-pollution  False          17.71    found 2/5, none replay-confirmed
+CVE-2019-10793         dot-object         proto-pollution  False          18.89    found 2/5, none replay-confirmed
+CVE-2020-15256         object-path        proto-pollution  False          109.18   no witness (3/5 runnable)
+CVE-2020-24939         supermixer         proto-pollution  False          157.82   no witness (1/5 runnable)
+CVE-2020-28267         @strikeentco/set   proto-pollution  True           161.59   confirmed 1/5
+CVE-2020-28268         controlled-merge   proto-pollution  False          129.55   found 1/5, none replay-confirmed
+CVE-2020-28271         deephas            proto-pollution  False          186.35   no witness (2/5 runnable)
+CVE-2020-28272         keyget             proto-pollution  True           153.98   confirmed 1/5
+CVE-2020-28273         set-in             proto-pollution  False          155.94   no witness (1/5 runnable)
+CVE-2020-28281         set-object-value   proto-pollution  True           141.6    confirmed 1/5
+
+## Ablation L_hyp_llm — per-class (repeat=1)
+- proto-pollution: success 7/20
+
+[written] results\ablation_hyp\L_hyp_llm.json
+EXIT 0

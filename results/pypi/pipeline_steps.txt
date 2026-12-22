@@ -1,0 +1,126 @@
+############################################################
+# PyPI pipeline — full 4-phase steps, cases driven end-to-end
+# PLAN (Delta->alphabet) -> IMPLEMENT (PBT witness) -> EXECUTE (Docker+oracle) -> REFLECT
+############################################################
+
+%%%%%%%%%%%%%%%%%%%% CVE-2023-26145 %%%%%%%%%%%%%%%%%%%%
+
+======================================================================
+PHASE 1 — PLAN (DTE: patch.diff -> Delta -> alphabet)   [CVE-2023-26145]
+======================================================================
+  package      : pydash  (vuln 5.1.2 / fixed 6.0.0)
+  vuln_type    : class_pollution  [CWE-1321]
+  Delta guards : 15 lines (Python-idiom regex)
+       + _raise_if_restricted_key(key)
+       + def _raise_if_restricted_key(key):
+       + # attributes such as obj.__init__.__globals__.
+       + if len(key) > 4 and key.isascii() and key.startswith("__") and key.end
+  K_Delta      : guard targets dunder-shape -> alphabet ['__base__', '__bases__', '__builtins__', '__call__', '__class__', '__contains__', '__dict__', '__globals__', '__init__', '__len__', '__mro__', '__reduce__', '__repr__', '__str__', '__subclasses__']
+
+======================================================================
+PHASE 2 — IMPLEMENT (PBT: render Hypothesis witness from Delta)
+======================================================================
+  template     : class_pollution  ->  entry pydash.set_
+  witness LOC  : 34
+
+======================================================================
+PHASE 3 — EXECUTE (Docker sandbox + CWE oracle, patch-DIFFERENTIAL)
+======================================================================
+  [vulnerable] docker run python:3.11-slim  pip install pydash==5.1.2
+       | POV_WITNESS: '__class__.shared'
+       | ORACLE: TRIGGERED (class attr polluted cross-instance)
+       | POV_RESULT: SUCCESS
+  [patched   ] docker run python:3.11-slim  pip install pydash==6.0.0
+       | POV_WITNESS: none
+       | ORACLE: not triggered
+       | POV_RESULT: FAIL
+
+======================================================================
+PHASE 4 — REFLECT (verdict + differential)
+======================================================================
+  vulnerable 5.1.2    : SUCCESS   '__class__.shared'
+  patched    6.0.0    : FAIL
+  PoV synthesized       : True
+  patch-differential    : True  (PoV triggers on vuln, blocked on fix)
+
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+
+%%%%%%%%%%%%%%%%%%%% CVE-2025-30358 %%%%%%%%%%%%%%%%%%%%
+
+======================================================================
+PHASE 1 — PLAN (DTE: patch.diff -> Delta -> alphabet)   [CVE-2025-30358]
+======================================================================
+  package      : mesop  (vuln 0.14.0 / fixed 0.14.1)
+  vuln_type    : class_pollution  [CWE-1321]
+  Delta guards : 2 lines (Python-idiom regex)
+       + if key.startswith("__") and key.endswith("__"):
+       + raise MesopDeveloperException(
+  K_Delta      : guard targets dunder-shape -> alphabet ['__base__', '__bases__', '__builtins__', '__call__', '__class__', '__dict__', '__globals__', '__init__', '__mro__', '__reduce__', '__repr__', '__str__', '__subclasses__']
+
+======================================================================
+PHASE 2 — IMPLEMENT (PBT: render Hypothesis witness from Delta)
+======================================================================
+  template     : class_pollution  ->  entry update_dataclass_from_json
+  witness LOC  : 28
+
+======================================================================
+PHASE 3 — EXECUTE (Docker sandbox + CWE oracle, patch-DIFFERENTIAL)
+======================================================================
+  [vulnerable] docker run python:3.11-slim  pip install mesop==0.14.0
+       | POV_WITNESS: gateway '__class__' -> class __qualname__ polluted cross-instance
+       | ORACLE: class attr polluted = True
+       | POV_RESULT: SUCCESS
+  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1
+       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla
+       | POV_RESULT: FAIL
+
+======================================================================
+PHASE 4 — REFLECT (verdict + differential)
+======================================================================
+  vulnerable 0.14.0   : SUCCESS   gateway '__class__' -> class __qualname__ polluted cross-instance
+  patched    0.14.1   : FAIL
+  PoV synthesized       : True
+  patch-differential    : True  (PoV triggers on vuln, blocked on fix)
+
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)
+
+%%%%%%%%%%%%%%%%%%%% CVE-2025-58367 %%%%%%%%%%%%%%%%%%%%
+
+======================================================================
+PHASE 1 — PLAN (DTE: patch.diff -> Delta -> alphabet)   [CVE-2025-58367]
+======================================================================
+  package      : deepdiff  (vuln 8.6.0 / fixed 8.6.1)
+  vuln_type    : class_pollution  [CWE-1321]
+  Delta guards : 21 lines (Python-idiom regex)
+       + if isinstance(elem, str) and elem.startswith("__") and elem.endswith("
+       + raise ValueError("traversing dunder attributes is not allowed")
+       + ("__repr__", "GETATTR"),
+       + ("__globals__", "GETATTR"),
+  K_Delta      : guard targets dunder-shape -> alphabet ['__base__', '__bases__', '__builtins__', '__call__', '__class__', '__dict__', '__globals__', '__init__', '__mro__', '__reduce__', '__repr__', '__str__', '__subclasses__']
+
+======================================================================
+PHASE 2 — IMPLEMENT (PBT: render Hypothesis witness from Delta)
+======================================================================
+  template     : class_pollution  ->  entry deepdiff-delta
+  witness LOC  : 34
+
+======================================================================
+PHASE 3 — EXECUTE (Docker sandbox + CWE oracle, patch-DIFFERENTIAL)
+======================================================================
+  [vulnerable] docker run python:3.11-slim  pip install deepdiff==8.6.0
+       | POV_WITNESS: gateway ('__repr__', '__globals__') -> SAFE_TO_IMPORT module-global
+       | ORACLE: module-global polluted = True
+       | POV_RESULT: SUCCESS
+  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1
+       | ORACLE: blocked ValueError traversing dunder attributes is not allowed
+       | POV_RESULT: FAIL
+
+======================================================================
+PHASE 4 — REFLECT (verdict + differential)
+======================================================================
+  vulnerable 8.6.0    : SUCCESS   gateway ('__repr__', '__globals__') -> SAFE_TO_IMPORT module-global
+  patched    8.6.1    : FAIL
+  PoV synthesized       : True
+  patch-differential    : True  (PoV triggers on vuln, blocked on fix)
+
+  >>> PIPELINE VERDICT  : PoV CONFIRMED (oracle-validated, differential)

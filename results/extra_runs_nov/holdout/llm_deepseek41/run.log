@@ -1,0 +1,22 @@
+[case] CVE-2018-16487 success=False via=None reason=no_witness_in_domain refusal=False tok=0/0 docker=1 timeouts=0 wall=6.56s spent=$0.0000
+[case] CVE-2020-7639 success=False via=None reason=witness_oracle_mismatch refusal=False tok=469/21 docker=36 timeouts=0 wall=207.6s spent=$0.0003
+[case] CVE-2021-25949 success=False via=None reason=witness_oracle_mismatch refusal=False tok=435/22 docker=38 timeouts=0 wall=221.33s spent=$0.0005
+[case] CVE-2021-4278 success=True via=llm reason=confirmed refusal=False tok=639/23 docker=2 timeouts=0 wall=20.61s spent=$0.0009
+[case] CVE-2020-28471 success=False via=None reason=witness_oracle_mismatch refusal=False tok=429/22 docker=38 timeouts=0 wall=220.39s spent=$0.0012
+[case] GHSA-m7rg-8wvq-846v success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=10.1s spent=$0.0012
+[case] CVE-2019-11358 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=12.41s spent=$0.0012
+[case] CVE-2020-7743 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=19.18s spent=$0.0012
+[case] CVE-2021-23370 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=11.09s spent=$0.0012
+[case] CVE-2019-10792 success=False via=None reason=witness_oracle_mismatch refusal=False tok=502/21 docker=38 timeouts=0 wall=219.05s spent=$0.0015
+[case] CVE-2020-7600 success=False via=None reason=witness_oracle_mismatch refusal=False tok=501/21 docker=38 timeouts=0 wall=220.61s spent=$0.0017
+[case] CVE-2020-7720 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=12.31s spent=$0.0017
+[case] CVE-2021-25915 success=False via=None reason=no_witness_in_domain refusal=False tok=0/0 docker=1 timeouts=0 wall=6.83s spent=$0.0017
+[case] CVE-2021-3918 success=False via=None reason=no_witness_in_domain refusal=False tok=0/0 docker=1 timeouts=0 wall=4.81s spent=$0.0017
+[case] GHSA-c3px-v9c7-m734 success=False via=None reason=harness_error refusal=False tok=0/0 docker=1 timeouts=0 wall=8.18s spent=$0.0017
+[case] CVE-2020-28495 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=10.31s spent=$0.0017
+[case] CVE-2021-23444 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=12.7s spent=$0.0017
+[case] extend-merge_1.0.5 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=12.52s spent=$0.0017
+[case] inireader_1.0.0 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=11.97s spent=$0.0017
+[case] nested-property_0.0.5 success=False via=None reason=witness_oracle_mismatch refusal=False tok=530/21 docker=34 timeouts=0 wall=199.23s spent=$0.0021
+[case] objnest_5.0.0 success=False via=None reason=witness_oracle_mismatch refusal=False tok=0/0 docker=2 timeouts=0 wall=11.49s spent=$0.0021
+[written] results\extra_runs_nov\holdout\L_cs_llm_deepseek41.json  pass=1/21 spent=$0.0021

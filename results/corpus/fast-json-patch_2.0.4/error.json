@@ -1,0 +1,5 @@
+{
+  "cve_id": "fast-json-patch_2.0.4",
+  "success": false,
+  "reason": "orchestrator: /thesis/dataset/thesis_census141/fast-json-patch_2.0.4: no *.js source and fix_commit fetch failed \u2014 cannot build trees"
+}

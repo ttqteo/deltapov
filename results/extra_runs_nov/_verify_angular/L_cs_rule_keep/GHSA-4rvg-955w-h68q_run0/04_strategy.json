@@ -1,0 +1,4 @@
+{
+  "cwe": "CWE-22",
+  "name": "PathTraversalStrategy"
+}

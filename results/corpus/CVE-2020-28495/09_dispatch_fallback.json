@@ -1,0 +1,6 @@
+{
+  "from": "pbt",
+  "to": "z3",
+  "pbt_reason_code": "timeout",
+  "pbt_failure_class": "pbt_timeout"
+}

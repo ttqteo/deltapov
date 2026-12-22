@@ -1,0 +1,6 @@
+{
+  "package": "angular-http-server",
+  "version": "1.0.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:angular-http-server-1.0.0"
+}

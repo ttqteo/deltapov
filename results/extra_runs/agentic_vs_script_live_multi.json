@@ -1,0 +1,611 @@
+{
+  "live_llm": true,
+  "n_cases": 5,
+  "k": 5,
+  "total_agent_runs": 25,
+  "identical_runs": 25,
+  "cases_identical_all_k": 5,
+  "note": "Per case the agent is run k times. 'identical' means the agent's differential verdict equals the script's on that run. If the agent always matches the script, the orchestration layer is mechanical on these subjects; this exercises tool sequencing, not a repair agent.",
+  "cases": [
+    {
+      "cve": "CVE-2023-26145",
+      "package": "pydash",
+      "script": {
+        "mode": "script",
+        "sequence": "plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "       | POV_WITNESS: none",
+          "       | ORACLE: not triggered",
+          "       | POV_RESULT: FAIL",
+          "script fixed sequence   : plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "agent_runs": [
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: none",
+            "       | ORACLE: not triggered",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: none",
+            "       | ORACLE: not triggered",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: none",
+            "       | ORACLE: not triggered",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: none",
+            "       | ORACLE: not triggered",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: none",
+            "       | ORACLE: not triggered",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        }
+      ],
+      "k": 5,
+      "identical_runs": 5,
+      "identical_all": true,
+      "distinct_sequences": [
+        "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict"
+      ]
+    },
+    {
+      "cve": "CVE-2025-58367",
+      "package": "deepdiff",
+      "script": {
+        "mode": "script",
+        "sequence": "plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+          "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+          "       | POV_RESULT: FAIL",
+          "script fixed sequence   : plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "agent_runs": [
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+            "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+            "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+            "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+            "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install deepdiff==8.6.1",
+            "       | ORACLE: blocked ValueError traversing dunder attributes is not allowed",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        }
+      ],
+      "k": 5,
+      "identical_runs": 5,
+      "identical_all": true,
+      "distinct_sequences": [
+        "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict"
+      ]
+    },
+    {
+      "cve": "CVE-2025-24370",
+      "package": "django-unicorn",
+      "script": {
+        "mode": "script",
+        "sequence": "plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "       | ORACLE: blocked AssertionError:Invalid property name",
+          "       | ORACLE: class attr polluted cross-instance = False",
+          "       | POV_RESULT: FAIL",
+          "script fixed sequence   : plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "agent_runs": [
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | ORACLE: blocked AssertionError:Invalid property name",
+            "       | ORACLE: class attr polluted cross-instance = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | ORACLE: blocked AssertionError:Invalid property name",
+            "       | ORACLE: class attr polluted cross-instance = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | ORACLE: blocked AssertionError:Invalid property name",
+            "       | ORACLE: class attr polluted cross-instance = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | ORACLE: blocked AssertionError:Invalid property name",
+            "       | ORACLE: class attr polluted cross-instance = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | ORACLE: blocked AssertionError:Invalid property name",
+            "       | ORACLE: class attr polluted cross-instance = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        }
+      ],
+      "k": 5,
+      "identical_runs": 5,
+      "identical_all": true,
+      "distinct_sequences": [
+        "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict"
+      ]
+    },
+    {
+      "cve": "CVE-2025-30358",
+      "package": "mesop",
+      "script": {
+        "mode": "script",
+        "sequence": "plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1",
+          "       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla",
+          "       | POV_RESULT: FAIL",
+          "script fixed sequence   : plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "agent_runs": [
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1",
+            "       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1",
+            "       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1",
+            "       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1",
+            "       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "  [patched   ] docker run python:3.11-slim  pip install mesop==0.14.1",
+            "       | ORACLE: blocked MesopDeveloperException **Mesop Developer Error:** Cannot use dunder property: __cla",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        }
+      ],
+      "k": 5,
+      "identical_runs": 5,
+      "identical_all": true,
+      "distinct_sequences": [
+        "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict"
+      ]
+    },
+    {
+      "cve": "CVE-2026-34445",
+      "package": "onnx",
+      "script": {
+        "mode": "script",
+        "sequence": "plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+        "verdict": {
+          "witness_triggers_on_vulnerable": true,
+          "blocked_on_patched": true,
+          "differential_confirmed": true
+        },
+        "exit_code": 0,
+        "stdout_tail": [
+          "       | POV_WITNESS: None",
+          "       | ORACLE: non-whitelisted attribute injected = False",
+          "       | POV_RESULT: FAIL",
+          "script fixed sequence   : plan -> implement -> execute(vuln) -> execute(patched) -> reflect",
+          "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+          "PoV CONFIRMED"
+        ]
+      },
+      "agent_runs": [
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: None",
+            "       | ORACLE: non-whitelisted attribute injected = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: None",
+            "       | ORACLE: non-whitelisted attribute injected = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: None",
+            "       | ORACLE: non-whitelisted attribute injected = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: None",
+            "       | ORACLE: non-whitelisted attribute injected = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        },
+        {
+          "mode": "agent",
+          "sequence": "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+          "verdict": {
+            "witness_triggers_on_vulnerable": true,
+            "blocked_on_patched": true,
+            "differential_confirmed": true
+          },
+          "exit_code": 0,
+          "stdout_tail": [
+            "       | POV_WITNESS: None",
+            "       | ORACLE: non-whitelisted attribute injected = False",
+            "       | POV_RESULT: FAIL",
+            "agent tool-call sequence: plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict",
+            "verdict: {\"witness_triggers_on_vulnerable\": true, \"blocked_on_patched\": true, \"differential_confirmed\": true}",
+            "PoV CONFIRMED"
+          ]
+        }
+      ],
+      "k": 5,
+      "identical_runs": 5,
+      "identical_all": true,
+      "distinct_sequences": [
+        "plan_extract_delta -> implement_build_generator -> execute_in_sandbox -> execute_in_sandbox -> reflect_verdict"
+      ]
+    }
+  ]
+}

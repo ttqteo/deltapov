@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "failure_class": "pbt_harness_error",
+  "reason": "no DELTATAINT_PBT result line in harness stdout",
+  "backend": "pbt",
+  "reason_code": "harness_error"
+}

@@ -1,0 +1,771 @@
+{
+  "summary": {
+    "n": 82,
+    "sat": 82,
+    "distinct_models": 4,
+    "models": {
+      "key='constructor'": 14,
+      "key='__proto__'": 45,
+      "key='prototype'": 14,
+      "path='../'": 9
+    }
+  },
+  "by_class": {
+    "CWE-1321": {
+      "n": 73,
+      "sat": 73,
+      "models": {
+        "key='constructor'": 14,
+        "key='__proto__'": 45,
+        "key='prototype'": 14
+      }
+    },
+    "CWE-22": {
+      "n": 9,
+      "sat": 9,
+      "models": {
+        "path='../'": 9
+      }
+    }
+  },
+  "rows": [
+    {
+      "cve": "CVE-2019-10744",
+      "pkg": "lodash",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-3750",
+      "pkg": "deep-extend",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": false
+    },
+    {
+      "cve": "CVE-2018-3728",
+      "pkg": "hoek",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2019-10745",
+      "pkg": "assign-deep",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-16492",
+      "pkg": "extend",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-8116",
+      "pkg": "dot-prop",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-25927",
+      "pkg": "safe-flat",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23433",
+      "pkg": "algoliasearch-helper",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23436",
+      "pkg": "immer",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2017-16029",
+      "pkg": "hostr",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": false
+    },
+    {
+      "cve": "CVE-2018-16485",
+      "pkg": "m-server",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-3733",
+      "pkg": "crud-file-server",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": false
+    },
+    {
+      "cve": "CVE-2017-16083",
+      "pkg": "node-simple-router",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-3715",
+      "pkg": "glance",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2019-5444",
+      "pkg": "serve-here",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "GHSA-m4vv-p6fq-jhqp",
+      "pkg": "@vivaxy/here",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7712",
+      "pkg": "hangersteak",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-3719",
+      "pkg": "mixin-deep",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-3723",
+      "pkg": "defaults-deep",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-26707",
+      "pkg": "merge-deep",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2019-10793",
+      "pkg": "dot-object",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28268",
+      "pkg": "controlled-merge",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2019-10750",
+      "pkg": "deeply",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-3752",
+      "pkg": "merge-options",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-25916",
+      "pkg": "patchmerge",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-25953",
+      "pkg": "putil-merge",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-24939",
+      "pkg": "supermixer",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28271",
+      "pkg": "deephas",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23807",
+      "pkg": "jsonpointer",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28272",
+      "pkg": "keyget",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23438",
+      "pkg": "mpath",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23434",
+      "pkg": "object-path",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28273",
+      "pkg": "set-in",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2019-10746",
+      "pkg": "mixin-deep",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-25941",
+      "pkg": "deep-override",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-3645",
+      "pkg": "@viking04/merge",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-16472",
+      "pkg": "cached-path-relative",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": false
+    },
+    {
+      "cve": "CVE-2020-15256",
+      "pkg": "object-path",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28267",
+      "pkg": "@strikeentco/set",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28281",
+      "pkg": "set-object-value",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28283",
+      "pkg": "libnested",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7638",
+      "pkg": "confinit",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7704",
+      "pkg": "linux-cmdline",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7706",
+      "pkg": "connie",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7707",
+      "pkg": "property-expr",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7722",
+      "pkg": "nodee-utils",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7751",
+      "pkg": "pathval",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7772",
+      "pkg": "doc-path",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23624",
+      "pkg": "dotty",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-25913",
+      "pkg": "set-or-get",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-25952",
+      "pkg": "just-safe-set",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-3766",
+      "pkg": "objection",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-3815",
+      "pkg": "@fabiocaccamo/utils.js",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "GHSA-45q2-34rf-mr94",
+      "pkg": "mquery",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "GHSA-6cj2-92m5-7mvp",
+      "pkg": "think-config",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "GHSA-cmh5-qc8w-xvcq",
+      "pkg": "i18next",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "GHSA-4rvg-955w-h68q",
+      "pkg": "angular-http-server",
+      "cwe": "CWE-22",
+      "status": "sat",
+      "trigger": "../",
+      "tier": "core",
+      "delta_narrowed": false
+    },
+    {
+      "cve": "CVE-2019-10795",
+      "pkg": "undefsafe",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7618",
+      "pkg": "sds",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-3721",
+      "pkg": "lodash",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28274",
+      "pkg": "deepref",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "core",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2018-16487",
+      "pkg": "lodash",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7639",
+      "pkg": "eivindfjeldstad-dot",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-25949",
+      "pkg": "set-getter",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-4278",
+      "pkg": "tree-kit",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28471",
+      "pkg": "properties-reader",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "GHSA-m7rg-8wvq-846v",
+      "pkg": "nestie",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2019-11358",
+      "pkg": "jquery",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7743",
+      "pkg": "mathjs",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23370",
+      "pkg": "swiper",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2019-10792",
+      "pkg": "bodymen",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7600",
+      "pkg": "querymen",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-7720",
+      "pkg": "node-forge",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "expansion",
+      "delta_narrowed": false
+    },
+    {
+      "cve": "CVE-2021-25915",
+      "pkg": "changeset",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-3918",
+      "pkg": "json-schema",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "GHSA-c3px-v9c7-m734",
+      "pkg": "mithril",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2020-28495",
+      "pkg": "total.js",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "CVE-2021-23444",
+      "pkg": "jointjs",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "constructor",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "extend-merge_1.0.5",
+      "pkg": "extend-merge",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "inireader_1.0.0",
+      "pkg": "inireader",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "nested-property_0.0.5",
+      "pkg": "nested-property",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "prototype",
+      "tier": "expansion",
+      "delta_narrowed": true
+    },
+    {
+      "cve": "objnest_5.0.0",
+      "pkg": "objnest",
+      "cwe": "CWE-1321",
+      "status": "sat",
+      "trigger": "__proto__",
+      "tier": "expansion",
+      "delta_narrowed": true
+    }
+  ]
+}

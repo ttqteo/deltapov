@@ -1,0 +1,59 @@
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2020-28472         @aws-sdk/shared-ini-file-loader ?                False          no taint_signature.json / *_dte.json for CVE-2020-28472
+CVE-2021-23574         js-data            ?                False          no taint_signature.json / *_dte.json for CVE-2021-23574
+GHSA-rwv8-jvff-jq28    public             ?                False          no taint_signature.json / *_dte.json for GHSA-rwv8-jvff-jq28
+CVE-2018-3750          deep-extend        CWE-Unknown      n/a            transformational (C4 boundary, no PBT backend)
+GHSA-45q2-34rf-mr94    mquery             CWE-Unknown      n/a            transformational (C4 boundary, no PBT backend)
+CVE-2018-16472         cached-path-relative path-traversal   False          no_witness_in_domain
+CVE-2020-7638          confinit           path-traversal   False          no_witness_in_domain
+GHSA-4rvg-955w-h68q    angular-http-server path-traversal   False          harness_error
+CVE-2018-16492         extend             proto-pollution  False          no_witness_in_domain
+CVE-2018-3719          mixin-deep         proto-pollution  True           confirmed
+CVE-2018-3723          defaults-deep      proto-pollution  True           confirmed
+CVE-2018-3728          hoek               proto-pollution  False          witness_oracle_mismatch
+CVE-2018-3752          merge-options      proto-pollution  True           confirmed
+CVE-2019-10745         assign-deep        proto-pollution  True           confirmed
+CVE-2019-10746         mixin-deep         proto-pollution  True           confirmed
+CVE-2019-10750         deeply             proto-pollution  True           confirmed
+CVE-2019-10793         dot-object         proto-pollution  True           confirmed
+CVE-2020-15256         object-path        proto-pollution  False          no_witness_in_domain
+CVE-2020-24939         supermixer         proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28267         @strikeentco/set   proto-pollution  True           confirmed
+CVE-2020-28268         controlled-merge   proto-pollution  True           confirmed
+CVE-2020-28271         deephas            proto-pollution  False          no_witness_in_domain
+CVE-2020-28272         keyget             proto-pollution  True           confirmed
+CVE-2020-28273         set-in             proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28281         set-object-value   proto-pollution  False          witness_oracle_mismatch
+CVE-2020-28283         libnested          proto-pollution  False          no_witness_in_domain
+CVE-2020-7704          linux-cmdline      proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7706          connie             proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7707          property-expr      proto-pollution  False          witness_oracle_mismatch
+CVE-2020-7722          nodee-utils        proto-pollution  True           confirmed
+CVE-2020-7751          pathval            proto-pollution  True           confirmed
+CVE-2020-7772          doc-path           proto-pollution  True           confirmed
+CVE-2020-8116          dot-prop           proto-pollution  True           confirmed
+CVE-2021-23434         object-path        proto-pollution  False          no_witness_in_domain
+CVE-2021-23438         mpath              proto-pollution  False          witness_oracle_mismatch
+CVE-2021-23624         dotty              proto-pollution  True           confirmed
+CVE-2021-23807         jsonpointer        proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25913         set-or-get         proto-pollution  False          witness_oracle_mismatch
+CVE-2021-25916         patchmerge         proto-pollution  True           confirmed
+CVE-2021-25941         deep-override      proto-pollution  True           confirmed
+CVE-2021-25952         just-safe-set      proto-pollution  True           confirmed
+CVE-2021-25953         putil-merge        proto-pollution  False          no_witness_in_domain
+CVE-2021-26707         merge-deep         proto-pollution  True           confirmed
+CVE-2021-3645          @viking04/merge    proto-pollution  True           confirmed
+CVE-2021-3766          objection          proto-pollution  False          witness_oracle_mismatch
+CVE-2021-3815          @fabiocaccamo/utils.js proto-pollution  False          witness_oracle_mismatch
+GHSA-6cj2-92m5-7mvp    think-config       proto-pollution  False          witness_oracle_mismatch
+GHSA-cmh5-qc8w-xvcq    i18next            proto-pollution  False          witness_oracle_mismatch
+
+## Ablation L0_nodelta — per-class (repeat=1)
+- ?: success 0/3
+- CWE-Unknown: 2 cases, none PBT-eligible (C4 boundary)
+- path-traversal: success 0/3
+- proto-pollution: success 20/40
+
+[written] results\eval\L0_nodelta_labelfree.json

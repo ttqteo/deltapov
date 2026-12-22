@@ -1,0 +1,60 @@
+[deep-extend@0.5.0 -> 0.5.1] vuln=POLLUTED  fixed=POLLUTED diff=N
+[defaults-deep@0.2.0 -> 0.2.4] vuln=POLLUTED  fixed=CLEAN diff=Y
+[extend@3.0.1 -> 1.0.1] vuln=POLLUTED  NO reliable fixed (1.0.1)
+[hoek@5.0.0 -> 5.0.3] vuln=POLLUTED  fixed=CLEAN diff=Y
+[merge-options@1.0.0 -> 1.0.1] vuln=POLLUTED  fixed=CLEAN diff=Y
+[algoliasearch-helper@3.6.0 -> 3.6.2] vuln=POLLUTED  fixed=CLEAN diff=Y
+[cached-path-relative@1.0.1 -> 1.0.2] vuln=POLLUTED  fixed=CLEAN diff=Y
+[changeset@0.1.0 -> 0.2.6] vuln=POLLUTED  fixed=CLEAN diff=Y
+[connie@0.1.0 -> 0.1.1] vuln=POLLUTED  fixed=NO_VERDICT diff=N
+[controlled-merge@1.0.0 -> 1.3.0] vuln=POLLUTED  fixed=CLEAN diff=Y
+[deeply@3.0.0 -> 3.1.0] vuln=POLLUTED  fixed=POLLUTED diff=N
+[deep-override@1.0.0 -> 1.0.2] vuln=POLLUTED  fixed=CLEAN diff=Y
+[deepref@1.1.1 -> 1.2.1] vuln=POLLUTED  fixed=POLLUTED diff=N
+[defaults-deep@0.2.4 -> 0.2.4] vuln=POLLUTED  NO reliable fixed (0.2.4)
+[doc-path@2.0.0 -> 2.3.0] vuln=POLLUTED  fixed=CLEAN diff=Y
+[dot-object@2.1.2 -> 2.1.3] vuln=POLLUTED  fixed=POLLUTED diff=N
+[dot-prop@2.0.0 -> 5.1.1] vuln=POLLUTED  fixed=CLEAN diff=Y
+[dotty@0.0.1 -> 0.1.2] vuln=POLLUTED  fixed=POLLUTED diff=N
+[eivindfjeldstad-dot@0.0.1 -> None] vuln=POLLUTED  NO reliable fixed (None)
+[extend-merge@1.0.5 -> 1.0.6] vuln=POLLUTED  fixed=POLLUTED diff=N
+[immer@8.0.0 -> 9.0.6] vuln=POLLUTED  fixed=CLEAN diff=Y
+[inireader@1.0.0 -> 2.0.0] vuln=POLLUTED  fixed=POLLUTED diff=N
+[jointjs@2.2.1 -> None] vuln=POLLUTED  NO reliable fixed (None)
+[jsonpointer@4.0.0 -> 5.0.0] vuln=POLLUTED  fixed=CLEAN diff=Y
+[json-schema@0.3.0 -> 0.4.0] vuln=POLLUTED  fixed=POLLUTED diff=N
+[just-safe-set@1.0.0 -> 2.2.2] vuln=POLLUTED  fixed=CLEAN diff=Y
+[keyget@2.2.0 -> 2.3.0] vuln=POLLUTED  fixed=CLEAN diff=Y
+[libnested@1.5.0 -> 1.5.1] vuln=POLLUTED  fixed=CLEAN diff=Y
+[linux-cmdline@1.0.0 -> 1.0.1] vuln=POLLUTED  fixed=CLEAN diff=Y
+[lodash@4.17.10 -> 4.17.12] vuln=POLLUTED  fixed=CLEAN diff=Y
+[lodash@4.17.11 -> 4.17.12] vuln=POLLUTED  fixed=POLLUTED diff=N
+[mithril@1.0.0 -> 1.1.7] vuln=POLLUTED  fixed=CLEAN diff=Y
+[mixin-deep@2.0.0 -> 2.0.1] vuln=POLLUTED  fixed=CLEAN diff=Y
+[mpath@0.4.1 -> 0.8.4] vuln=POLLUTED  fixed=POLLUTED diff=N
+[mquery@3.2.1 -> 3.2.5] vuln=POLLUTED  fixed=POLLUTED diff=N
+[nested-property@0.0.5 -> 3.0.0] vuln=POLLUTED  fixed=CLEAN diff=Y
+[nestie@1.0.0 -> 1.0.2] vuln=POLLUTED  fixed=CLEAN diff=Y
+[nodee-utils@1.2.2 -> 1.2.3] vuln=POLLUTED  fixed=CLEAN diff=Y
+[node-forge@0.9.0 -> 0.10.0] vuln=POLLUTED  fixed=CLEAN diff=Y
+[objection@2.0.0 -> 3.0.0-alpha.5] vuln=POLLUTED  fixed=POLLUTED diff=N
+[object-path@0.11.4 -> 0.11.6] vuln=POLLUTED  fixed=POLLUTED diff=N
+[object-path@0.11.4 -> 0.11.6] vuln=POLLUTED  fixed=POLLUTED diff=N
+[patchmerge@1.0.0 -> 1.0.2] vuln=POLLUTED  fixed=CLEAN diff=Y
+[pathval@1.1.0 -> 1.1.1] vuln=POLLUTED  fixed=CLEAN diff=Y
+[properties-reader@2.0.0 -> 2.2.0] vuln=POLLUTED  fixed=CLEAN diff=Y
+[property-expr@2.0.2 -> 2.0.3] vuln=POLLUTED  fixed=CLEAN diff=Y
+[putil-merge@3.0.0 -> 3.7.0] vuln=POLLUTED  fixed=POLLUTED diff=N
+[querymen@2.1.3 -> 2.1.4] vuln=POLLUTED  fixed=CLEAN diff=Y
+[safe-flat@2.0.1 -> None] vuln=POLLUTED  NO reliable fixed (None)
+[sds@3.2.0 -> 4.0.0] vuln=POLLUTED  fixed=POLLUTED diff=N
+[set-getter@0.1.0 -> None] vuln=POLLUTED  NO reliable fixed (None)
+[set-object-value@0.0.5 ->  0.0.6] vuln=POLLUTED  fixed=NO_VERDICT diff=N
+[swiper@6.5.0 -> 6.5.1] vuln=POLLUTED  fixed=POLLUTED diff=N
+[think-config@1.0.0 -> 1.1.3] vuln=POLLUTED  fixed=CLEAN diff=Y
+[total.js@3.4.6 -> 3.4.7] vuln=POLLUTED  fixed=CLEAN diff=Y
+[tree-kit@0.6.1 -> None] vuln=POLLUTED  NO reliable fixed (None)
+[undefsafe@2.0.2 -> 2.0.3] vuln=POLLUTED  fixed=CLEAN diff=Y
+
+vuln-trigger 57/57; of 50 with a usable fixed version, fixed-block 31, full differential 31.
+wrote deltapov\results\eval\pocgen_replay_differential.json

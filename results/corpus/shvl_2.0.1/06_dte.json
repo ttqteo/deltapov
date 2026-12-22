@@ -1,0 +1,55 @@
+{
+  "cwe": "CWE-1321",
+  "sigma_count": 10,
+  "pi_count": 1,
+  "delta_count": 6,
+  "signature": {
+    "cve_id": "shvl_2.0.1",
+    "cwe": "CWE-1321",
+    "package": "shvl",
+    "sigma": [
+      "obj",
+      "p",
+      "object",
+      "path",
+      "def",
+      "val",
+      "p1",
+      "p2",
+      "p3",
+      "p0"
+    ],
+    "pi": [
+      [
+        "path",
+        "_tmp_1",
+        "/__proto__/.test(path)",
+        "!/__proto__/.test(path)",
+        "(path = path.split ? path.split('.') : path.slice(0)).slice(0, -1).reduce(function (obj, p) { return obj[p] = obj[p] || {}; }, obj = object)[path.pop()] = val"
+      ]
+    ],
+    "delta": [
+      "return !/^(__proto__|constructor|prototype)$/.test(path) && ((path = path.split ? path.split('.') : path.slice(0)).slice(0, -1).reduce(function (obj, p) {",
+      "\"set(obj, 'a.__proto__', 'foo')\": { key: \"__proto__\", value: \"foo\", expected: { a: undefined } },",
+      "\"set(obj, 'constructor', 'foo')\": { key: \"constructor\", value: \"foo\", expected: {} },",
+      "\"set(obj, 'a.constructor', 'foo')\": { key: \"constructor\", value: \"foo\", expected: { a: undefined } },",
+      "\"set(obj, 'prototype', 'foo')\": { key: \"prototype\", value: \"foo\", expected: {} },",
+      "\"set(obj, 'a.prototype', 'foo')\": { key: \"prototype\", value: \"foo\", expected: { a: undefined } },"
+    ],
+    "not_san": [
+      "return !/^(__proto__|constructor|prototype)$/.test(path) && ((path = path.split ? path.split('.') : path.slice(0)).slice(0, -1).reduce(function (obj, p) {",
+      "\"set(obj, 'a.__proto__', 'foo')\": { key: \"__proto__\", value: \"foo\", expected: { a: undefined } },",
+      "\"set(obj, 'constructor', 'foo')\": { key: \"constructor\", value: \"foo\", expected: {} },",
+      "\"set(obj, 'a.constructor', 'foo')\": { key: \"constructor\", value: \"foo\", expected: { a: undefined } },",
+      "\"set(obj, 'prototype', 'foo')\": { key: \"prototype\", value: \"foo\", expected: {} },",
+      "\"set(obj, 'a.prototype', 'foo')\": { key: \"prototype\", value: \"foo\", expected: { a: undefined } },"
+    ],
+    "function_hints": [
+      "set"
+    ],
+    "patch_functions": [
+      "export function get (object, path, def) {"
+    ],
+    "diagnostics": {}
+  }
+}

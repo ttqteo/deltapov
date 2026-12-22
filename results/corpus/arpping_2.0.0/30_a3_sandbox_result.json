@@ -1,0 +1,10 @@
+{
+  "exit_code": 1,
+  "duration_s": 0.004,
+  "timed_out": false,
+  "stdout_bytes": 11,
+  "stderr_bytes": 603,
+  "stdout_tail": "no_trigger\n",
+  "stderr_tail": "node:internal/child_process:1098:16)\n    at Socket.<anonymous> (node:internal/child_process:450:11)\n    at Socket.emit (node:events:517:28)\n    at Pipe.<anonymous> (node:net:350:12)\n\nNode.js v18.20.8\n",
+  "attempt": 3
+}

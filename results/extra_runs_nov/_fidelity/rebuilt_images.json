@@ -1,0 +1,135 @@
+[
+  {
+    "cve": "CVE-2020-7639",
+    "pkg": "eivindfjeldstad-dot",
+    "ver": "0.0.1",
+    "tag": "deltapov-sandbox:eivindfjeldstad-dot-0.0.1",
+    "built": true
+  },
+  {
+    "cve": "CVE-2021-25949",
+    "pkg": "set-getter",
+    "ver": "0.1.0",
+    "tag": "deltapov-sandbox:set-getter-0.1.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2021-4278",
+    "pkg": "tree-kit",
+    "ver": "0.6.1",
+    "tag": "deltapov-sandbox:tree-kit-0.6.1",
+    "built": true
+  },
+  {
+    "cve": "CVE-2020-28471",
+    "pkg": "properties-reader",
+    "ver": "2.0.0",
+    "tag": "deltapov-sandbox:properties-reader-2.0.0",
+    "built": true
+  },
+  {
+    "cve": "GHSA-m7rg-8wvq-846v",
+    "pkg": "nestie",
+    "ver": "1.0.0",
+    "tag": "deltapov-sandbox:nestie-1.0.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2019-11358",
+    "pkg": "jquery",
+    "ver": "1.11.0",
+    "tag": "deltapov-sandbox:jquery-1.11.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2020-7743",
+    "pkg": "mathjs",
+    "ver": "7.4.0",
+    "tag": "deltapov-sandbox:mathjs-7.4.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2021-23370",
+    "pkg": "swiper",
+    "ver": "6.5.0",
+    "tag": "deltapov-sandbox:swiper-6.5.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2020-7600",
+    "pkg": "querymen",
+    "ver": "2.1.3",
+    "tag": "deltapov-sandbox:querymen-2.1.3",
+    "built": true
+  },
+  {
+    "cve": "CVE-2020-7720",
+    "pkg": "node-forge",
+    "ver": "0.9.0",
+    "tag": "deltapov-sandbox:node-forge-0.9.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2021-25915",
+    "pkg": "changeset",
+    "ver": "0.1.0",
+    "tag": "deltapov-sandbox:changeset-0.1.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2021-3918",
+    "pkg": "json-schema",
+    "ver": "0.3.0",
+    "tag": "deltapov-sandbox:json-schema-0.3.0",
+    "built": true
+  },
+  {
+    "cve": "GHSA-c3px-v9c7-m734",
+    "pkg": "mithril",
+    "ver": "1.0.0",
+    "tag": "deltapov-sandbox:mithril-1.0.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2021-23444",
+    "pkg": "jointjs",
+    "ver": "3.4.0",
+    "tag": "deltapov-sandbox:jointjs-3.4.0",
+    "built": true
+  },
+  {
+    "cve": "extend-merge_1.0.5",
+    "pkg": "extend-merge",
+    "ver": "1.0.5",
+    "tag": "deltapov-sandbox:extend-merge-1.0.5",
+    "built": true
+  },
+  {
+    "cve": "inireader_1.0.0",
+    "pkg": "inireader",
+    "ver": "1.0.0",
+    "tag": "deltapov-sandbox:inireader-1.0.0",
+    "built": true
+  },
+  {
+    "cve": "nested-property_0.0.5",
+    "pkg": "nested-property",
+    "ver": "0.0.5",
+    "tag": "deltapov-sandbox:nested-property-0.0.5",
+    "built": true
+  },
+  {
+    "cve": "objnest_5.0.0",
+    "pkg": "objnest",
+    "ver": "5.0.0",
+    "tag": "deltapov-sandbox:objnest-5.0.0",
+    "built": true
+  },
+  {
+    "cve": "CVE-2020-7751",
+    "pkg": "pathval",
+    "ver": "1.1.0",
+    "tag": "deltapov-sandbox:pathval-1.1.0",
+    "built": true
+  }
+]

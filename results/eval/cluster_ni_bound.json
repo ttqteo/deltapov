@@ -1,0 +1,32 @@
+{
+  "claim": "patch-derived constraints add no coverage on bounded strata (patch-only rate <= delta)",
+  "events_patch_only": 0,
+  "granularity": {
+    "advisories": 82,
+    "distinct_packages": 78,
+    "multi_advisory_packages": {
+      "lodash": 3,
+      "mixin-deep": 2,
+      "object-path": 2
+    }
+  },
+  "exact_one_sided_upper_95": {
+    "advisory (n=82)": 3.59,
+    "package cluster (n=78)": 3.77
+  },
+  "preregistered_non_inferiority": {
+    "delta=5%": {
+      "min_clusters_needed": 59,
+      "established_at_advisory": true,
+      "established_at_package": true,
+      "package_safety_margin": 19
+    },
+    "delta=2%": {
+      "min_clusters_needed": 149,
+      "established_at_advisory": false,
+      "established_at_package": false,
+      "package_safety_margin": -71
+    }
+  },
+  "bootstrap_note": "nonparametric cluster bootstrap is degenerate for zero-event data ([0,0] on every resample); exact Clopper-Pearson at cluster n is the correct instrument."
+}

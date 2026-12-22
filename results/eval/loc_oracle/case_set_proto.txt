@@ -1,0 +1,34 @@
+# FROZEN membership — L_loc_oracle proto floor-miss set (localization ceiling ablation)
+# Source: results/eval/L0_singlerun.json (eval L0 floor, proto-pollution, eligible & not success)
+# Frozen 2026-08-15 BEFORE running L_loc_oracle. Do NOT retro-edit after seeing results.
+# cols: CVE  pkg  ver  L0_reason
+# count = 29
+CVE-2018-16472	cached-path-relative	1.0.1	witness_oracle_mismatch
+CVE-2018-16492	extend	3.0.1	no_witness_in_domain
+CVE-2018-3728	hoek	5.0.0	witness_oracle_mismatch
+CVE-2020-15256	object-path	0.11.4	no_witness_in_domain
+CVE-2020-24939	supermixer	1.0.3	witness_oracle_mismatch
+CVE-2020-28267	@strikeentco/set	1.0.0	witness_oracle_mismatch
+CVE-2020-28271	deephas	1.0.5	no_witness_in_domain
+CVE-2020-28273	set-in	1.0.0	witness_oracle_mismatch
+CVE-2020-28281	set-object-value	0.0.5	witness_oracle_mismatch
+CVE-2020-28283	libnested	1.5.0	no_witness_in_domain
+CVE-2020-7638	confinit	0.3.0	witness_oracle_mismatch
+CVE-2020-7704	linux-cmdline	1.0.0	witness_oracle_mismatch
+CVE-2020-7706	connie	0.1.0	witness_oracle_mismatch
+CVE-2020-7707	property-expr	2.0.2	witness_oracle_mismatch
+CVE-2020-7722	nodee-utils	1.2.2	witness_oracle_mismatch
+CVE-2020-7751	pathval	1.1.0	witness_oracle_mismatch
+CVE-2020-7772	doc-path	2.0.0	witness_oracle_mismatch
+CVE-2021-23434	object-path	0.11.4	no_witness_in_domain
+CVE-2021-23438	mpath	0.4.1	witness_oracle_mismatch
+CVE-2021-23624	dotty	0.0.1	witness_oracle_mismatch
+CVE-2021-23807	jsonpointer	4.0.0	witness_oracle_mismatch
+CVE-2021-25913	set-or-get	1.2.10	witness_oracle_mismatch
+CVE-2021-25952	just-safe-set	1.0.0	witness_oracle_mismatch
+CVE-2021-25953	putil-merge	3.0.0	no_witness_in_domain
+CVE-2021-3766	objection	2.0.0	witness_oracle_mismatch
+CVE-2021-3815	@fabiocaccamo/utils.js	0.17.0	witness_oracle_mismatch
+GHSA-45q2-34rf-mr94	mquery	3.2.1	witness_oracle_mismatch
+GHSA-6cj2-92m5-7mvp	think-config	1.0.0	witness_oracle_mismatch
+GHSA-cmh5-qc8w-xvcq	i18next	19.7.0	witness_oracle_mismatch

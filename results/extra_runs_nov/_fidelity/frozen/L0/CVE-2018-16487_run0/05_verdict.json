@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "failure_class": "pbt_no_witness",
+  "reason": "no witness in declared generator domain",
+  "backend": "pbt",
+  "reason_code": "no_witness_in_domain",
+  "reflect_rounds": 1
+}

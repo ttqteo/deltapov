@@ -1,0 +1,6 @@
+{
+  "from": "pbt",
+  "to": "z3",
+  "pbt_reason_code": "harness_error",
+  "pbt_failure_class": "pbt_harness_error"
+}

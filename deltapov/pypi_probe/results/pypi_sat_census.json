@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "cve": "CVE-2023-26145",
+      "pkg": "pydash",
+      "vuln_models": [
+        "__class__"
+      ],
+      "vuln_sat": true,
+      "patch_guards_dunder": true,
+      "patched_sat": false
+    },
+    {
+      "cve": "CVE-2025-30358",
+      "pkg": "mesop",
+      "vuln_models": [
+        "__class__"
+      ],
+      "vuln_sat": true,
+      "patch_guards_dunder": true,
+      "patched_sat": false
+    },
+    {
+      "cve": "CVE-2025-58367",
+      "pkg": "deepdiff",
+      "vuln_models": [
+        "__repr__",
+        "__str__"
+      ],
+      "vuln_sat": true,
+      "patch_guards_dunder": true,
+      "patched_sat": false
+    }
+  ],
+  "distinct_models": 3,
+  "models": {
+    "__class__": 2,
+    "__repr__": 1,
+    "__str__": 1
+  }
+}

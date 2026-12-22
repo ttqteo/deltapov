@@ -1,0 +1,6 @@
+{
+  "package": "inireader",
+  "version": "1.0.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:inireader-1.0.0"
+}

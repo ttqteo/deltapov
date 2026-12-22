@@ -1,0 +1,20 @@
+{
+  "entry_id": "arpping_2.0.0",
+  "cve_id": "arpping_2.0.0",
+  "advisory_id": "SNYK-JS-ARPPING-1060047",
+  "advisory_source": "snyk",
+  "advisory_note": "Snyk-only; no CVE/GHSA assigned. Kept as package_version slug; excluded-eligible per dataset convention.",
+  "package": "arpping",
+  "vuln_type": "command_injection",
+  "cwe_ids": [
+    "CWE-77",
+    "CWE-78"
+  ],
+  "fix_commit": "https://github.com/haf-decent/arpping/commit/0db06723f8c3c73a5cc0829c667d45cba25ca44d",
+  "version": "2.0.0",
+  "fixed_version": "3.0.0",
+  "references": [
+    "https://security.snyk.io/vuln/SNYK-JS-ARPPING-1060047",
+    ""
+  ]
+}

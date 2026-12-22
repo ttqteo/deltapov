@@ -1,0 +1,16 @@
+codeql: <REPO>\deltapov\cache\codeql\codeql.exe
+entries: 10 (filtered to patched file)
+================================================================================================
+CVE-2017-16029         path  sink=  2(raw    6) path=  2(raw    4)  Pi!=0 (flow)
+CVE-2017-16083         path  sink= 21(raw   67) path=  7(raw   10)  Pi!=0 (flow)
+CVE-2018-16485         path  sink=  3(raw    3) path=  2(raw    2)  Pi!=0 (flow)
+CVE-2018-3715          path  ERR clone:error: unable to create file test/glance-test/test1/<img src
+CVE-2018-3733          path  sink=  9(raw    9) path=  9(raw    9)  Pi!=0 (flow)
+CVE-2019-5444          path  sink=  1(raw    1) path=  1(raw    1)  Pi!=0 (flow)
+CVE-2020-7712          path  sink=  2(raw    2) path=  2(raw    2)  Pi!=0 (flow)
+GHSA-4rvg-955w-h68q    path  sink=  4(raw    4) path=  2(raw    2)  Pi!=0 (flow)
+GHSA-m4vv-p6fq-jhqp    path  sink=  9(raw   55) path=  1(raw    3)  Pi!=0 (flow)
+GHSA-rwv8-jvff-jq28    path  sink=  3(raw    3) path=  2(raw    2)  Pi!=0 (flow)
+
+wrote <REPO>\deltapov\results\patch_completeness\oracle_postpatch.tsv
+FILTERED: flow(Π≠∅)=9/9  Π=0=0/9

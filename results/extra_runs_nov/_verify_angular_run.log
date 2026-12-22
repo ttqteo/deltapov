@@ -1,0 +1,9 @@
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+GHSA-4rvg-955w-h68q    angular-http-server path-traversal   True           7.1      confirmed
+
+## Ablation L_cs_rule_keep — per-class (repeat=1)
+- path-traversal: success 1/1
+
+[written] results\extra_runs_nov\_verify_angular\L_cs_rule_keep.json

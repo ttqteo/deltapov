@@ -1,0 +1,28 @@
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2018-16472         cached-path-relative proto-pollution  False          6.81     witness_oracle_mismatch
+CVE-2018-16492         extend             proto-pollution  False          3.91     no_witness_in_domain
+CVE-2018-3719          mixin-deep         proto-pollution  True           7.36     confirmed
+CVE-2018-3723          defaults-deep      proto-pollution  True           7.55     confirmed
+CVE-2018-3728          hoek               proto-pollution  False          7.45     witness_oracle_mismatch
+CVE-2018-3750          deep-extend        proto-pollution  True           7.94     confirmed
+CVE-2018-3752          merge-options      proto-pollution  True           7.02     confirmed
+CVE-2019-10744         lodash             proto-pollution  True           7.33     confirmed
+CVE-2019-10745         assign-deep        proto-pollution  True           7.42     confirmed
+CVE-2019-10746         mixin-deep         proto-pollution  True           7.3      confirmed
+CVE-2019-10750         deeply             proto-pollution  True           7.31     confirmed
+CVE-2019-10793         dot-object         proto-pollution  True           7.16     confirmed
+CVE-2020-15256         object-path        proto-pollution  False          3.97     no_witness_in_domain
+CVE-2020-24939         supermixer         proto-pollution  False          7.5      witness_oracle_mismatch
+CVE-2020-28267         @strikeentco/set   proto-pollution  True           7.23     confirmed
+CVE-2020-28268         controlled-merge   proto-pollution  True           7.45     confirmed
+CVE-2020-28271         deephas            proto-pollution  False          3.94     no_witness_in_domain
+CVE-2020-28272         keyget             proto-pollution  True           7.64     confirmed
+CVE-2020-28273         set-in             proto-pollution  False          4.36     no_witness_in_domain
+CVE-2020-28281         set-object-value   proto-pollution  False          7.45     witness_oracle_mismatch
+
+## Ablation L0 — per-class (repeat=1)
+- proto-pollution: success 12/20
+
+[written] results\ablation_hyp\L0.json

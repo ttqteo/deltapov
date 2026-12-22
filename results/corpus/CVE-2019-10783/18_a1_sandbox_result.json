@@ -1,0 +1,10 @@
+{
+  "exit_code": -1,
+  "duration_s": 0.0,
+  "timed_out": false,
+  "stdout_bytes": 0,
+  "stderr_bytes": 251,
+  "stdout_tail": "",
+  "stderr_tail": "{\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remain",
+  "attempt": 1
+}

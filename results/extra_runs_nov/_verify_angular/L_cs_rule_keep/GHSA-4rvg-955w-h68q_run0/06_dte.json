@@ -1,0 +1,7 @@
+{
+  "cwe": "CWE-22",
+  "package": "angular-http-server",
+  "sigma_count": 13,
+  "pi_count": 0,
+  "delta_count": 0
+}

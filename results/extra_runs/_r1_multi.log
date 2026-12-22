@@ -1,0 +1,38 @@
+=== CVE-2023-26145 (pydash) ===
+  script : {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}
+  agent r0: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r1: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r2: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r3: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r4: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+=== CVE-2025-58367 (deepdiff) ===
+  script : {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}
+  agent r0: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r1: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r2: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r3: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r4: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+=== CVE-2025-24370 (django-unicorn) ===
+  script : {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}
+  agent r0: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r1: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r2: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r3: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r4: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+=== CVE-2025-30358 (mesop) ===
+  script : {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}
+  agent r0: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r1: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r2: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r3: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r4: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+=== CVE-2026-34445 (onnx) ===
+  script : {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}
+  agent r0: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r1: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r2: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r3: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+  agent r4: {'witness_triggers_on_vulnerable': True, 'blocked_on_patched': True, 'differential_confirmed': True}  identical=True
+
+identical verdict on 25/25 agent runs (5/5 cases identical on all k)
+[written] results/extra_runs/agentic_vs_script_live_multi.json

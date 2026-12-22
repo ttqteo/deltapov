@@ -1,0 +1,15 @@
+START wave2 verify Mon Jul  6 10:34:40 SEAST 2026
+
+CVE                    package            class            success  det   reason
+----------------------------------------------------------------------------------------------------
+CVE-2018-16487         lodash             proto-pollution  False          no_witness_in_domain
+CVE-2018-3721          lodash             proto-pollution  False          no_witness_in_domain
+CVE-2019-10795         undefsafe          proto-pollution  True           confirmed
+CVE-2020-7618          sds                proto-pollution  True           confirmed
+CVE-2021-23433         algoliasearch-helper proto-pollution  True           confirmed
+
+## Ablation L0 — per-class (repeat=1)
+- proto-pollution: success 3/5
+
+[written] results\eval\L0.json
+=== L0 verify done, saved L0_wave2_5.json Mon Jul  6 10:35:10 SEAST 2026 ===

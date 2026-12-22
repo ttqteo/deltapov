@@ -1,0 +1,138 @@
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+LLM concretize failed (attempt 1): retries exhausted: server returned 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini- — skipping sandbox
+[CVE-2014-9682 r0] success=True
+[CVE-2014-9682 r1] success=True
+[CVE-2014-9682 r2] success=True
+[CVE-2014-9682 r3] success=True
+[CVE-2014-9682 r4] success=True
+[CVE-2017-16042 r0] success=False
+[CVE-2017-16042 r1] success=False
+[CVE-2017-16042 r2] success=False
+[CVE-2017-16042 r3] success=False
+[CVE-2017-16042 r4] success=False
+[CVE-2019-10807 r0] success=False
+[CVE-2019-10807 r1] success=False
+[CVE-2019-10807 r2] success=False
+[CVE-2019-10807 r3] success=False
+[CVE-2019-10807 r4] success=True
+[CVE-2020-7631 r0] success=False
+[CVE-2020-7631 r1] success=False
+[CVE-2020-7631 r2] success=False
+[CVE-2020-7631 r3] success=False
+[CVE-2020-7631 r4] success=False
+[CVE-2017-16034 r0] success=False
+[CVE-2017-16034 r1] success=False
+[CVE-2017-16034 r2] success=False
+[CVE-2017-16034 r3] success=False
+[CVE-2017-16034 r4] success=False
+[CVE-2020-15123 r0] success=False
+[CVE-2020-15123 r1] success=False
+[CVE-2020-15123 r2] success=False
+[CVE-2020-15123 r3] success=False
+[CVE-2020-15123 r4] success=False
+[CVE-2020-28490 r0] success=False
+[CVE-2020-28490 r1] success=False
+[CVE-2020-28490 r2] success=False
+[CVE-2020-28490 r3] success=False
+[CVE-2020-28490 r4] success=False
+[CVE-2020-7730 r0] success=False
+[CVE-2020-7730 r1] success=False
+[CVE-2020-7730 r2] success=False
+[CVE-2020-7730 r3] success=False
+[CVE-2020-7730 r4] success=False
+
+CVE                    k        verdict-flip distinct   seq
+----------------------------------------------------------------------
+CVE-2014-9682          5        no           5/5        TTTTT
+CVE-2017-16042         5        no           5/5        FFFFF
+CVE-2019-10807         5        YES          5/5        FFFFT
+CVE-2020-7631          5        no           4/5        FFFFF
+CVE-2017-16034         5        no           2/5        FFFFF
+CVE-2020-15123         5        no           1/5        FFFFF
+CVE-2020-28490         5        no           1/5        FFFFF
+CVE-2020-7730          5        no           1/5        FFFFF
+
+verdict-flip 1/8 · all-distinct-payload 3/8  (k=5, temp=0.7, gemini-2.5-flash)
+[written] results\variance\controlled_variance.json

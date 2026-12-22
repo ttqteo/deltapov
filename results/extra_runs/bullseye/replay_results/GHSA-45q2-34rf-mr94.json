@@ -1,0 +1,372 @@
+{
+ "entry": "GHSA-45q2-34rf-mr94",
+ "package": "mquery",
+ "vuln": "3.2.1",
+ "fixed": "3.2.5",
+ "dets_file": "bullseye_implementation\\_deltapov_run\\analysis\\mquery-3.2.1.json",
+ "nm_vuln": "bullseye_npm\\mquery-3.2.1\\node_modules",
+ "nm_fixed": "bullseye_npm\\mquery-3.2.5\\node_modules",
+ "vuln_run": {
+  "pkg": "mquery",
+  "require_ok": true,
+  "require_err": null,
+  "n_det": 16,
+  "n_fired": 16,
+  "results": [
+   {
+    "i": 0,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 1,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 2,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 3,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 4,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 5,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 6,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 7,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 8,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 9,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 10,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 11,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 12,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 13,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 14,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   },
+   {
+    "i": 15,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": true,
+    "err": null
+   }
+  ]
+ },
+ "fixed_run": {
+  "pkg": "mquery",
+  "require_ok": true,
+  "require_err": null,
+  "n_det": 16,
+  "n_fired": 0,
+  "results": [
+   {
+    "i": 0,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 1,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 2,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 3,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 4,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 5,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 6,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 7,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 8,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 9,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 10,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 11,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 12,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 13,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 14,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   },
+   {
+    "i": 15,
+    "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+    "segs": [],
+    "key": "pollutedKey",
+    "fired": false,
+    "err": null
+   }
+  ]
+ },
+ "n_det": 16,
+ "n_fired_vuln": 16,
+ "n_fired_fixed": 0,
+ "n_vanished": 16,
+ "vanished": [
+  {
+   "i": 0,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 1,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 2,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 3,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 4,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 5,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 6,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 7,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 8,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 9,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 10,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 11,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 12,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 13,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 14,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  },
+  {
+   "i": 15,
+   "entryPoint": "pkgMainFunc._m_js-ckuf7i_m_",
+   "key": "pollutedKey"
+  }
+ ],
+ "require_ok_vuln": true,
+ "require_ok_fixed": true,
+ "pass_our_oracle": true
+}

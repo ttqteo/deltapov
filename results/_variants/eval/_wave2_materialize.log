@@ -1,0 +1,134 @@
+START materialize Mon Jul  6 10:19:51 SEAST 2026
+=== CVE-2019-10795 BEGIN Mon Jul  6 10:19:51 SEAST 2026 ===
+[pilot] LLM enabled: openai/gpt-oss-20b:free temperature=0.0 structured=False
+03:19:58 INFO deltapov.observability: [CVE-2019-10795] sandbox_build — package=undefsafe
+03:19:59 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:undefsafe-2.0.2 from /thesis/deltapov/Dockerfile.sandbox
+03:20:47 INFO deltapov.observability: [CVE-2019-10795] sandbox_build — image=deltapov-sandbox:undefsafe-2.0.2
+[pilot] dispatch backend=auto reflector=rule call_shape=-
+03:20:55 INFO deltapov.observability: [CVE-2019-10795] advisory — cve_id=CVE-2019-10795
+03:20:55 INFO deltapov.orchestrator: cloning https://github.com/remy/undefsafe.git for pre-patch source
+03:20:58 INFO deltapov.orchestrator: fetched pre-patch source: undefsafe.js (2502 B)
+03:20:58 INFO deltapov.orchestrator: patch.diff found (896 B) — attempting patch -p1
+03:20:58 WARNING deltapov.orchestrator: patch failed (1) — passing raw patch.diff to DTE for delta extraction. stderr=
+03:23:12 INFO deltapov.observability: [CVE-2019-10795] dte_timing — dte_duration_s=134.24
+03:23:12 INFO deltapov.observability: [CVE-2019-10795] patch_context — file=lib/undefsafe.js
+03:23:12 INFO deltapov.observability: [CVE-2019-10795] dte — sigma_count=7, pi_count=8, delta_count=5
+03:23:12 INFO deltapov.observability: [CVE-2019-10795] strategy — cwe=CWE-1321
+03:23:12 INFO deltapov.observability: [CVE-2019-10795] dispatch — pi_count=8
+03:23:12 INFO deltapov.observability: [CVE-2019-10795] constraints — ok
+03:23:13 INFO deltapov.observability: [CVE-2019-10795] z3 — model={'key': '__proto__'}, sat=True
+03:23:13 INFO deltapov.observability: [CVE-2019-10795] template — ok
+03:23:13 INFO deltapov.observability: [CVE-2019-10795] package_introspection — package=undefsafe
+03:23:13 INFO deltapov.observability: [CVE-2019-10795] llm_request — model=openai/gpt-oss-20b:free
+03:23:20 INFO httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+03:25:16 WARNING deltapov.orchestrator: LLM concretize failed (attempt 1): empty completion content from openai/gpt-oss-20b:free — skipping sandbox
+03:25:16 INFO deltapov.observability: [CVE-2019-10795] llm_failed — attempt=1
+03:25:16 INFO deltapov.observability: [CVE-2019-10795] sample_attempt — attempt=1
+03:25:16 INFO deltapov.observability: [CVE-2019-10795] script — ok
+03:25:16 INFO deltapov.observability: [CVE-2019-10795] sandbox_request — image=deltapov-sandbox:undefsafe-2.0.2
+03:25:16 INFO deltapov.observability: [CVE-2019-10795] sandbox_result — duration_s=0.0, exit_code=-1
+03:25:16 INFO deltapov.observability: [CVE-2019-10795] verdict — duration_s=0.0, exit_code=-1, success=False, failure_class=synthesis_llm_error
+PILOT CVE-2019-10795 cwe=CWE-1321 success=False duration=0.00s failure_class=synthesis_llm_error
+artefacts: /thesis/deltapov/results/pilot/CVE-2019-10795
+=== CVE-2019-10795 END exit=1 Mon Jul  6 10:25:24 SEAST 2026 ===
+=== CVE-2020-7618 BEGIN Mon Jul  6 10:25:24 SEAST 2026 ===
+[pilot] LLM enabled: openai/gpt-oss-20b:free temperature=0.0 structured=False
+03:25:28 INFO deltapov.observability: [CVE-2020-7618] sandbox_build — package=sds
+03:25:28 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:sds-3.2.0 from /thesis/deltapov/Dockerfile.sandbox
+03:26:19 INFO deltapov.observability: [CVE-2020-7618] sandbox_build — image=deltapov-sandbox:sds-3.2.0
+[pilot] dispatch backend=auto reflector=rule call_shape=-
+03:26:24 INFO deltapov.observability: [CVE-2020-7618] advisory — cve_id=CVE-2020-7618
+03:26:24 INFO deltapov.orchestrator: cloning https://github.com/monsterkodi/sds.git for pre-patch source
+03:26:27 INFO deltapov.orchestrator: fetched pre-patch source: set.js (4331 B)
+03:26:27 INFO deltapov.orchestrator: patch.diff found (7537 B) — attempting patch -p1
+03:26:27 WARNING deltapov.orchestrator: patch failed (1) — passing raw patch.diff to DTE for delta extraction. stderr=
+03:28:24 INFO deltapov.observability: [CVE-2020-7618] dte_timing — dte_duration_s=116.45
+03:28:24 INFO deltapov.observability: [CVE-2020-7618] patch_context — file=js/set.js
+03:28:24 INFO deltapov.observability: [CVE-2020-7618] dte — sigma_count=6, pi_count=0, delta_count=2
+03:28:24 INFO deltapov.observability: [CVE-2020-7618] strategy — cwe=CWE-1321
+03:28:24 INFO deltapov.observability: [CVE-2020-7618] dispatch — pi_count=0
+03:28:31 INFO deltapov.observability: [CVE-2020-7618] dispatch_fallback — from=pbt
+03:28:31 INFO deltapov.observability: [CVE-2020-7618] constraints — ok
+03:28:31 INFO deltapov.observability: [CVE-2020-7618] z3 — model={'key': '__proto__'}, sat=True
+03:28:31 INFO deltapov.observability: [CVE-2020-7618] template — ok
+03:28:31 INFO deltapov.observability: [CVE-2020-7618] package_introspection — package=sds
+03:28:31 INFO deltapov.observability: [CVE-2020-7618] llm_request — model=openai/gpt-oss-20b:free
+03:28:37 INFO httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+03:29:19 INFO deltapov.observability: [CVE-2020-7618] llm_response — model=openai/gpt-oss-20b:free, latency_ms=47912, attempts=1
+03:29:19 INFO deltapov.observability: [CVE-2020-7618] sample_attempt — attempt=1
+03:29:19 INFO deltapov.observability: [CVE-2020-7618] script — ok
+03:29:19 INFO deltapov.observability: [CVE-2020-7618] sandbox_request — image=deltapov-sandbox:sds-3.2.0
+03:29:23 INFO deltapov.observability: [CVE-2020-7618] sandbox_result — duration_s=0.004, exit_code=0
+03:29:23 INFO deltapov.observability: [CVE-2020-7618] verdict — duration_s=0.004, exit_code=0, success=False, failure_class=synthesis_no_trigger
+PILOT CVE-2020-7618 cwe=CWE-1321 success=False duration=0.00s failure_class=synthesis_no_trigger
+artefacts: /thesis/deltapov/results/pilot/CVE-2020-7618
+=== CVE-2020-7618 END exit=1 Mon Jul  6 10:29:25 SEAST 2026 ===
+=== CVE-2018-3721 BEGIN Mon Jul  6 10:29:25 SEAST 2026 ===
+[pilot] LLM enabled: openai/gpt-oss-20b:free temperature=0.0 structured=False
+03:29:28 INFO deltapov.observability: [CVE-2018-3721] sandbox_build — package=lodash
+03:29:28 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:lodash-4.17.15 from /thesis/deltapov/Dockerfile.sandbox
+03:30:14 INFO deltapov.observability: [CVE-2018-3721] sandbox_build — image=deltapov-sandbox:lodash-4.17.15
+[pilot] dispatch backend=auto reflector=rule call_shape=-
+03:30:22 INFO deltapov.observability: [CVE-2018-3721] advisory — cve_id=CVE-2018-3721
+03:30:22 INFO deltapov.orchestrator: cloning https://github.com/lodash/lodash.git for pre-patch source
+03:30:24 INFO deltapov.orchestrator: fetched pre-patch source: lodash.js (539588 B)
+03:30:24 INFO deltapov.orchestrator: patch.diff found (1973 B) — attempting patch -p1
+03:30:24 WARNING deltapov.orchestrator: patch failed (1) — passing raw patch.diff to DTE for delta extraction. stderr=
+03:30:24 INFO deltapov.dte.taint_signature: sliced lodash.js for Joern: 539588 → 55989 chars (patch-relevant only)
+03:30:24 INFO deltapov.dte.taint_signature: sliced lodash.js for Joern: 539965 → 55846 chars (patch-relevant only)
+03:30:39 INFO deltapov.observability: [CVE-2018-3721] dte_timing — dte_duration_s=14.45
+03:30:39 INFO deltapov.observability: [CVE-2018-3721] patch_context — file=lodash.js
+03:30:39 INFO deltapov.observability: [CVE-2018-3721] dte — sigma_count=0, pi_count=0, delta_count=5
+03:30:39 INFO deltapov.observability: [CVE-2018-3721] strategy — cwe=CWE-1321
+03:30:39 INFO deltapov.observability: [CVE-2018-3721] dispatch — pi_count=0
+03:30:43 INFO deltapov.observability: [CVE-2018-3721] dispatch_fallback — from=pbt
+03:30:43 INFO deltapov.observability: [CVE-2018-3721] constraints — ok
+03:30:43 INFO deltapov.observability: [CVE-2018-3721] z3 — model={'key': '__proto__'}, sat=True
+03:30:43 INFO deltapov.observability: [CVE-2018-3721] template — ok
+03:30:43 INFO deltapov.observability: [CVE-2018-3721] package_introspection — package=lodash
+03:30:43 INFO deltapov.observability: [CVE-2018-3721] llm_request — model=openai/gpt-oss-20b:free
+03:30:52 INFO httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+03:31:39 INFO deltapov.observability: [CVE-2018-3721] llm_response — model=openai/gpt-oss-20b:free, latency_ms=55708, attempts=1
+03:31:39 INFO deltapov.observability: [CVE-2018-3721] sample_attempt — attempt=1
+03:31:39 INFO deltapov.observability: [CVE-2018-3721] script — ok
+03:31:39 INFO deltapov.observability: [CVE-2018-3721] sandbox_request — image=deltapov-sandbox:lodash-4.17.15
+03:31:42 INFO deltapov.observability: [CVE-2018-3721] sandbox_result — duration_s=0.0042, exit_code=0
+03:31:42 INFO deltapov.observability: [CVE-2018-3721] verdict — duration_s=0.0042, exit_code=0, success=False, failure_class=synthesis_no_trigger
+PILOT CVE-2018-3721 cwe=CWE-1321 success=False duration=0.00s failure_class=synthesis_no_trigger
+artefacts: /thesis/deltapov/results/pilot/CVE-2018-3721
+=== CVE-2018-3721 END exit=1 Mon Jul  6 10:31:44 SEAST 2026 ===
+=== CVE-2018-16487 BEGIN Mon Jul  6 10:31:44 SEAST 2026 ===
+[pilot] LLM enabled: openai/gpt-oss-20b:free temperature=0.0 structured=False
+03:31:48 INFO deltapov.observability: [CVE-2018-16487] sandbox_build — package=lodash
+03:31:48 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:lodash-4.17.9 from /thesis/deltapov/Dockerfile.sandbox
+03:32:35 INFO deltapov.observability: [CVE-2018-16487] sandbox_build — image=deltapov-sandbox:lodash-4.17.9
+[pilot] dispatch backend=auto reflector=rule call_shape=-
+03:32:42 INFO deltapov.observability: [CVE-2018-16487] advisory — cve_id=CVE-2018-16487
+03:32:42 INFO deltapov.orchestrator: cloning https://github.com/lodash/lodash.git for pre-patch source
+03:32:45 INFO deltapov.orchestrator: fetched pre-patch source: lodash.js (539836 B)
+03:32:45 INFO deltapov.orchestrator: patch.diff found (1789 B) — attempting patch -p1
+03:32:45 WARNING deltapov.orchestrator: patch failed (1) — passing raw patch.diff to DTE for delta extraction. stderr=
+03:32:45 INFO deltapov.dte.taint_signature: sliced lodash.js for Joern: 539836 → 54350 chars (patch-relevant only)
+03:32:45 INFO deltapov.dte.taint_signature: sliced lodash.js for Joern: 540003 → 54270 chars (patch-relevant only)
+03:33:02 INFO deltapov.observability: [CVE-2018-16487] dte_timing — dte_duration_s=16.13
+03:33:02 INFO deltapov.observability: [CVE-2018-16487] patch_context — file=lodash.js
+03:33:02 INFO deltapov.observability: [CVE-2018-16487] dte — sigma_count=0, pi_count=0, delta_count=7
+03:33:02 INFO deltapov.observability: [CVE-2018-16487] strategy — cwe=CWE-1321
+03:33:02 INFO deltapov.observability: [CVE-2018-16487] dispatch — pi_count=0
+03:33:06 INFO deltapov.observability: [CVE-2018-16487] dispatch_fallback — from=pbt
+03:33:06 INFO deltapov.observability: [CVE-2018-16487] constraints — ok
+03:33:07 INFO deltapov.observability: [CVE-2018-16487] z3 — model={'key': '__proto__'}, sat=True
+03:33:07 INFO deltapov.observability: [CVE-2018-16487] template — ok
+03:33:07 INFO deltapov.observability: [CVE-2018-16487] package_introspection — package=lodash
+03:33:07 INFO deltapov.observability: [CVE-2018-16487] llm_request — model=openai/gpt-oss-20b:free
+03:33:13 INFO httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+03:33:42 INFO deltapov.observability: [CVE-2018-16487] llm_response — model=openai/gpt-oss-20b:free, latency_ms=35603, attempts=1
+03:33:42 INFO deltapov.observability: [CVE-2018-16487] sample_attempt — attempt=1
+03:33:42 INFO deltapov.observability: [CVE-2018-16487] script — ok
+03:33:42 INFO deltapov.observability: [CVE-2018-16487] sandbox_request — image=deltapov-sandbox:lodash-4.17.9
+03:33:45 INFO deltapov.observability: [CVE-2018-16487] sandbox_result — duration_s=0.0038, exit_code=0
+03:33:45 INFO deltapov.observability: [CVE-2018-16487] verdict — duration_s=0.0038, exit_code=0, success=False, failure_class=synthesis_no_trigger
+PILOT CVE-2018-16487 cwe=CWE-1321 success=False duration=0.00s failure_class=synthesis_no_trigger
+artefacts: /thesis/deltapov/results/pilot/CVE-2018-16487
+=== CVE-2018-16487 END exit=1 Mon Jul  6 10:33:47 SEAST 2026 ===
+ALL MATERIALIZE DONE Mon Jul  6 10:33:47 SEAST 2026

@@ -1,0 +1,29 @@
+
+CVE                    package            class            success  det   t_s      reason
+------------------------------------------------------------------------------------------------------------
+CVE-2018-16487         lodash             proto-pollution  False          5.57     no_witness_in_domain
+CVE-2019-10792         bodymen            proto-pollution  False          276.03   witness_oracle_mismatch
+CVE-2019-11358         jquery             proto-pollution  False          12.93    witness_oracle_mismatch
+CVE-2020-28471         properties-reader  proto-pollution  False          251.61   witness_oracle_mismatch
+CVE-2020-28495         total.js           proto-pollution  False          11.25    witness_oracle_mismatch
+CVE-2020-7600          querymen           proto-pollution  False          251.18   witness_oracle_mismatch
+CVE-2020-7639          eivindfjeldstad-dot proto-pollution  False          219.49   witness_oracle_mismatch
+CVE-2020-7720          node-forge         proto-pollution  False          13.66    witness_oracle_mismatch
+CVE-2020-7743          mathjs             proto-pollution  False          19.14    witness_oracle_mismatch
+CVE-2021-23370         swiper             proto-pollution  False          15.82    witness_oracle_mismatch
+CVE-2021-23444         jointjs            proto-pollution  False          7.57     witness_oracle_mismatch
+CVE-2021-25915         changeset          proto-pollution  False          5.97     no_witness_in_domain
+CVE-2021-25949         set-getter         proto-pollution  False          151.59   witness_oracle_mismatch
+CVE-2021-3918          json-schema        proto-pollution  False          6.12     no_witness_in_domain
+CVE-2021-4278          tree-kit           proto-pollution  True           13.79    confirmed
+GHSA-c3px-v9c7-m734    mithril            proto-pollution  False          7.48     harness_error
+GHSA-m7rg-8wvq-846v    nestie             proto-pollution  False          12.87    witness_oracle_mismatch
+extend-merge_1.0.5     extend-merge       proto-pollution  False          9.21     witness_oracle_mismatch
+inireader_1.0.0        inireader          proto-pollution  False          7.23     witness_oracle_mismatch
+nested-property_0.0.5  nested-property    proto-pollution  False          176.49   witness_oracle_mismatch
+objnest_5.0.0          objnest            proto-pollution  False          11.07    witness_oracle_mismatch
+
+## Ablation L_cs_llm — per-class (repeat=1)
+- proto-pollution: success 1/21
+
+[written] results/extra_runs/holdout_a1/L_cs_llm.json

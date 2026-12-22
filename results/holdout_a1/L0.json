@@ -1,0 +1,212 @@
+[
+  {
+    "cve": "CVE-2018-16487",
+    "pkg": "lodash",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "CVE-2020-7639",
+    "pkg": "eivindfjeldstad-dot",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "CVE-2021-25949",
+    "pkg": "set-getter",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2021-4278",
+    "pkg": "tree-kit",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2020-28471",
+    "pkg": "properties-reader",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "GHSA-m7rg-8wvq-846v",
+    "pkg": "nestie",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2019-11358",
+    "pkg": "jquery",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2020-7743",
+    "pkg": "mathjs",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2021-23370",
+    "pkg": "swiper",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2019-10792",
+    "pkg": "bodymen",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2020-7600",
+    "pkg": "querymen",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2020-7720",
+    "pkg": "node-forge",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2021-25915",
+    "pkg": "changeset",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "CVE-2021-3918",
+    "pkg": "json-schema",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "GHSA-c3px-v9c7-m734",
+    "pkg": "mithril",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "harness_error"
+  },
+  {
+    "cve": "CVE-2020-28495",
+    "pkg": "total.js",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "CVE-2021-23444",
+    "pkg": "jointjs",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "extend-merge_1.0.5",
+    "pkg": "extend-merge",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "inireader_1.0.0",
+    "pkg": "inireader",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  },
+  {
+    "cve": "nested-property_0.0.5",
+    "pkg": "nested-property",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "no_witness_in_domain"
+  },
+  {
+    "cve": "objnest_5.0.0",
+    "pkg": "objnest",
+    "cwe": "CWE-1321",
+    "cls": "proto-pollution",
+    "eligible": true,
+    "success": false,
+    "det": null,
+    "reason": "witness_oracle_mismatch"
+  }
+]

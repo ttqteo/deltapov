@@ -1,0 +1,6 @@
+{
+  "package": "@vivaxy/here",
+  "version": "3.1.0",
+  "status": "ready",
+  "image": "deltapov-sandbox:vivaxy-here-3.1.0"
+}

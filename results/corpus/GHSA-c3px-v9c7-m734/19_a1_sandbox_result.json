@@ -1,0 +1,10 @@
+{
+  "exit_code": -1,
+  "duration_s": 0.0,
+  "timed_out": false,
+  "stdout_bytes": 0,
+  "stderr_bytes": 251,
+  "stdout_tail": "",
+  "stderr_tail": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your r",
+  "attempt": 1
+}

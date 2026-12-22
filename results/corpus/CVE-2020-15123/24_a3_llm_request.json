@@ -1,0 +1,12 @@
+{
+  "model": "openai/gpt-oss-120b:free",
+  "headers": {
+    "Authorization": "***REDACTED***",
+    "Content-Type": "application/json"
+  },
+  "max_retries": 3,
+  "timeout_s": 30.0,
+  "temperature": 0.8,
+  "structured_output": false,
+  "resample_attempt": 3
+}

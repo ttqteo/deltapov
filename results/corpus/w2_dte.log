@@ -1,0 +1,116 @@
+===== DTE CVE-2018-3719 (16:46:28) =====
+[pilot] LLM enabled: openai/gpt-oss-120b:free temperature=0.0 structured=False
+09:46:31 INFO deltapov.observability: [CVE-2018-3719] sandbox_build — package=mixin-deep
+09:46:32 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:mixin-deep-1.3.0 from /thesis/deltapov/Dockerfile.sandbox
+09:47:27 INFO deltapov.observability: [CVE-2018-3719] sandbox_build — image=deltapov-sandbox:mixin-deep-1.3.0
+[pilot] dispatch backend=auto reflector= call_shape=-
+09:47:35 INFO deltapov.observability: [CVE-2018-3719] advisory — cve_id=CVE-2018-3719
+09:47:35 INFO deltapov.orchestrator: cloning https://github.com/jonschlinkert/mixin-deep.git for pre-patch source
+09:47:37 INFO deltapov.orchestrator: fetched pre-patch source: index.js (826 B)
+09:47:37 INFO deltapov.orchestrator: patch.diff found (325 B) — attempting patch -p1
+09:47:37 INFO deltapov.orchestrator: patch applied — using diff between trees for DTE
+09:51:53 INFO deltapov.dte.taint_signature: Π_vuln empty — diagnostics: {'sources_in_cpg': {'target': 2, 'objects': 0, 'val': 5, 'key': 2, 'p1': 0, 'p2': 0, 'p0': 0, 'p3': 0, 'p4': 0}, 'sinks_in_cpg': {'merge': 0, 'defaultsDeep': 0, 'set': 0, 'setWith': 0, 'assignWith': 0, 'assign': 0}}
+09:53:48 INFO deltapov.observability: [CVE-2018-3719] dte_timing — dte_duration_s=370.49
+09:53:48 INFO deltapov.observability: [CVE-2018-3719] patch_context — file=index.js
+09:53:48 INFO deltapov.observability: [CVE-2018-3719] dte — sigma_count=9, pi_count=0, delta_count=2
+09:53:48 INFO deltapov.observability: [CVE-2018-3719] strategy — cwe=CWE-1321
+09:53:48 INFO deltapov.observability: [CVE-2018-3719] dispatch — pi_count=0
+09:54:05 INFO deltapov.observability: [CVE-2018-3719] dte — sigma_count=9, pi_count=0, delta_count=2
+09:54:05 INFO deltapov.observability: [CVE-2018-3719] pbt_spec — cwe=CWE-1321
+09:54:05 INFO deltapov.observability: [CVE-2018-3719] sandbox_result — duration_s=7.520120874978602, exit_code=0
+09:54:05 INFO deltapov.observability: [CVE-2018-3719] pbt_witness — found=True
+09:54:05 INFO deltapov.observability: [CVE-2018-3719] pov — ok
+09:54:05 INFO deltapov.observability: [CVE-2018-3719] verdict — success=True, failure_class=None
+PILOT CVE-2018-3719 cwe=CWE-1321 success=True duration=7.52s failure_class=None
+artefacts: /thesis/deltapov/results/pilot/CVE-2018-3719
+===== DTE CVE-2018-3723 (16:54:08) =====
+[pilot] LLM enabled: openai/gpt-oss-120b:free temperature=0.0 structured=False
+09:54:20 INFO deltapov.observability: [CVE-2018-3723] sandbox_build — package=defaults-deep
+09:54:24 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:defaults-deep-0.2.0 from /thesis/deltapov/Dockerfile.sandbox
+09:56:16 INFO deltapov.observability: [CVE-2018-3723] sandbox_build — image=deltapov-sandbox:defaults-deep-0.2.0
+[pilot] dispatch backend=auto reflector= call_shape=-
+09:56:23 INFO deltapov.observability: [CVE-2018-3723] advisory — cve_id=CVE-2018-3723
+09:56:23 INFO deltapov.orchestrator: cloning https://github.com/jonschlinkert/defaults-deep.git for pre-patch source
+09:56:29 INFO deltapov.orchestrator: fetched pre-patch source: index.js (927 B)
+09:56:29 INFO deltapov.orchestrator: patch.diff found (434 B) — attempting patch -p1
+09:56:29 INFO deltapov.orchestrator: patch applied — using diff between trees for DTE
+10:04:10 INFO deltapov.dte.taint_signature: Π_vuln empty — diagnostics: {'sources_in_cpg': {'value': 3, 'key': 2, 'target': 6, 'current': 1, 'objects': 0, 'p1': 0, 'p2': 0, 'p0': 0, 'p3': 0}, 'sinks_in_cpg': {'merge': 0, 'defaultsDeep': 1, 'set': 0, 'setWith': 0, 'assignWith': 0, 'assign': 0}}
+10:06:11 INFO deltapov.observability: [CVE-2018-3723] dte_timing — dte_duration_s=581.38
+10:06:11 INFO deltapov.observability: [CVE-2018-3723] patch_context — file=index.js
+10:06:11 INFO deltapov.observability: [CVE-2018-3723] dte — sigma_count=9, pi_count=0, delta_count=2
+10:06:11 INFO deltapov.observability: [CVE-2018-3723] strategy — cwe=CWE-1321
+10:06:11 INFO deltapov.observability: [CVE-2018-3723] dispatch — pi_count=0
+10:06:20 INFO deltapov.observability: [CVE-2018-3723] dte — sigma_count=9, pi_count=0, delta_count=2
+10:06:20 INFO deltapov.observability: [CVE-2018-3723] pbt_spec — cwe=CWE-1321
+10:06:20 INFO deltapov.observability: [CVE-2018-3723] sandbox_result — duration_s=0.004679395933635533, exit_code=0
+10:06:20 INFO deltapov.observability: [CVE-2018-3723] pbt_witness — found=True
+10:06:20 INFO deltapov.observability: [CVE-2018-3723] pov — ok
+10:06:20 INFO deltapov.observability: [CVE-2018-3723] verdict — success=True, failure_class=None
+PILOT CVE-2018-3723 cwe=CWE-1321 success=True duration=0.00s failure_class=None
+artefacts: /thesis/deltapov/results/pilot/CVE-2018-3723
+===== DTE CVE-2019-10793 (17:06:23) =====
+[pilot] LLM enabled: openai/gpt-oss-120b:free temperature=0.0 structured=False
+10:06:30 INFO deltapov.observability: [CVE-2019-10793] sandbox_build — package=dot-object
+10:06:31 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:dot-object-2.1.2 from /thesis/deltapov/Dockerfile.sandbox
+10:07:38 INFO deltapov.observability: [CVE-2019-10793] sandbox_build — image=deltapov-sandbox:dot-object-2.1.2
+[pilot] dispatch backend=auto reflector= call_shape=-
+10:07:50 INFO deltapov.observability: [CVE-2019-10793] advisory — cve_id=CVE-2019-10793
+10:07:50 INFO deltapov.orchestrator: cloning https://github.com/rhalff/dot-object.git for pre-patch source
+10:07:53 INFO deltapov.orchestrator: fetched pre-patch source: index.js (12912 B)
+10:07:53 INFO deltapov.orchestrator: patch.diff found (17610 B) — attempting patch -p1
+10:07:53 WARNING deltapov.orchestrator: patch failed (1) — passing raw patch.diff to DTE for delta extraction. stderr=
+10:15:44 INFO deltapov.dte.taint_signature: Π_vuln empty — diagnostics: {'sources_in_cpg': {'v': 14, 'mod': 13, 'key': 36, 'val': 19, 'k': 24, 'path': 30, 'sep': 1, 'separator': 2, 'override': 4, 'useArray': 4, 'useBrackets': 4, 'method': 1, 'a': 5, 'obj': 78, 'mods': 14, 'n': 1, 'remove': 2, 'reindexArray': 4, 'source': 6, 'target': 6, 'merge': 11, 'obj1': 4, 'obj2': 6, 'recipe': 2, 'tgt': 11, 'prop': 4, 'p1': 0, 'p2': 0, 'p3': 0, 'p0': 0, 'p4': 0, 'p5': 0}, 'sinks_in_cpg': {'merge': 0, 'defaultsDeep': 0, 'set': 8, 'setWith': 0, 'assignWith': 0, 'assign': 0}}
+10:20:41 INFO deltapov.observability: [CVE-2019-10793] dte_timing — dte_duration_s=767.4
+10:20:41 INFO deltapov.observability: [CVE-2019-10793] patch_context — file=index.js
+10:20:41 INFO deltapov.observability: [CVE-2019-10793] dte — sigma_count=32, pi_count=0, delta_count=27
+10:20:41 INFO deltapov.observability: [CVE-2019-10793] strategy — cwe=CWE-1321
+10:20:41 INFO deltapov.observability: [CVE-2019-10793] dispatch — pi_count=0
+10:20:47 INFO deltapov.observability: [CVE-2019-10793] dispatch_fallback — from=pbt
+10:20:47 INFO deltapov.observability: [CVE-2019-10793] constraints — ok
+10:20:47 INFO deltapov.observability: [CVE-2019-10793] z3 — model={'key': '__proto__'}, sat=True
+10:20:47 INFO deltapov.observability: [CVE-2019-10793] template — ok
+10:20:47 INFO deltapov.observability: [CVE-2019-10793] package_introspection — package=dot-object
+10:20:47 INFO deltapov.observability: [CVE-2019-10793] llm_request — model=openai/gpt-oss-120b:free
+10:20:49 INFO httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+10:21:06 INFO deltapov.observability: [CVE-2019-10793] llm_response — model=openai/gpt-oss-120b:free, latency_ms=19124, attempts=1
+10:21:06 INFO deltapov.observability: [CVE-2019-10793] sample_attempt — attempt=1
+10:21:06 INFO deltapov.observability: [CVE-2019-10793] script — ok
+10:21:06 INFO deltapov.observability: [CVE-2019-10793] sandbox_request — image=deltapov-sandbox:dot-object-2.1.2
+10:21:10 INFO deltapov.observability: [CVE-2019-10793] sandbox_result — duration_s=0.0043, exit_code=0
+10:21:10 INFO deltapov.observability: [CVE-2019-10793] verdict — duration_s=0.0043, exit_code=0, success=False, failure_class=synthesis_no_trigger
+PILOT CVE-2019-10793 cwe=CWE-1321 success=False duration=0.00s failure_class=synthesis_no_trigger
+artefacts: /thesis/deltapov/results/pilot/CVE-2019-10793
+===== DTE CVE-2021-26707 (17:21:12) =====
+[pilot] LLM enabled: openai/gpt-oss-120b:free temperature=0.0 structured=False
+10:21:18 INFO deltapov.observability: [CVE-2021-26707] sandbox_build — package=merge-deep
+10:21:24 INFO deltapov.validator.sandbox_image: [sandbox] building deltapov-sandbox:merge-deep-3.0.0 from /thesis/deltapov/Dockerfile.sandbox
+10:22:28 INFO deltapov.observability: [CVE-2021-26707] sandbox_build — image=deltapov-sandbox:merge-deep-3.0.0
+[pilot] dispatch backend=auto reflector= call_shape=-
+10:22:40 INFO deltapov.observability: [CVE-2021-26707] advisory — cve_id=CVE-2021-26707
+10:22:40 INFO deltapov.orchestrator: cloning https://github.com/jonschlinkert/merge-deep.git for pre-patch source
+10:22:43 INFO deltapov.orchestrator: fetched pre-patch source: index.js (1248 B)
+10:22:43 INFO deltapov.orchestrator: patch.diff found (2977 B) — attempting patch -p1
+10:22:43 WARNING deltapov.orchestrator: patch failed (1) — passing raw patch.diff to DTE for delta extraction. stderr=
+10:27:26 INFO deltapov.dte.taint_signature: Π_vuln empty — diagnostics: {'sources_in_cpg': {'target': 8, 'obj': 4, 'key': 10, 'val': 6, 'orig': 4, 'objects': 0, 'p1': 0, 'p2': 0, 'p0': 0, 'p3': 0, 'p4': 0}, 'sinks_in_cpg': {'merge': 2, 'defaultsDeep': 0, 'set': 0, 'setWith': 0, 'assignWith': 0, 'assign': 0}}
+10:29:24 INFO deltapov.observability: [CVE-2021-26707] dte_timing — dte_duration_s=400.52
+10:29:24 INFO deltapov.observability: [CVE-2021-26707] patch_context — file=index.js
+10:29:24 INFO deltapov.observability: [CVE-2021-26707] dte — sigma_count=11, pi_count=0, delta_count=16
+10:29:24 INFO deltapov.observability: [CVE-2021-26707] strategy — cwe=CWE-1321
+10:29:24 INFO deltapov.observability: [CVE-2021-26707] dispatch — pi_count=0
+10:29:36 INFO deltapov.observability: [CVE-2021-26707] dte — sigma_count=11, pi_count=0, delta_count=16
+10:29:36 INFO deltapov.observability: [CVE-2021-26707] pbt_spec — cwe=CWE-1321
+10:29:36 INFO deltapov.observability: [CVE-2021-26707] sandbox_result — duration_s=4.853220199001953, exit_code=0
+10:29:36 INFO deltapov.observability: [CVE-2021-26707] pbt_witness — found=True
+10:29:36 INFO deltapov.observability: [CVE-2021-26707] pov — ok
+10:29:36 INFO deltapov.observability: [CVE-2021-26707] verdict — success=True, failure_class=None
+PILOT CVE-2021-26707 cwe=CWE-1321 success=True duration=4.85s failure_class=None
+artefacts: /thesis/deltapov/results/pilot/CVE-2021-26707
+===== DTE GHSA-rwv8-jvff-jq28 (17:29:38) =====
+[pilot] LLM enabled: openai/gpt-oss-120b:free temperature=0.0 structured=False
+10:29:43 INFO deltapov.observability: [GHSA-rwv8-jvff-jq28] sandbox_build — package=public
+10:29:44 INFO deltapov.validator.sandbox_image: [sandbox] reuse deltapov-sandbox:public-0.1.2
+10:29:44 INFO deltapov.observability: [GHSA-rwv8-jvff-jq28] sandbox_build — image=deltapov-sandbox:public-0.1.2
+[pilot] dispatch backend=auto reflector= call_shape=-
+10:29:47 INFO deltapov.observability: [GHSA-rwv8-jvff-jq28] advisory — cve_id=public_0.1.2
+10:29:47 WARNING deltapov.orchestrator: could not determine JS file path from patch.diff
+PILOT ERROR GHSA-rwv8-jvff-jq28: /thesis/deltapov/dataset/GHSA-rwv8-jvff-jq28: no *.js source and fix_commit fetch failed — cannot build trees
